@@ -1,0 +1,17 @@
+{
+  "version": "20251231",
+  "dataDate": "2025-12-31",
+  "scope": "中国大陆31个省级行政区，不含香港、澳门、台湾",
+  "sourceName": "中国·国家地名信息库（民政部）",
+  "sourceUrl": "https://dmfw.mca.gov.cn/XzqhVersionPublish.html",
+  "apiUrl": "https://dmfw.mca.gov.cn/9095/xzqh/getList",
+  "copyrightUrl": "https://dmfw.mca.gov.cn/version.html",
+  "sha256": "703d2368e180fee4a140c65c15521572fb69e6a2b37c3f2ddf776c91736aa66f",
+  "totalCount": 42038,
+  "levelCounts": {
+    "1": 31,
+    "2": 333,
+    "3": 2847,
+    "4": 38827
+  }
+}

@@ -1,0 +1,50 @@
+# 中国大陆行政区划快照
+
+中国大陆行政区划快照基于民政部中国·国家地名信息库的公开数据整理。项目提供省级、地级、县级、乡级区划的编码、名称和实际父子关系，可用于地区选择器、地址表单和行政区划编码查询。数据覆盖中国大陆 31 个省级行政区，最细到镇、乡、街道等乡级单位。
+
+## 当前数据版本
+
+<!-- snapshot:start -->
+| 项目 | 当前快照 |
+| --- | --- |
+| 数据同步至 | **2025-12-31**（官方数据截止日） |
+| 版本 | [`20251231`](https://github.com/zzycjcg/cn-division-snapshots/releases/tag/20251231) |
+| 区划节点数 | 42,038 |
+<!-- snapshot:end -->
+
+[下载 CSV](data/administrative-divisions.csv) · [数据清单](data/manifest.json) · [历史版本](https://github.com/zzycjcg/cn-division-snapshots/releases)
+
+## 数据字段
+
+| 字段 | 含义 |
+| --- | --- |
+| `code` | 区划编码。作为字符串读取。省级取 2 位、地级取 4 位，县级为 6 位、乡级为 9 位。 |
+| `name` | 来源平台公布的区划名称。 |
+| `parent_code` | 直接上级编码。省级为空。 |
+| `level` | 1 省级、2 地级、3 县级、4 乡级。 |
+
+CSV 使用 UTF-8 编码。层级以 `parent_code` 为准，允许跳级。例如直辖市可以直接下辖区县，东莞市可以直接下辖街道。省、地级短码补零至 6 位可得到相应的行政区划代码。按日期 Tag 固定版本，清单记录数据来源、截止日、分层数量及 CSV 的 SHA-256。
+
+## 更新方法
+
+从仓库根目录运行，需 Python 3.10 或更高版本，使用标准库。全国数据按民政部发布节奏更新，通常每年 1 月发布截至上一年末的全量数据。先在[行政区划代码发布页](https://dmfw.mca.gov.cn/XzqhVersionPublish.html)查看实际截止日，再将该日期传给脚本。下例使用首版日期。
+
+```bash
+python3 scripts/update_snapshot.py fetch --data-date 2025-12-31 --output-dir .snapshot-candidate
+```
+
+脚本校验官方发布页日期，按省、地、县目录补采乡级节点，并将候选 CSV、清单和 `changes.json` 写到新目录。差异文件包含变动编码的前后名称、上级和层级，只有新值表示新增，只有旧值表示移除。审核差异和跳级链路后，复制候选 CSV 和清单，再同步 README 版本并校验。
+
+```bash
+cp .snapshot-candidate/administrative-divisions.csv .snapshot-candidate/manifest.json data/
+python3 scripts/update_snapshot.py sync-readme
+python3 scripts/update_snapshot.py check
+python3 -m unittest discover -s tests
+```
+
+数据更新提交合并后，用官方数据截止日的 `YYYYMMDD` 创建 Git Tag，并发布对应的 GitHub Release，附上 CSV、JSON 清单和差异摘要。例如数据截止到 2025 年 12 月 31 日时，发布 Tag `20251231`。同一版本重复采集且内容一致时，无需发版。上游在同一截止日修订数据时，先核实差异，再约定修订版本，保留已有 Tag。
+
+## 数据来源与许可
+
+- **数据来源**为中国·国家地名信息库（民政部）。本仓库依据公开查询结果整理字段和编码，保留区划名称与父子关系。引用和再分发时请注明来源，遵守平台对商业性原版原式转载及内容真实性的要求。 [行政区划代码发布页](https://dmfw.mca.gov.cn/XzqhVersionPublish.html) · [平台版权声明](https://dmfw.mca.gov.cn/version.html)
+- **更新脚本和测试**使用 [MIT 许可证](LICENSE)。数据使用遵循上游平台版权声明。
