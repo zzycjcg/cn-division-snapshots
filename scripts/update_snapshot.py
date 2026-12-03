@@ -15,7 +15,7 @@ import urllib.error
 import urllib.parse
 import urllib.request
 from collections import Counter
-from dataclasses import dataclass
+from dataclasses import asdict, dataclass
 from datetime import date
 from pathlib import Path
 from typing import Any
@@ -81,22 +81,32 @@ def fetch_tree(code: str, max_level: int) -> dict[str, Any]:
     return payload["data"]
 
 
-def collect_tree(node: dict[str, Any], parent_code: str, divisions: dict[str, Division]) -> None:
+def collect_tree(
+    node: dict[str, Any],
+    parent_code: str,
+    divisions: dict[str, Division],
+    conflicts: dict[str, set[Division]] | None = None,
+) -> None:
     level = int(node.get("level", 0))
     if level in CODE_LENGTHS:
         full_code = node.get("code", "")
+        name = (node.get("name") or "").strip()
+        if level == 1 and full_code == "资料暂缺" and name == "台湾省":
+            return
         if not re.fullmatch(r"[0-9]{12}", full_code):
             raise ValueError(f"无法识别的源代码 {full_code!r}")
         code = full_code[:CODE_LENGTHS[level]]
         if code[:2] not in PROVINCES:
             return
-        division = Division(code, (node.get("name") or "").strip(), parent_code, level)
-        if code in divisions and divisions[code] != division:
-            raise ValueError(f"同一编码的名称、层级或上级不一致 {code}")
-        divisions[code] = division
+        division = Division(code, name, parent_code, level)
+        existing = divisions.setdefault(code, division)
+        if existing != division:
+            if conflicts is None:
+                raise ValueError(f"同一编码的名称、层级或上级不一致 {code}")
+            conflicts.setdefault(code, {existing}).add(division)
         parent_code = code
     for child in node.get("children") or []:
-        collect_tree(child, parent_code, divisions)
+        collect_tree(child, parent_code, divisions, conflicts)
 
 
 def validate(divisions: dict[str, Division]) -> dict[str, int]:
@@ -148,7 +158,6 @@ def csv_digest(path: Path) -> str:
 
 def write_snapshot(output: Path, data_date: date, divisions: dict[str, Division]) -> None:
     counts = validate(divisions)
-    output.mkdir()
     csv_path = output / CSV_NAME
     with csv_path.open("w", encoding="utf-8", newline="") as stream:
         writer = csv.writer(stream, lineterminator="\n")
@@ -186,19 +195,52 @@ def describe_changes(previous: dict[str, Division], current: dict[str, Division]
     return changes
 
 
+def resolve_conflicts(
+    current: dict[str, Division],
+    conflicts: dict[str, set[Division]],
+    same_date_snapshot: dict[str, Division],
+    resolutions: dict[str, dict[str, Any]],
+) -> list[dict[str, Any]]:
+    if unexpected := resolutions.keys() - conflicts.keys():
+        raise ValueError(f"指定的解决方案没有对应冲突 {sorted(unexpected)}")
+    report = []
+    for code, variants in sorted(conflicts.items()):
+        selected = same_date_snapshot.get(code)
+        if code in resolutions:
+            selected = Division(code=code, **resolutions[code])
+        if selected not in variants:
+            if code in resolutions:
+                raise ValueError(f"指定结果不在官方返回的候选中 {code}")
+            selected = None
+        candidates = sorted(variants, key=lambda item: (item.name, item.parent_code, item.level))
+        report.append({
+            "code": code,
+            "candidates": [asdict(candidate) for candidate in candidates],
+            "selected": asdict(selected) if selected is not None else None,
+        })
+        if selected is not None:
+            current[code] = selected
+    return report
+
+
 def fetch_snapshot(args: argparse.Namespace) -> None:
     if args.output_dir.exists():
         raise ValueError("请为候选快照指定一个尚不存在的目录")
     if not math.isfinite(args.interval) or args.interval < 0.25:
         raise ValueError("请求间隔须至少为 0.25 秒")
     expected = date.fromisoformat(args.data_date)
+    resolutions = json.loads(args.resolutions.read_text(encoding="utf-8")) if args.resolutions else {}
+    if not isinstance(resolutions, dict):
+        raise ValueError("冲突处理文件必须为 JSON 对象")
     previous, manifest = read_snapshot(args.data_dir)
     data_date = publication_date(request_text(SOURCE_URL, "text/html"))
-    if data_date != expected or data_date < date.fromisoformat(manifest["dataDate"]):
+    previous_date = date.fromisoformat(manifest["dataDate"])
+    if data_date != expected or data_date < previous_date:
         raise ValueError(f"官方发布页截止日为 {data_date}，请核对版本后再生成")
     current: dict[str, Division] = {}
+    conflicts: dict[str, set[Division]] = {}
     time.sleep(args.interval)
-    collect_tree(fetch_tree("", 3), "", current)
+    collect_tree(fetch_tree("", 3), "", current, conflicts)
     targets = sorted((
         row for row in current.values()
         if row.level == 2 or (row.level == 3 and current[row.parent_code].level == 1)
@@ -209,12 +251,20 @@ def fetch_snapshot(args: argparse.Namespace) -> None:
         subtree = fetch_tree(full_code, 4)
         if subtree.get("code") != full_code or int(subtree.get("level", 0)) != row.level:
             raise ValueError(f"上游返回了错误的区划树 {row.code}")
-        collect_tree(subtree, row.parent_code, current)
+        collect_tree(subtree, row.parent_code, current, conflicts)
         if index % 50 == 0 or index == len(targets):
             print(f"已读取 {index}/{len(targets)} 个地级或省直管县级节点", flush=True)
     time.sleep(args.interval)
     if publication_date(request_text(SOURCE_URL, "text/html")) != data_date:
         raise ValueError("采集期间官方数据截止日期发生变化，请重新采集")
+    same_date_snapshot = previous if data_date == previous_date else {}
+    report = resolve_conflicts(current, conflicts, same_date_snapshot, resolutions)
+    args.output_dir.mkdir()
+    if report:
+        path = args.output_dir / "conflicts.json"
+        path.write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+        if any(item["selected"] is None for item in report):
+            raise ValueError(f"官方数据存在待核对的编码冲突，详见 {path}")
     write_snapshot(args.output_dir, data_date, current)
     changes = describe_changes(previous, current)
     (args.output_dir / "changes.json").write_text(
@@ -243,6 +293,7 @@ def main() -> None:
     fetch.add_argument("--data-date", required=True, help="官方发布页显示的截止日期，YYYY-MM-DD")
     fetch.add_argument("--output-dir", required=True, type=Path, help="尚不存在的候选输出目录")
     fetch.add_argument("--interval", type=float, default=0.3, help="请求间隔秒数")
+    fetch.add_argument("--resolutions", type=Path, help="经人工核实的同码冲突处理文件")
     for command in ("check", "sync-readme"):
         commands.add_parser(command)
     for command in commands.choices.values():

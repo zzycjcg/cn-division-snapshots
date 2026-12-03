@@ -42,6 +42,8 @@ python3 scripts/update_snapshot.py check
 python3 -m unittest discover -s tests
 ```
 
+如果源接口对同一编码返回多条不同记录，脚本会生成 `conflicts.json`。复核同一截止日时，只有已发布记录仍出现在源接口候选中，才会沿用该记录。其余冲突须核对官方公告或来源后处理。将确认结果写为 JSON，例如 `{"区划编码":{"name":"核实后的名称","parent_code":"上级编码","level":4}}`，再加 `--resolutions 处理文件.json`，使用新候选目录重跑。指定结果必须与源接口候选完全一致。
+
 数据更新提交合并后，用官方数据截止日的 `YYYYMMDD` 创建 Git Tag，并发布对应的 GitHub Release，附上 CSV、JSON 清单和差异摘要。例如数据截止到 2025 年 12 月 31 日时，发布 Tag `20251231`。同一版本重复采集且内容一致时，无需发版。上游在同一截止日修订数据时，先核实差异，再约定修订版本，保留已有 Tag。
 
 ## 数据来源与许可
