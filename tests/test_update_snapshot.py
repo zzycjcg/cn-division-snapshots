@@ -53,7 +53,10 @@ class SnapshotTest(unittest.TestCase):
 
     def test_normalizes_codes_and_excludes_out_of_scope_roots(self):
         nodes = source_tree(self.divisions, max_level=4)
-        nodes["children"].append({"code": "810000000000", "name": "香港特别行政区", "level": 1})
+        nodes["children"].extend([
+            {"code": "810000000000", "name": "香港特别行政区", "level": 1},
+            {"code": "资料暂缺", "name": "台湾省", "level": 1},
+        ])
         result = {}
         snapshots.collect_tree(nodes, "", result)
         self.assertEqual(result, self.divisions)
@@ -68,7 +71,9 @@ class SnapshotTest(unittest.TestCase):
         calls[("", 3)] = source_tree(self.divisions, 3)
         with tempfile.TemporaryDirectory() as temp:
             output = Path(temp) / "candidate"
-            args = argparse.Namespace(data_dir=DATA, data_date="2025-12-31", interval=0.3, output_dir=output)
+            args = argparse.Namespace(
+                data_dir=DATA, data_date="2025-12-31", interval=0.3, output_dir=output, resolutions=None
+            )
             with (
                 patch.object(snapshots, "request_text", return_value=PUBLICATION),
                 patch.object(snapshots, "fetch_tree", side_effect=lambda *key: calls.pop(key)),
@@ -84,11 +89,35 @@ class SnapshotTest(unittest.TestCase):
     def test_refuses_wrong_source_date_without_creating_candidate(self):
         with tempfile.TemporaryDirectory() as temp:
             output = Path(temp) / "candidate"
-            args = argparse.Namespace(data_dir=DATA, data_date="2026-01-01", interval=0.3, output_dir=output)
+            args = argparse.Namespace(
+                data_dir=DATA, data_date="2026-01-01", interval=0.3, output_dir=output, resolutions=None
+            )
             with patch.object(snapshots, "request_text", return_value=PUBLICATION):
                 with self.assertRaisesRegex(ValueError, "官方发布页截止日为"):
                     snapshots.fetch_snapshot(args)
             self.assertFalse(output.exists())
+
+    def test_conflicts_require_a_source_match_to_select_a_value(self):
+        first = snapshots.Division("340303002", "青年街道", "340303", 4)
+        second = snapshots.Division("340303002", "兴业街道", "340303", 4)
+        current = {}
+        conflicts = {}
+        for row in (second, first):
+            snapshots.collect_tree(
+                {"code": row.code.ljust(12, "0"), "name": row.name, "level": row.level},
+                row.parent_code, current, conflicts,
+            )
+        report = snapshots.resolve_conflicts(current, conflicts, {}, {})
+        self.assertIsNone(report[0]["selected"])
+        report = snapshots.resolve_conflicts(current, conflicts, {first.code: first}, {})
+        self.assertEqual(report[0]["selected"]["name"], "青年街道")
+        self.assertEqual(current[first.code], first)
+        approved = {first.code: {"name": "兴业街道", "parent_code": "340303", "level": 4}}
+        snapshots.resolve_conflicts(current, conflicts, {}, approved)
+        self.assertEqual(current[first.code], second)
+        approved[first.code]["name"] = "未出现在官方返回中的名称"
+        with self.assertRaises(ValueError):
+            snapshots.resolve_conflicts(current, conflicts, {}, approved)
 
     def test_reports_name_parent_and_presence_changes(self):
         before = {"1": snapshots.Division("1", "旧名称", "10", 3), "2": snapshots.Division("2", "移除", "10", 3)}
