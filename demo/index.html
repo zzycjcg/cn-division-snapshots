@@ -3,23 +3,29 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="逐级选择中国大陆行政区划，查询并复制省、地、县、乡级完整编码。">
-  <meta name="theme-color" content="#f3f6ee">
+  <meta name="description" content="在线查询中国大陆省市区县及乡镇街道行政区划代码。按实际隶属关系联动选择，查看和复制 6 位或 9 位完整地区编码，下载含上级代码的 CSV 数据。">
+  <meta name="theme-color" content="#f7f9f5">
+  <link rel="canonical" href="https://zzycjcg.github.io/cn-division-snapshots/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="中国大陆行政区划查询">
+  <meta property="og:description" content="选择省市区县和乡镇街道，查询、复制行政区划代码并下载 CSV。">
+  <meta property="og:url" content="https://zzycjcg.github.io/cn-division-snapshots/">
+  <meta property="og:locale" content="zh_CN">
   <link rel="icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAIAAAD8GO2jAAAAQElEQVR4nGNQCbOlKWIYtWDUAtpZcP3TFlLRSLNg6EcyXS2geRwMfQuGfiTT1QKax8HQt4DmcTBqwagFoxaQjgBmJqusYh7tOwAAAABJRU5ErkJggg==">
   <link rel="stylesheet" href="./styles.css">
   <script src="./demo.js" defer></script>
-  <title>中国大陆行政区划 · 地址选择</title>
+  <title>中国大陆行政区划查询｜省市区县与乡镇街道代码</title>
 </head>
 <body>
-  <a class="skip-link" href="#main">跳到地址选择</a>
+  <a class="skip-link" href="#main">跳到区划查询</a>
   <header class="topbar">
     <div class="shell topbar-inner">
       <a class="project-link" href="./">
         <span class="project-mark" aria-hidden="true"><i></i><i></i><i></i></span>
-        区划快照
+        行政区划查询
       </a>
       <nav aria-label="项目导航">
-        <a href="./administrative-divisions.csv" download>下载 CSV</a>
+        <a href="./administrative-divisions.csv" download>下载区划 CSV</a>
         <a href="https://github.com/zzycjcg/cn-division-snapshots">GitHub</a>
       </nav>
     </div>
@@ -27,8 +33,8 @@
   <main id="main" class="shell">
     <section class="intro">
       <div>
-        <h1>中国大陆行政区划</h1>
-        <p>逐级选择地区，查看并复制行政区划编码。</p>
+        <h1>中国大陆行政区划查询</h1>
+        <p>选择省、市、区县和乡镇街道，查询各级行政区划代码，一键复制。</p>
       </div>
       <dl class="snapshot">
         <div><dt>数据截止日</dt><dd><time id="data-date">—</time></dd></div>
@@ -39,7 +45,7 @@
     <div class="workspace">
       <section class="picker" aria-labelledby="picker-title" aria-busy="true">
         <div class="panel-heading">
-          <h2 id="picker-title">地址选择</h2>
+          <h2 id="picker-title">选择地区</h2>
           <button type="button" class="reset" id="reset" disabled>清空选择</button>
         </div>
         <div class="steps" id="steps"></div>
@@ -58,17 +64,35 @@
 
       <section class="result" aria-labelledby="path-title">
         <div class="result-heading">
-          <h2 id="path-title">当前区划路径</h2>
+          <h2 id="path-title">所选区划与代码</h2>
           <p id="selection-state" aria-live="polite">请选择省级区划</p>
         </div>
-        <ol class="path" id="path" aria-label="已选区划及完整编码"></ol>
+        <ol class="path" id="path" aria-label="所选区划及完整代码"></ol>
         <div class="result-actions">
-          <input id="active-code" type="text" aria-label="当前完整编码" readonly hidden>
-          <button type="button" id="copy-code" disabled>复制完整编码</button>
+          <input id="active-code" type="text" aria-label="当前区划完整代码" readonly hidden>
+          <button type="button" id="copy-code" disabled>复制当前代码</button>
           <p id="copy-status" role="status"></p>
         </div>
       </section>
     </div>
+
+    <section class="guide" aria-labelledby="guide-title">
+      <h2 id="guide-title">区划查询与数据下载</h2>
+      <div class="guide-grid">
+        <section>
+          <h3>怎样选择省市区县与乡镇街道？</h3>
+          <p>从省级开始，页面按实际隶属关系显示下一级。北京市可直接选到东城区，东莞市可直接选到南城街道。</p>
+        </section>
+        <section>
+          <h3>行政区划代码有几位？</h3>
+          <p>省、地、县级的完整代码为 6 位，乡镇、街道等乡级为 9 位。例如浙江省是 <code>330000</code>，杭州市是 <code>330100</code>。</p>
+        </section>
+        <section>
+          <h3>哪里下载行政区划数据？</h3>
+          <p><a href="./administrative-divisions.csv" download>下载完整编码 CSV</a>，获取中国大陆 31 个省级行政区范围内的区划名称、完整代码和直接上级。</p>
+        </section>
+      </div>
+    </section>
   </main>
   <footer class="shell footer">
     <p>数据来源 <a href="https://dmfw.mca.gov.cn/XzqhVersionPublish.html">中国·国家地名信息库（民政部）</a></p>
