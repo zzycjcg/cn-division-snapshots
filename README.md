@@ -10,14 +10,14 @@
 | 数据同步至 | **2025-12-31**（官方数据截止日） |
 | 数据版本 | `20251231` |
 | 发布 Tag | [`20251231`](https://github.com/zzycjcg/cn-division-snapshots/releases/tag/20251231) |
-| 区划节点数 | 42,144 |
+| 区划节点数 | 42,033 |
 
 | 层级 | 数量 |
 | --- | ---: |
 | 省级 | 31 |
 | 地级 | 333 |
 | 县级 | 2,847 |
-| 乡级 | 38,933 |
+| 乡级 | 38,822 |
 <!-- snapshot:end -->
 
 [在线体验中国大陆地址选择器](https://zzycjcg.github.io/cn-division-snapshots/) · [下载地址库 CSV](data/administrative-divisions.csv) · [数据清单](data/manifest.json) · [历史版本](https://github.com/zzycjcg/cn-division-snapshots/releases)
@@ -35,7 +35,7 @@
 
 CSV 使用 UTF-8 编码，编码字段应按字符串读取。省级短码末尾补四个零，地级短码末尾补两个零。例如杭州市的 `code` 为 `3301`，`full_code` 为 `330100`，`parent_full_code` 为 `330000`。上级编码按数据中的实际父子关系生成，支持直辖市直接下辖区县、地级市直接下辖街道。
 
-`20251231` 包含新疆 12 个自治区直辖县级市补齐的 109 条乡级区划，并按民政部单码、上级接口回读移除了大同市平城区北关街道、延安市富县交道镇和吉子现镇三条已撤销记录。
+`20251231` 已根据民政部中国·国家地名信息库全量复采并逐码核验。与上一公开快照相比，新增 109 条、移除 220 条、变更 7 条。 [本次区划变更](data/changes.json) · [采集与校验记录](data/coverage.json)
 
 Release 提供六列 CSV 和兼容原字段的四列 CSV，两种格式包含相同的区划记录。 [六列 CSV](https://github.com/zzycjcg/cn-division-snapshots/releases/download/20251231/administrative-divisions-full.csv) · [六列校验清单](https://github.com/zzycjcg/cn-division-snapshots/releases/download/20251231/manifest-full.json) · [四列 CSV](https://github.com/zzycjcg/cn-division-snapshots/releases/download/20251231/administrative-divisions.csv) · [四列校验清单](https://github.com/zzycjcg/cn-division-snapshots/releases/download/20251231/manifest.json)
 
