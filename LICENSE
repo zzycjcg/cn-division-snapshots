@@ -2,9 +2,10 @@ MIT License
 
 Copyright (c) 2026 zzycjcg
 
-This license applies only to the update scripts and tests. The dataset is
-sourced from China's National Database for Geographical Names and is subject
-to the source's copyright statement, linked in the README.
+This license applies to this repository's scripts, tests, and demo site
+source code. The dataset is sourced from China's National Database for
+Geographical Names and is subject to the source's copyright statement,
+linked in the README.
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
