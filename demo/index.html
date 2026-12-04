@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="逐级选择中国大陆行政区划，查询并复制省、地、县、乡级完整编码。">
+  <meta name="theme-color" content="#f3f6ee">
+  <link rel="icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAIAAAD8GO2jAAAAQElEQVR4nGNQCbOlKWIYtWDUAtpZcP3TFlLRSLNg6EcyXS2geRwMfQuGfiTT1QKax8HQt4DmcTBqwagFoxaQjgBmJqusYh7tOwAAAABJRU5ErkJggg==">
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./demo.js" defer></script>
+  <title>中国大陆行政区划 · 地址选择</title>
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到地址选择</a>
+  <header class="topbar">
+    <div class="shell topbar-inner">
+      <a class="project-link" href="./">
+        <span class="project-mark" aria-hidden="true"><i></i><i></i><i></i></span>
+        区划快照
+      </a>
+      <nav aria-label="项目导航">
+        <a href="./administrative-divisions.csv" download>下载 CSV</a>
+        <a href="https://github.com/zzycjcg/cn-division-snapshots">GitHub</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" class="shell">
+    <section class="intro">
+      <div>
+        <h1>中国大陆行政区划</h1>
+        <p>逐级选择地区，查看并复制行政区划编码。</p>
+      </div>
+      <dl class="snapshot">
+        <div><dt>数据截止日</dt><dd><time id="data-date">—</time></dd></div>
+        <div><dt>区划节点</dt><dd id="node-count">—</dd></div>
+      </dl>
+    </section>
+
+    <div class="workspace">
+      <section class="picker" aria-labelledby="picker-title" aria-busy="true">
+        <div class="panel-heading">
+          <h2 id="picker-title">地址选择</h2>
+          <button type="button" class="reset" id="reset" disabled>清空选择</button>
+        </div>
+        <div class="steps" id="steps"></div>
+        <div class="data-status" id="data-status">
+          <p id="load-status" role="status">正在加载区划数据…</p>
+          <button type="button" id="retry" hidden>重新加载</button>
+          <noscript>启用 JavaScript 后即可使用选择器。</noscript>
+        </div>
+        <div class="examples" aria-label="示例路径" hidden>
+          <span>试试示例</span>
+          <button type="button" data-example="330106014">杭州古荡</button>
+          <button type="button" data-example="110101001">北京东华门</button>
+          <button type="button" data-example="441900004">东莞南城</button>
+        </div>
+      </section>
+
+      <section class="result" aria-labelledby="path-title">
+        <div class="result-heading">
+          <h2 id="path-title">当前区划路径</h2>
+          <p id="selection-state" aria-live="polite">请选择省级区划</p>
+        </div>
+        <ol class="path" id="path" aria-label="已选区划及完整编码"></ol>
+        <div class="result-actions">
+          <input id="active-code" type="text" aria-label="当前完整编码" readonly hidden>
+          <button type="button" id="copy-code" disabled>复制完整编码</button>
+          <p id="copy-status" role="status"></p>
+        </div>
+      </section>
+    </div>
+  </main>
+  <footer class="shell footer">
+    <p>数据来源 <a href="https://dmfw.mca.gov.cn/XzqhVersionPublish.html">中国·国家地名信息库（民政部）</a></p>
+    <a id="version-link" href="https://github.com/zzycjcg/cn-division-snapshots/releases">数据版本</a>
+  </footer>
+</body>
+</html>

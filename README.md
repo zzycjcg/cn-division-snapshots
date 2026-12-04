@@ -12,7 +12,7 @@
 | 区划节点数 | 42,038 |
 <!-- snapshot:end -->
 
-[下载含完整码的 CSV](data/administrative-divisions.csv) · [数据清单](data/manifest.json) · [历史版本](https://github.com/zzycjcg/cn-division-snapshots/releases)
+[在线体验地址选择](https://zzycjcg.github.io/cn-division-snapshots/) · [下载含完整码的 CSV](data/administrative-divisions.csv) · [数据清单](data/manifest.json) · [历史版本](https://github.com/zzycjcg/cn-division-snapshots/releases)
 
 ## 数据字段
 
@@ -50,7 +50,18 @@ python3 -m unittest discover -s tests
 
 数据更新提交合并后，用官方数据截止日的 `YYYYMMDD` 创建 Git Tag，并发布对应的 GitHub Release，附上 CSV、JSON 清单和差异摘要。例如数据截止到 2025 年 12 月 31 日时，发布 Tag `20251231`。同一版本重复采集且内容一致时，无需发版。上游在同一截止日修订数据时，先核实差异，再约定修订版本，保留已有 Tag。
 
+## 本地预览
+
+体验页直接读取本仓库快照，主分支上的数据更新会同步发布到 GitHub Pages。也可以在本地生成并预览静态页面，输出目录须尚不存在。
+
+```bash
+python3 scripts/build_demo.py --output-dir /tmp/cn-division-demo
+python3 -m http.server 8000 --bind 127.0.0.1 --directory /tmp/cn-division-demo
+```
+
+打开 [本地体验页](http://127.0.0.1:8000/)。
+
 ## 数据来源与许可
 
 - **数据来源**为中国·国家地名信息库（民政部）。本仓库依据公开查询结果整理字段和编码，保留区划名称与父子关系。引用和再分发时请注明来源，遵守平台对商业性原版原式转载及内容真实性的要求。 [行政区划代码发布页](https://dmfw.mca.gov.cn/XzqhVersionPublish.html) · [平台版权声明](https://dmfw.mca.gov.cn/version.html)
-- **更新脚本和测试**使用 [MIT 许可证](LICENSE)。数据使用遵循上游平台版权声明。
+- **更新脚本、测试和体验页源码**使用 [MIT 许可证](LICENSE)。数据使用遵循上游平台版权声明。

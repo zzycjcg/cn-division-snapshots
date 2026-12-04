@@ -1,0 +1,51 @@
+name: 发布区划选择体验页
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'demo/**'
+      - 'data/**'
+      - 'scripts/build_demo.py'
+      - 'scripts/update_snapshot.py'
+      - '.github/workflows/pages.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: github-pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: 检出仓库
+        uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - name: 校验快照并生成页面
+        run: |
+          python3 scripts/update_snapshot.py check
+          python3 scripts/build_demo.py --output-dir _site
+      - name: 上传静态站点
+        uses: actions/upload-pages-artifact@v4
+        with:
+          path: _site
+
+  deploy:
+    if: github.ref == 'refs/heads/main'
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      id-token: write
+      pages: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: 发布到 GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
