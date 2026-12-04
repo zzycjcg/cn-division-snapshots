@@ -1,25 +1,2724 @@
 [
   {
-    "code": "140213002",
+    "code": "130731400",
     "before": {
-      "name": "北关街道（撤销）",
-      "parent_code": "140213",
+      "name": "赵家蓬区公所",
+      "parent_code": "130731",
       "level": 4
     }
   },
   {
-    "code": "610628607",
-    "before": {
-      "name": "交道镇（撤销）",
-      "parent_code": "610628",
+    "code": "130731999",
+    "after": {
+      "name": "赵家蓬区公所",
+      "parent_code": "130731",
       "level": 4
     }
   },
   {
-    "code": "610628608",
+    "code": "140322202",
     "before": {
-      "name": "吉子现镇（撤销）",
-      "parent_code": "610628",
+      "name": "下社乡（撤销）",
+      "parent_code": "140322",
+      "level": 4
+    }
+  },
+  {
+    "code": "140403012",
+    "before": {
+      "name": "故县街道（撤销）",
+      "parent_code": "140403",
+      "level": 4
+    }
+  },
+  {
+    "code": "140405203",
+    "before": {
+      "name": "西贾乡（撤销）",
+      "parent_code": "140405",
+      "level": 4
+    }
+  },
+  {
+    "code": "140430200",
+    "before": {
+      "name": "段柳乡（撤销）",
+      "parent_code": "140430",
+      "level": 4
+    }
+  },
+  {
+    "code": "140902205",
+    "before": {
+      "name": "阳坡乡（撤销）",
+      "parent_code": "140902",
+      "level": 4
+    }
+  },
+  {
+    "code": "140930201",
+    "before": {
+      "name": "前川乡（撤销）",
+      "parent_code": "140930",
+      "level": 4
+    }
+  },
+  {
+    "code": "141026201",
+    "before": {
+      "name": "杜村乡（撤销）",
+      "parent_code": "141026",
+      "level": 4
+    }
+  },
+  {
+    "code": "210505093",
+    "before": {
+      "name": "郭家街道（撤销）",
+      "parent_code": "210505",
+      "level": 4
+    }
+  },
+  {
+    "code": "211003099",
+    "before": {
+      "name": "新城街道（撤销）",
+      "parent_code": "211003",
+      "level": 4
+    }
+  },
+  {
+    "code": "211004093",
+    "before": {
+      "name": "新村街道（撤销）",
+      "parent_code": "211004",
+      "level": 4
+    }
+  },
+  {
+    "code": "211005092",
+    "before": {
+      "name": "团山街道（撤销）",
+      "parent_code": "211005",
+      "level": 4
+    }
+  },
+  {
+    "code": "211382098",
+    "before": {
+      "name": "凌北街道（撤销）",
+      "parent_code": "211382",
+      "level": 4
+    }
+  },
+  {
+    "code": "211403094",
+    "before": {
+      "name": "望海寺街道（撤销）",
+      "parent_code": "211403",
+      "level": 4
+    }
+  },
+  {
+    "code": "211481093",
+    "before": {
+      "name": "城东街道（撤销）",
+      "parent_code": "211481",
+      "level": 4
+    }
+  },
+  {
+    "code": "220103001",
+    "before": {
+      "name": "新发街道（撤销）",
+      "parent_code": "220103",
+      "level": 4
+    }
+  },
+  {
+    "code": "220103003",
+    "before": {
+      "name": "南广街道（撤销）",
+      "parent_code": "220103",
+      "level": 4
+    }
+  },
+  {
+    "code": "220103004",
+    "before": {
+      "name": "东广街道（撤销）",
+      "parent_code": "220103",
+      "level": 4
+    }
+  },
+  {
+    "code": "230113160",
+    "before": {
+      "name": "双城镇（撤销）",
+      "parent_code": "230113",
+      "level": 4
+    }
+  },
+  {
+    "code": "230113260",
+    "before": {
+      "name": "朝阳乡（撤销）",
+      "parent_code": "230113",
+      "level": 4
+    }
+  },
+  {
+    "code": "230113604",
+    "before": {
+      "name": "幸福满族乡（撤销）",
+      "parent_code": "230113",
+      "level": 4
+    }
+  },
+  {
+    "code": "231224604",
+    "before": {
+      "name": "新胜乡（撤销）",
+      "parent_code": "231224",
+      "level": 4
+    }
+  },
+  {
+    "code": "320281607",
+    "before": {
+      "name": "临港街道（撤销）",
+      "parent_code": "320281",
+      "level": 4
+    }
+  },
+  {
+    "code": "320324601",
+    "before": {
+      "name": "睢城镇（撤销）",
+      "parent_code": "320324",
+      "level": 4
+    }
+  },
+  {
+    "code": "320411191",
+    "before": {
+      "name": "春江镇（撤销）",
+      "parent_code": "320411",
+      "level": 4
+    }
+  },
+  {
+    "code": "320509600",
+    "before": {
+      "name": "松陵镇（撤销）",
+      "parent_code": "320509",
+      "level": 4
+    }
+  },
+  {
+    "code": "320509601",
+    "before": {
+      "name": "滨湖街道（撤销）",
+      "parent_code": "320509",
+      "level": 4
+    }
+  },
+  {
+    "code": "320582118",
+    "before": {
+      "name": "金港镇（撤销）",
+      "parent_code": "320582",
+      "level": 4
+    }
+  },
+  {
+    "code": "321324600",
+    "before": {
+      "name": "青阳镇（撤销）",
+      "parent_code": "321324",
+      "level": 4
+    }
+  },
+  {
+    "code": "330402007",
+    "after": {
+      "name": "建设街道",
+      "parent_code": "330402",
+      "level": 4
+    }
+  },
+  {
+    "code": "330402008",
+    "after": {
+      "name": "解放街道",
+      "parent_code": "330402",
+      "level": 4
+    }
+  },
+  {
+    "code": "330402009",
+    "after": {
+      "name": "新嘉街道",
+      "parent_code": "330402",
+      "level": 4
+    }
+  },
+  {
+    "code": "330402011",
+    "after": {
+      "name": "新兴街道",
+      "parent_code": "330402",
+      "level": 4
+    }
+  },
+  {
+    "code": "330521602",
+    "before": {
+      "name": "三合乡（撤销）",
+      "parent_code": "330521",
+      "level": 4
+    }
+  },
+  {
+    "code": "330602603",
+    "before": {
+      "name": "蕺山街道（撤销）",
+      "parent_code": "330602",
+      "level": 4
+    }
+  },
+  {
+    "code": "330702207",
+    "before": {
+      "name": "岭上乡（2021年撤销）",
+      "parent_code": "330702",
+      "level": 4
+    }
+  },
+  {
+    "code": "330802205",
+    "after": {
+      "name": "黄家乡",
+      "parent_code": "330802",
+      "level": 4
+    }
+  },
+  {
+    "code": "330803200",
+    "after": {
+      "name": "灰坪乡",
+      "parent_code": "330803",
+      "level": 4
+    }
+  },
+  {
+    "code": "330803207",
+    "after": {
+      "name": "云溪乡",
+      "parent_code": "330803",
+      "level": 4
+    }
+  },
+  {
+    "code": "330803213",
+    "after": {
+      "name": "举村乡",
+      "parent_code": "330803",
+      "level": 4
+    }
+  },
+  {
+    "code": "330803214",
+    "after": {
+      "name": "岭洋乡",
+      "parent_code": "330803",
+      "level": 4
+    }
+  },
+  {
+    "code": "330824201",
+    "after": {
+      "name": "音坑乡",
+      "parent_code": "330824",
+      "level": 4
+    }
+  },
+  {
+    "code": "330824202",
+    "after": {
+      "name": "中村乡",
+      "parent_code": "330824",
+      "level": 4
+    }
+  },
+  {
+    "code": "330824210",
+    "after": {
+      "name": "大溪边乡",
+      "parent_code": "330824",
+      "level": 4
+    }
+  },
+  {
+    "code": "340102001",
+    "after": {
+      "name": "明光路街道",
+      "parent_code": "340102",
+      "level": 4
+    }
+  },
+  {
+    "code": "340102003",
+    "after": {
+      "name": "胜利路街道",
+      "parent_code": "340102",
+      "level": 4
+    }
+  },
+  {
+    "code": "340303003",
+    "before": {
+      "name": "纬二路街道",
+      "parent_code": "340303",
+      "level": 4
+    },
+    "after": {
+      "name": "湖滨街道",
+      "parent_code": "340303",
+      "level": 4
+    }
+  },
+  {
+    "code": "340303012",
+    "after": {
+      "name": "胜利街道",
+      "parent_code": "340303",
+      "level": 4
+    }
+  },
+  {
+    "code": "340303013",
+    "after": {
+      "name": "虎山街道",
+      "parent_code": "340303",
+      "level": 4
+    }
+  },
+  {
+    "code": "340303100",
+    "after": {
+      "name": "燕山镇",
+      "parent_code": "340303",
+      "level": 4
+    }
+  },
+  {
+    "code": "340802200",
+    "after": {
+      "name": "龙狮桥乡",
+      "parent_code": "340802",
+      "level": 4
+    }
+  },
+  {
+    "code": "340802201",
+    "after": {
+      "name": "长风乡",
+      "parent_code": "340802",
+      "level": 4
+    }
+  },
+  {
+    "code": "340826204",
+    "after": {
+      "name": "洲头乡",
+      "parent_code": "340826",
+      "level": 4
+    }
+  },
+  {
+    "code": "340826205",
+    "after": {
+      "name": "佐坝乡",
+      "parent_code": "340826",
+      "level": 4
+    }
+  },
+  {
+    "code": "340826212",
+    "before": {
+      "name": "五里乡（2022年撤分）",
+      "parent_code": "340826",
+      "level": 4
+    }
+  },
+  {
+    "code": "341024001",
+    "after": {
+      "name": "梅城街道",
+      "parent_code": "341024",
+      "level": 4
+    }
+  },
+  {
+    "code": "341024110",
+    "after": {
+      "name": "柏溪镇",
+      "parent_code": "341024",
+      "level": 4
+    }
+  },
+  {
+    "code": "341102094",
+    "before": {
+      "name": "南门街道（撤销）",
+      "parent_code": "341102",
+      "level": 4
+    }
+  },
+  {
+    "code": "341125117",
+    "after": {
+      "name": "拂晓镇",
+      "parent_code": "341125",
+      "level": 4
+    }
+  },
+  {
+    "code": "341125118",
+    "after": {
+      "name": "能仁镇",
+      "parent_code": "341125",
+      "level": 4
+    }
+  },
+  {
+    "code": "341125119",
+    "after": {
+      "name": "七里塘镇",
+      "parent_code": "341125",
+      "level": 4
+    }
+  },
+  {
+    "code": "341321001",
+    "after": {
+      "name": "陇海街道",
+      "parent_code": "341321",
+      "level": 4
+    }
+  },
+  {
+    "code": "341321002",
+    "after": {
+      "name": "梨都街道",
+      "parent_code": "341321",
+      "level": 4
+    }
+  },
+  {
+    "code": "341321003",
+    "after": {
+      "name": "汉源街道",
+      "parent_code": "341321",
+      "level": 4
+    }
+  },
+  {
+    "code": "341323001",
+    "after": {
+      "name": "凤仪街道",
+      "parent_code": "341323",
+      "level": 4
+    }
+  },
+  {
+    "code": "341323002",
+    "after": {
+      "name": "鹿鸣街道",
+      "parent_code": "341323",
+      "level": 4
+    }
+  },
+  {
+    "code": "341323003",
+    "after": {
+      "name": "磬云街道",
+      "parent_code": "341323",
+      "level": 4
+    }
+  },
+  {
+    "code": "341502006",
+    "after": {
+      "name": "白鹭洲街道",
+      "parent_code": "341502",
+      "level": 4
+    }
+  },
+  {
+    "code": "341504105",
+    "after": {
+      "name": "孙家岗镇",
+      "parent_code": "341504",
+      "level": 4
+    }
+  },
+  {
+    "code": "341504121",
+    "before": {
+      "name": "叶集镇（撤销）",
+      "parent_code": "341504",
+      "level": 4
+    }
+  },
+  {
+    "code": "341623001",
+    "after": {
+      "name": "复兴街道",
+      "parent_code": "341623",
+      "level": 4
+    }
+  },
+  {
+    "code": "341623002",
+    "after": {
+      "name": "文州街道",
+      "parent_code": "341623",
+      "level": 4
+    }
+  },
+  {
+    "code": "341623003",
+    "after": {
+      "name": "滨河街道",
+      "parent_code": "341623",
+      "level": 4
+    }
+  },
+  {
+    "code": "341723113",
+    "after": {
+      "name": "乔木镇",
+      "parent_code": "341723",
+      "level": 4
+    }
+  },
+  {
+    "code": "341723114",
+    "after": {
+      "name": "杜村镇",
+      "parent_code": "341723",
+      "level": 4
+    }
+  },
+  {
+    "code": "341823204",
+    "after": {
+      "name": "汀溪乡",
+      "parent_code": "341823",
+      "level": 4
+    }
+  },
+  {
+    "code": "341823207",
+    "after": {
+      "name": "昌桥乡",
+      "parent_code": "341823",
+      "level": 4
+    }
+  },
+  {
+    "code": "341881108",
+    "after": {
+      "name": "南极镇",
+      "parent_code": "341881",
+      "level": 4
+    }
+  },
+  {
+    "code": "341881109",
+    "after": {
+      "name": "万家镇",
+      "parent_code": "341881",
+      "level": 4
+    }
+  },
+  {
+    "code": "341881110",
+    "after": {
+      "name": "方塘镇",
+      "parent_code": "341881",
+      "level": 4
+    }
+  },
+  {
+    "code": "341881111",
+    "after": {
+      "name": "青龙镇",
+      "parent_code": "341881",
+      "level": 4
+    }
+  },
+  {
+    "code": "350604101",
+    "after": {
+      "name": "角美镇",
+      "parent_code": "350604",
+      "level": 4
+    }
+  },
+  {
+    "code": "350604108",
+    "after": {
+      "name": "榜山镇",
+      "parent_code": "350604",
+      "level": 4
+    }
+  },
+  {
+    "code": "350605100",
+    "after": {
+      "name": "武安镇",
+      "parent_code": "350605",
+      "level": 4
+    }
+  },
+  {
+    "code": "350781004",
+    "after": {
+      "name": "晒口街道",
+      "parent_code": "350781",
+      "level": 4
+    }
+  },
+  {
+    "code": "350781102",
+    "after": {
+      "name": "下沙镇",
+      "parent_code": "350781",
+      "level": 4
+    }
+  },
+  {
+    "code": "350803201",
+    "after": {
+      "name": "西溪乡",
+      "parent_code": "350803",
+      "level": 4
+    }
+  },
+  {
+    "code": "430212100",
+    "after": {
+      "name": "渌口镇",
+      "parent_code": "430212",
+      "level": 4
+    }
+  },
+  {
+    "code": "430212107",
+    "after": {
+      "name": "龙门镇",
+      "parent_code": "430212",
+      "level": 4
+    }
+  },
+  {
+    "code": "430281604",
+    "before": {
+      "name": "王坊镇（撤销）",
+      "parent_code": "430281",
+      "level": 4
+    }
+  },
+  {
+    "code": "430502600",
+    "before": {
+      "name": "城东乡（撤销）",
+      "parent_code": "430502",
+      "level": 4
+    }
+  },
+  {
+    "code": "430524600",
+    "before": {
+      "name": "桃洪镇（撤销）",
+      "parent_code": "430524",
+      "level": 4
+    }
+  },
+  {
+    "code": "430524608",
+    "before": {
+      "name": "石门乡（撤销）",
+      "parent_code": "430524",
+      "level": 4
+    }
+  },
+  {
+    "code": "430524612",
+    "before": {
+      "name": "雨山铺镇（撤销）",
+      "parent_code": "430524",
+      "level": 4
+    }
+  },
+  {
+    "code": "430723311",
+    "before": {
+      "name": "方石坪镇（撤销）",
+      "parent_code": "430723",
+      "level": 4
+    }
+  },
+  {
+    "code": "430723601",
+    "before": {
+      "name": "张公庙镇（撤销）",
+      "parent_code": "430723",
+      "level": 4
+    }
+  },
+  {
+    "code": "430723612",
+    "before": {
+      "name": "车溪乡（撤销）",
+      "parent_code": "430723",
+      "level": 4
+    }
+  },
+  {
+    "code": "430723613",
+    "before": {
+      "name": "中武乡（撤销）",
+      "parent_code": "430723",
+      "level": 4
+    }
+  },
+  {
+    "code": "430802007",
+    "after": {
+      "name": "阳湖坪街道",
+      "parent_code": "430802",
+      "level": 4
+    }
+  },
+  {
+    "code": "430802008",
+    "after": {
+      "name": "沙堤街道",
+      "parent_code": "430802",
+      "level": 4
+    }
+  },
+  {
+    "code": "430802009",
+    "after": {
+      "name": "枫香岗街道",
+      "parent_code": "430802",
+      "level": 4
+    }
+  },
+  {
+    "code": "430802010",
+    "after": {
+      "name": "后坪街道",
+      "parent_code": "430802",
+      "level": 4
+    }
+  },
+  {
+    "code": "430811006",
+    "after": {
+      "name": "索溪峪街道",
+      "parent_code": "430811",
+      "level": 4
+    }
+  },
+  {
+    "code": "430811007",
+    "after": {
+      "name": "天子山街道",
+      "parent_code": "430811",
+      "level": 4
+    }
+  },
+  {
+    "code": "430821100",
+    "before": {
+      "name": "零阳镇（撤销）",
+      "parent_code": "430821",
+      "level": 4
+    }
+  },
+  {
+    "code": "430821601",
+    "before": {
+      "name": "宜冲桥乡（撤销）",
+      "parent_code": "430821",
+      "level": 4
+    }
+  },
+  {
+    "code": "430822606",
+    "before": {
+      "name": "白石乡（撤销）",
+      "parent_code": "430822",
+      "level": 4
+    }
+  },
+  {
+    "code": "430822609",
+    "before": {
+      "name": "麦地坪白族乡（撤销）",
+      "parent_code": "430822",
+      "level": 4
+    }
+  },
+  {
+    "code": "430822615",
+    "before": {
+      "name": "谷罗山乡（撤销）",
+      "parent_code": "430822",
+      "level": 4
+    }
+  },
+  {
+    "code": "430822622",
+    "before": {
+      "name": "蹇家坡乡（撤销）",
+      "parent_code": "430822",
+      "level": 4
+    }
+  },
+  {
+    "code": "430981309",
+    "before": {
+      "name": "三眼塘镇（撤销）",
+      "parent_code": "430981",
+      "level": 4
+    }
+  },
+  {
+    "code": "430981609",
+    "before": {
+      "name": "万子湖乡（撤销）",
+      "parent_code": "430981",
+      "level": 4
+    }
+  },
+  {
+    "code": "431023607",
+    "before": {
+      "name": "油市镇（撤销）",
+      "parent_code": "431023",
+      "level": 4
+    }
+  },
+  {
+    "code": "431081617",
+    "before": {
+      "name": "龙溪乡（撤销）",
+      "parent_code": "431081",
+      "level": 4
+    }
+  },
+  {
+    "code": "431124610",
+    "before": {
+      "name": "新车镇（撤销）",
+      "parent_code": "431124",
+      "level": 4
+    }
+  },
+  {
+    "code": "431125602",
+    "before": {
+      "name": "允山镇（撤销）",
+      "parent_code": "431125",
+      "level": 4
+    }
+  },
+  {
+    "code": "431129603",
+    "before": {
+      "name": "清塘壮族乡（撤销）",
+      "parent_code": "431129",
+      "level": 4
+    }
+  },
+  {
+    "code": "431129609",
+    "before": {
+      "name": "未竹口乡（撤销）",
+      "parent_code": "431129",
+      "level": 4
+    }
+  },
+  {
+    "code": "431227601",
+    "before": {
+      "name": "洞坪乡（撤销）",
+      "parent_code": "431227",
+      "level": 4
+    }
+  },
+  {
+    "code": "431227604",
+    "before": {
+      "name": "晏家乡（撤销）",
+      "parent_code": "431227",
+      "level": 4
+    }
+  },
+  {
+    "code": "431227607",
+    "before": {
+      "name": "黄雷乡（撤销）",
+      "parent_code": "431227",
+      "level": 4
+    }
+  },
+  {
+    "code": "431227614",
+    "before": {
+      "name": "碧朗乡（撤销）",
+      "parent_code": "431227",
+      "level": 4
+    }
+  },
+  {
+    "code": "431281600",
+    "before": {
+      "name": "硖州乡（撤销）",
+      "parent_code": "431281",
+      "level": 4
+    }
+  },
+  {
+    "code": "431281601",
+    "before": {
+      "name": "龙田乡（撤销）",
+      "parent_code": "431281",
+      "level": 4
+    }
+  },
+  {
+    "code": "440112190",
+    "before": {
+      "name": "九龙镇（撤销）",
+      "parent_code": "440112",
+      "level": 4
+    }
+  },
+  {
+    "code": "440204102",
+    "after": {
+      "name": "花坪镇",
+      "parent_code": "440204",
+      "level": 4
+    }
+  },
+  {
+    "code": "440204103",
+    "after": {
+      "name": "犁市镇",
+      "parent_code": "440204",
+      "level": 4
+    }
+  },
+  {
+    "code": "440281102",
+    "after": {
+      "name": "北乡镇",
+      "parent_code": "440281",
+      "level": 4
+    }
+  },
+  {
+    "code": "440281117",
+    "after": {
+      "name": "大源镇",
+      "parent_code": "440281",
+      "level": 4
+    }
+  },
+  {
+    "code": "441223105",
+    "after": {
+      "name": "螺岗镇",
+      "parent_code": "441223",
+      "level": 4
+    }
+  },
+  {
+    "code": "441224103",
+    "after": {
+      "name": "汶朗镇",
+      "parent_code": "441224",
+      "level": 4
+    }
+  },
+  {
+    "code": "441225101",
+    "after": {
+      "name": "江川镇",
+      "parent_code": "441225",
+      "level": 4
+    }
+  },
+  {
+    "code": "441225110",
+    "after": {
+      "name": "平凤镇",
+      "parent_code": "441225",
+      "level": 4
+    }
+  },
+  {
+    "code": "441226101",
+    "after": {
+      "name": "新圩镇",
+      "parent_code": "441226",
+      "level": 4
+    }
+  },
+  {
+    "code": "441226110",
+    "after": {
+      "name": "武垄镇",
+      "parent_code": "441226",
+      "level": 4
+    }
+  },
+  {
+    "code": "441226111",
+    "after": {
+      "name": "播植镇",
+      "parent_code": "441226",
+      "level": 4
+    }
+  },
+  {
+    "code": "441284101",
+    "after": {
+      "name": "地豆镇",
+      "parent_code": "441284",
+      "level": 4
+    }
+  },
+  {
+    "code": "441284103",
+    "after": {
+      "name": "罗源镇",
+      "parent_code": "441284",
+      "level": 4
+    }
+  },
+  {
+    "code": "441502005",
+    "after": {
+      "name": "东洲街道",
+      "parent_code": "441502",
+      "level": 4
+    }
+  },
+  {
+    "code": "500101015",
+    "after": {
+      "name": "周家坝街道",
+      "parent_code": "500101",
+      "level": 4
+    }
+  },
+  {
+    "code": "500101016",
+    "after": {
+      "name": "新田街道",
+      "parent_code": "500101",
+      "level": 4
+    }
+  },
+  {
+    "code": "500101159",
+    "after": {
+      "name": "大周镇",
+      "parent_code": "500101",
+      "level": 4
+    }
+  },
+  {
+    "code": "500101160",
+    "after": {
+      "name": "新乡镇",
+      "parent_code": "500101",
+      "level": 4
+    }
+  },
+  {
+    "code": "500101161",
+    "after": {
+      "name": "龙沙镇",
+      "parent_code": "500101",
+      "level": 4
+    }
+  },
+  {
+    "code": "500101162",
+    "after": {
+      "name": "龙驹镇",
+      "parent_code": "500101",
+      "level": 4
+    }
+  },
+  {
+    "code": "500101163",
+    "after": {
+      "name": "太龙镇",
+      "parent_code": "500101",
+      "level": 4
+    }
+  },
+  {
+    "code": "500101164",
+    "after": {
+      "name": "白土镇",
+      "parent_code": "500101",
+      "level": 4
+    }
+  },
+  {
+    "code": "500109006",
+    "before": {
+      "name": "蔡家岗街道",
+      "parent_code": "500109",
+      "level": 4
+    }
+  },
+  {
+    "code": "500109008",
+    "before": {
+      "name": "水土街道",
+      "parent_code": "500109",
+      "level": 4
+    }
+  },
+  {
+    "code": "500109009",
+    "before": {
+      "name": "复兴街道",
+      "parent_code": "500109",
+      "level": 4
+    }
+  },
+  {
+    "code": "500109104",
+    "before": {
+      "name": "童家溪镇",
+      "parent_code": "500109",
+      "level": 4
+    }
+  },
+  {
+    "code": "500109106",
+    "before": {
+      "name": "施家梁镇",
+      "parent_code": "500109",
+      "level": 4
+    }
+  },
+  {
+    "code": "500156100",
+    "before": {
+      "name": "巷口镇（已撤销）",
+      "parent_code": "500156",
+      "level": 4
+    }
+  },
+  {
+    "code": "500230003",
+    "after": {
+      "name": "双路街道",
+      "parent_code": "500230",
+      "level": 4
+    }
+  },
+  {
+    "code": "500237112",
+    "after": {
+      "name": "笃坪镇",
+      "parent_code": "500237",
+      "level": 4
+    }
+  },
+  {
+    "code": "500243119",
+    "after": {
+      "name": "走马镇",
+      "parent_code": "500243",
+      "level": 4
+    }
+  },
+  {
+    "code": "500243120",
+    "after": {
+      "name": "鹿鸣镇",
+      "parent_code": "500243",
+      "level": 4
+    }
+  },
+  {
+    "code": "510129192",
+    "before": {
+      "name": "三岔镇（撤销）",
+      "parent_code": "510129",
+      "level": 4
+    }
+  },
+  {
+    "code": "510129194",
+    "before": {
+      "name": "苏家镇（撤销）",
+      "parent_code": "510129",
+      "level": 4
+    }
+  },
+  {
+    "code": "510129197",
+    "before": {
+      "name": "蔡场镇（撤销）",
+      "parent_code": "510129",
+      "level": 4
+    }
+  },
+  {
+    "code": "510129199",
+    "before": {
+      "name": "斜源镇（撤销）",
+      "parent_code": "510129",
+      "level": 4
+    }
+  },
+  {
+    "code": "510181094",
+    "before": {
+      "name": "永丰街道（撤销）",
+      "parent_code": "510181",
+      "level": 4
+    }
+  },
+  {
+    "code": "510422290",
+    "before": {
+      "name": "益民乡（撤销）",
+      "parent_code": "510422",
+      "level": 4
+    }
+  },
+  {
+    "code": "510502098",
+    "before": {
+      "name": "张坝街道（撤销）",
+      "parent_code": "510502",
+      "level": 4
+    }
+  },
+  {
+    "code": "510503195",
+    "before": {
+      "name": "棉花坡镇（撤销）",
+      "parent_code": "510503",
+      "level": 4
+    }
+  },
+  {
+    "code": "510525195",
+    "before": {
+      "name": "土城镇（撤销）",
+      "parent_code": "510525",
+      "level": 4
+    }
+  },
+  {
+    "code": "510525606",
+    "before": {
+      "name": "金星乡（撤销）",
+      "parent_code": "510525",
+      "level": 4
+    }
+  },
+  {
+    "code": "510623299",
+    "before": {
+      "name": "石龙乡（撤销）",
+      "parent_code": "510623",
+      "level": 4
+    }
+  },
+  {
+    "code": "510681192",
+    "before": {
+      "name": "和兴镇（撤销）",
+      "parent_code": "510681",
+      "level": 4
+    }
+  },
+  {
+    "code": "510903093",
+    "before": {
+      "name": "高升街街道（撤销）",
+      "parent_code": "510903",
+      "level": 4
+    }
+  },
+  {
+    "code": "511083106",
+    "before": {
+      "name": "迎祥镇（已撤销）",
+      "parent_code": "511083",
+      "level": 4
+    }
+  },
+  {
+    "code": "511083199",
+    "before": {
+      "name": "周兴镇（撤销）",
+      "parent_code": "511083",
+      "level": 4
+    }
+  },
+  {
+    "code": "511111195",
+    "before": {
+      "name": "龚嘴镇（撤销）",
+      "parent_code": "511111",
+      "level": 4
+    }
+  },
+  {
+    "code": "511111293",
+    "before": {
+      "name": "铜茨乡（撤销）",
+      "parent_code": "511111",
+      "level": 4
+    }
+  },
+  {
+    "code": "511123291",
+    "before": {
+      "name": "下渡乡（撤销）",
+      "parent_code": "511123",
+      "level": 4
+    }
+  },
+  {
+    "code": "511123294",
+    "before": {
+      "name": "塘坝乡（撤销）",
+      "parent_code": "511123",
+      "level": 4
+    }
+  },
+  {
+    "code": "511123295",
+    "before": {
+      "name": "马庙乡（撤销）",
+      "parent_code": "511123",
+      "level": 4
+    }
+  },
+  {
+    "code": "511323195",
+    "before": {
+      "name": "相如镇（撤销）",
+      "parent_code": "511323",
+      "level": 4
+    }
+  },
+  {
+    "code": "511421190",
+    "before": {
+      "name": "文林镇（撤销）",
+      "parent_code": "511421",
+      "level": 4
+    }
+  },
+  {
+    "code": "511603290",
+    "before": {
+      "name": "光辉乡（撤销）",
+      "parent_code": "511603",
+      "level": 4
+    }
+  },
+  {
+    "code": "511603292",
+    "before": {
+      "name": "小井乡（撤销）",
+      "parent_code": "511603",
+      "level": 4
+    }
+  },
+  {
+    "code": "511722190",
+    "before": {
+      "name": "东乡镇（撤销）",
+      "parent_code": "511722",
+      "level": 4
+    }
+  },
+  {
+    "code": "511722195",
+    "before": {
+      "name": "柳池镇（撤销）",
+      "parent_code": "511722",
+      "level": 4
+    }
+  },
+  {
+    "code": "511723294",
+    "before": {
+      "name": "骑龙乡（撤销）",
+      "parent_code": "511723",
+      "level": 4
+    }
+  },
+  {
+    "code": "511725194",
+    "before": {
+      "name": "水口镇（撤销）",
+      "parent_code": "511725",
+      "level": 4
+    }
+  },
+  {
+    "code": "511725293",
+    "before": {
+      "name": "青神乡（撤销）",
+      "parent_code": "511725",
+      "level": 4
+    }
+  },
+  {
+    "code": "511725294",
+    "before": {
+      "name": "射洪乡（撤销）",
+      "parent_code": "511725",
+      "level": 4
+    }
+  },
+  {
+    "code": "511725295",
+    "before": {
+      "name": "屏西乡（撤销）",
+      "parent_code": "511725",
+      "level": 4
+    }
+  },
+  {
+    "code": "511781201",
+    "before": {
+      "name": "茶垭乡（已撤销）",
+      "parent_code": "511781",
+      "level": 4
+    }
+  },
+  {
+    "code": "511781210",
+    "before": {
+      "name": "花楼乡（已撤销）",
+      "parent_code": "511781",
+      "level": 4
+    }
+  },
+  {
+    "code": "511781297",
+    "before": {
+      "name": "罐坝乡（撤销）",
+      "parent_code": "511781",
+      "level": 4
+    }
+  },
+  {
+    "code": "511802190",
+    "before": {
+      "name": "北郊镇（撤销）",
+      "parent_code": "511802",
+      "level": 4
+    }
+  },
+  {
+    "code": "511802194",
+    "before": {
+      "name": "对岩镇（撤销）",
+      "parent_code": "511802",
+      "level": 4
+    }
+  },
+  {
+    "code": "511822200",
+    "before": {
+      "name": "六合乡（已撤销）",
+      "parent_code": "511822",
+      "level": 4
+    }
+  },
+  {
+    "code": "511902196",
+    "before": {
+      "name": "梓橦庙镇（撤销）",
+      "parent_code": "511902",
+      "level": 4
+    }
+  },
+  {
+    "code": "511903120",
+    "before": {
+      "name": "雪山镇",
+      "parent_code": "511903",
+      "level": 4
+    }
+  },
+  {
+    "code": "511922197",
+    "before": {
+      "name": "东榆镇（撤销）",
+      "parent_code": "511922",
+      "level": 4
+    }
+  },
+  {
+    "code": "511922219",
+    "before": {
+      "name": "双桂乡（已撤销）",
+      "parent_code": "511922",
+      "level": 4
+    }
+  },
+  {
+    "code": "511923191",
+    "before": {
+      "name": "澌滩镇（撤销）",
+      "parent_code": "511923",
+      "level": 4
+    }
+  },
+  {
+    "code": "511923293",
+    "before": {
+      "name": "福申乡（撤销）",
+      "parent_code": "511923",
+      "level": 4
+    }
+  },
+  {
+    "code": "511923295",
+    "before": {
+      "name": "双鹿乡（撤销）",
+      "parent_code": "511923",
+      "level": 4
+    }
+  },
+  {
+    "code": "512002194",
+    "before": {
+      "name": "忠义镇（撤销）",
+      "parent_code": "512002",
+      "level": 4
+    }
+  },
+  {
+    "code": "512021210",
+    "before": {
+      "name": "悦来乡（已撤销）",
+      "parent_code": "512021",
+      "level": 4
+    }
+  },
+  {
+    "code": "512022292",
+    "before": {
+      "name": "孔雀乡（撤销）",
+      "parent_code": "512022",
+      "level": 4
+    }
+  },
+  {
+    "code": "513223292",
+    "before": {
+      "name": "白溪乡（撤销）",
+      "parent_code": "513223",
+      "level": 4
+    }
+  },
+  {
+    "code": "513223299",
+    "before": {
+      "name": "飞虹乡（撤销）",
+      "parent_code": "513223",
+      "level": 4
+    }
+  },
+  {
+    "code": "513233204",
+    "before": {
+      "name": "阿木乡",
+      "parent_code": "513233",
+      "level": 4
+    }
+  },
+  {
+    "code": "513233206",
+    "before": {
+      "name": "麦洼乡",
+      "parent_code": "513233",
+      "level": 4
+    }
+  },
+  {
+    "code": "513233208",
+    "before": {
+      "name": "查尔玛乡",
+      "parent_code": "513233",
+      "level": 4
+    }
+  },
+  {
+    "code": "513323290",
+    "before": {
+      "name": "中路乡（撤销）",
+      "parent_code": "513323",
+      "level": 4
+    }
+  },
+  {
+    "code": "513326296",
+    "before": {
+      "name": "红顶乡（撤销）",
+      "parent_code": "513326",
+      "level": 4
+    }
+  },
+  {
+    "code": "513401201",
+    "before": {
+      "name": "高枧乡（已撤销）",
+      "parent_code": "513401",
+      "level": 4
+    }
+  },
+  {
+    "code": "513401290",
+    "before": {
+      "name": "西郊乡（撤销）",
+      "parent_code": "513401",
+      "level": 4
+    }
+  },
+  {
+    "code": "513401295",
+    "before": {
+      "name": "兴胜乡（撤销）",
+      "parent_code": "513401",
+      "level": 4
+    }
+  },
+  {
+    "code": "513402295",
+    "before": {
+      "name": "杨家坝乡（撤销）",
+      "parent_code": "513402",
+      "level": 4
+    }
+  },
+  {
+    "code": "513402620",
+    "before": {
+      "name": "江竹乡（撤销）",
+      "parent_code": "513402",
+      "level": 4
+    }
+  },
+  {
+    "code": "513402626",
+    "before": {
+      "name": "江普乡（撤销）",
+      "parent_code": "513402",
+      "level": 4
+    }
+  },
+  {
+    "code": "513402629",
+    "before": {
+      "name": "海潮乡（撤销）",
+      "parent_code": "513402",
+      "level": 4
+    }
+  },
+  {
+    "code": "513402640",
+    "before": {
+      "name": "龙泉乡（撤销）",
+      "parent_code": "513402",
+      "level": 4
+    }
+  },
+  {
+    "code": "513422292",
+    "before": {
+      "name": "下麦地乡（撤销）",
+      "parent_code": "513422",
+      "level": 4
+    }
+  },
+  {
+    "code": "513423290",
+    "before": {
+      "name": "双河乡（撤销）",
+      "parent_code": "513423",
+      "level": 4
+    }
+  },
+  {
+    "code": "513423291",
+    "before": {
+      "name": "大草乡（撤销）",
+      "parent_code": "513423",
+      "level": 4
+    }
+  },
+  {
+    "code": "513423292",
+    "before": {
+      "name": "博大乡（撤销）",
+      "parent_code": "513423",
+      "level": 4
+    }
+  },
+  {
+    "code": "513423299",
+    "before": {
+      "name": "盖租乡（撤销）",
+      "parent_code": "513423",
+      "level": 4
+    }
+  },
+  {
+    "code": "513423601",
+    "before": {
+      "name": "干海乡（撤销）",
+      "parent_code": "513423",
+      "level": 4
+    }
+  },
+  {
+    "code": "513428201",
+    "before": {
+      "name": "向阳乡（已撤销）",
+      "parent_code": "513428",
+      "level": 4
+    }
+  },
+  {
+    "code": "513428206",
+    "after": {
+      "name": "大坪乡",
+      "parent_code": "513428",
+      "level": 4
+    }
+  },
+  {
+    "code": "513428210",
+    "before": {
+      "name": "甘天地乡（已撤销）",
+      "parent_code": "513428",
+      "level": 4
+    }
+  },
+  {
+    "code": "513428220",
+    "before": {
+      "name": "菜子乡（已撤销）",
+      "parent_code": "513428",
+      "level": 4
+    }
+  },
+  {
+    "code": "513428222",
+    "before": {
+      "name": "刘家坪乡（已撤销）",
+      "parent_code": "513428",
+      "level": 4
+    }
+  },
+  {
+    "code": "513429200",
+    "before": {
+      "name": "木尔乡（已撤销）",
+      "parent_code": "513429",
+      "level": 4
+    }
+  },
+  {
+    "code": "513429214",
+    "before": {
+      "name": "罗家坪乡（已撤销）",
+      "parent_code": "513429",
+      "level": 4
+    }
+  },
+  {
+    "code": "513429217",
+    "before": {
+      "name": "火烈乡（已撤销）",
+      "parent_code": "513429",
+      "level": 4
+    }
+  },
+  {
+    "code": "513429222",
+    "before": {
+      "name": "瓦都乡（已撤销）",
+      "parent_code": "513429",
+      "level": 4
+    }
+  },
+  {
+    "code": "513429225",
+    "before": {
+      "name": "联补乡（已撤销）",
+      "parent_code": "513429",
+      "level": 4
+    }
+  },
+  {
+    "code": "513432202",
+    "after": {
+      "name": "贺波洛乡",
+      "parent_code": "513432",
+      "level": 4
+    }
+  },
+  {
+    "code": "513432203",
+    "after": {
+      "name": "鲁基乡",
+      "parent_code": "513432",
+      "level": 4
+    }
+  },
+  {
+    "code": "513434220",
+    "before": {
+      "name": "乐青地乡（已撤销）",
+      "parent_code": "513434",
+      "level": 4
+    }
+  },
+  {
+    "code": "513434227",
+    "before": {
+      "name": "五里箐乡（已撤销）",
+      "parent_code": "513434",
+      "level": 4
+    }
+  },
+  {
+    "code": "513434634",
+    "before": {
+      "name": "瓦里觉乡（撤销）",
+      "parent_code": "513434",
+      "level": 4
+    }
+  },
+  {
+    "code": "513435293",
+    "before": {
+      "name": "两河乡（撤销）",
+      "parent_code": "513435",
+      "level": 4
+    }
+  },
+  {
+    "code": "513435294",
+    "before": {
+      "name": "坪坝乡（撤销）",
+      "parent_code": "513435",
+      "level": 4
+    }
+  },
+  {
+    "code": "513435296",
+    "before": {
+      "name": "阿兹觉乡（撤销）",
+      "parent_code": "513435",
+      "level": 4
+    }
+  },
+  {
+    "code": "513436225",
+    "after": {
+      "name": "峨曲古乡",
+      "parent_code": "513436",
+      "level": 4
+    }
+  },
+  {
+    "code": "513437290",
+    "before": {
+      "name": "回龙场乡（撤销）",
+      "parent_code": "513437",
+      "level": 4
+    }
+  },
+  {
+    "code": "513437299",
+    "before": {
+      "name": "一车乡（撤销）",
+      "parent_code": "513437",
+      "level": 4
+    }
+  },
+  {
+    "code": "520121190",
+    "before": {
+      "name": "城关镇（撤销）",
+      "parent_code": "520121",
+      "level": 4
+    }
+  },
+  {
+    "code": "520203600",
+    "before": {
+      "name": "平寨镇（撤销）",
+      "parent_code": "520203",
+      "level": 4
+    }
+  },
+  {
+    "code": "520204600",
+    "before": {
+      "name": "滥坝镇（撤销）",
+      "parent_code": "520204",
+      "level": 4
+    }
+  },
+  {
+    "code": "520204609",
+    "before": {
+      "name": "发箐苗族彝族乡（撤销）",
+      "parent_code": "520204",
+      "level": 4
+    }
+  },
+  {
+    "code": "520302097",
+    "before": {
+      "name": "南门关街道（撤销）",
+      "parent_code": "520302",
+      "level": 4
+    }
+  },
+  {
+    "code": "520327603",
+    "before": {
+      "name": "石径乡（撤销）",
+      "parent_code": "520327",
+      "level": 4
+    }
+  },
+  {
+    "code": "520328602",
+    "before": {
+      "name": "茶城街道（撤销）",
+      "parent_code": "520328",
+      "level": 4
+    }
+  },
+  {
+    "code": "520328603",
+    "before": {
+      "name": "桃花江街道（撤销）",
+      "parent_code": "520328",
+      "level": 4
+    }
+  },
+  {
+    "code": "520627600",
+    "before": {
+      "name": "黑獭乡（撤销）",
+      "parent_code": "520627",
+      "level": 4
+    }
+  },
+  {
+    "code": "522323602",
+    "before": {
+      "name": "窝沿乡（撤销）",
+      "parent_code": "522323",
+      "level": 4
+    }
+  },
+  {
+    "code": "522323604",
+    "before": {
+      "name": "三板桥镇（撤销）",
+      "parent_code": "522323",
+      "level": 4
+    }
+  },
+  {
+    "code": "522323605",
+    "before": {
+      "name": "雪浦乡（撤销）",
+      "parent_code": "522323",
+      "level": 4
+    }
+  },
+  {
+    "code": "522323702",
+    "before": {
+      "name": "罐子窑镇（撤销）",
+      "parent_code": "522323",
+      "level": 4
+    }
+  },
+  {
+    "code": "522326600",
+    "before": {
+      "name": "坎边乡（撤销）",
+      "parent_code": "522326",
+      "level": 4
+    }
+  },
+  {
+    "code": "522326601",
+    "before": {
+      "name": "岜饶乡（撤销）",
+      "parent_code": "522326",
+      "level": 4
+    }
+  },
+  {
+    "code": "522326605",
+    "before": {
+      "name": "纳夜镇（撤销）",
+      "parent_code": "522326",
+      "level": 4
+    }
+  },
+  {
+    "code": "522327600",
+    "before": {
+      "name": "庆坪乡（撤销）",
+      "parent_code": "522327",
+      "level": 4
+    }
+  },
+  {
+    "code": "522327601",
+    "before": {
+      "name": "达央乡（撤销）",
+      "parent_code": "522327",
+      "level": 4
+    }
+  },
+  {
+    "code": "530724100",
+    "before": {
+      "name": "大兴镇（撤销）",
+      "parent_code": "530724",
+      "level": 4
+    }
+  },
+  {
+    "code": "530925200",
+    "after": {
+      "name": "沙河乡",
+      "parent_code": "530925",
+      "level": 4
+    }
+  },
+  {
+    "code": "530927202",
+    "after": {
+      "name": "糯良乡",
+      "parent_code": "530927",
+      "level": 4
+    }
+  },
+  {
+    "code": "532501001",
+    "before": {
+      "name": "城区街道（撤销）",
+      "parent_code": "532501",
+      "level": 4
+    }
+  },
+  {
+    "code": "532901190",
+    "before": {
+      "name": "下关镇（撤销）",
+      "parent_code": "532901",
+      "level": 4
+    }
+  },
+  {
+    "code": "610117603",
+    "before": {
+      "name": "榆楚镇（撤销）",
+      "parent_code": "610117",
+      "level": 4
+    }
+  },
+  {
+    "code": "610118613",
+    "before": {
+      "name": "天桥镇（撤销）",
+      "parent_code": "610118",
+      "level": 4
+    }
+  },
+  {
+    "code": "610422601",
+    "before": {
+      "name": "安乐镇（撤销）",
+      "parent_code": "610422",
+      "level": 4
+    }
+  },
+  {
+    "code": "610426603",
+    "before": {
+      "name": "仪井镇（撤销）",
+      "parent_code": "610426",
+      "level": 4
+    }
+  },
+  {
+    "code": "610426606",
+    "before": {
+      "name": "窦家镇（撤销）",
+      "parent_code": "610426",
+      "level": 4
+    }
+  },
+  {
+    "code": "610426608",
+    "before": {
+      "name": "御驾宫镇（撤销）",
+      "parent_code": "610426",
+      "level": 4
+    }
+  },
+  {
+    "code": "610426609",
+    "before": {
+      "name": "永太镇（撤销）",
+      "parent_code": "610426",
+      "level": 4
+    }
+  },
+  {
+    "code": "610428607",
+    "before": {
+      "name": "地掌镇（撤销）",
+      "parent_code": "610428",
+      "level": 4
+    }
+  },
+  {
+    "code": "610429608",
+    "before": {
+      "name": "丈八寺镇（撤销）",
+      "parent_code": "610429",
+      "level": 4
+    }
+  },
+  {
+    "code": "610430602",
+    "before": {
+      "name": "马家镇（撤销）",
+      "parent_code": "610430",
+      "level": 4
+    }
+  },
+  {
+    "code": "610430608",
+    "before": {
+      "name": "胡家庙镇（撤销）",
+      "parent_code": "610430",
+      "level": 4
+    }
+  },
+  {
+    "code": "610430610",
+    "before": {
+      "name": "卜家镇（撤销）",
+      "parent_code": "610430",
+      "level": 4
+    }
+  },
+  {
+    "code": "610430611",
+    "before": {
+      "name": "固贤镇（撤销）",
+      "parent_code": "610430",
+      "level": 4
+    }
+  },
+  {
+    "code": "610522605",
+    "before": {
+      "name": "安乐镇（撤销）",
+      "parent_code": "610522",
+      "level": 4
+    }
+  },
+  {
+    "code": "610523624",
+    "before": {
+      "name": "平民镇（撤销）",
+      "parent_code": "610523",
+      "level": 4
+    }
+  },
+  {
+    "code": "610527609",
+    "before": {
+      "name": "云台镇（撤销）",
+      "parent_code": "610527",
+      "level": 4
+    }
+  },
+  {
+    "code": "610528616",
+    "before": {
+      "name": "小惠镇（撤销）",
+      "parent_code": "610528",
+      "level": 4
+    }
+  },
+  {
+    "code": "610602604",
+    "before": {
+      "name": "梁村乡（撤销）",
+      "parent_code": "610602",
+      "level": 4
+    }
+  },
+  {
+    "code": "610621600",
+    "before": {
+      "name": "郭旗乡（撤销）",
+      "parent_code": "610621",
+      "level": 4
+    }
+  },
+  {
+    "code": "610627600",
+    "before": {
+      "name": "城关镇（撤销）",
+      "parent_code": "610627",
+      "level": 4
+    }
+  },
+  {
+    "code": "610629601",
+    "before": {
+      "name": "黄章乡（撤销）",
+      "parent_code": "610629",
+      "level": 4
+    }
+  },
+  {
+    "code": "610629604",
+    "before": {
+      "name": "杨舒乡（撤销）",
+      "parent_code": "610629",
+      "level": 4
+    }
+  },
+  {
+    "code": "610629608",
+    "before": {
+      "name": "朱牛乡（撤销）",
+      "parent_code": "610629",
+      "level": 4
+    }
+  },
+  {
+    "code": "610723616",
+    "before": {
+      "name": "白石镇（撤销）",
+      "parent_code": "610723",
+      "level": 4
+    }
+  },
+  {
+    "code": "610723617",
+    "before": {
+      "name": "长溪镇（撤销）",
+      "parent_code": "610723",
+      "level": 4
+    }
+  },
+  {
+    "code": "610723618",
+    "before": {
+      "name": "四郎镇（撤销）",
+      "parent_code": "610723",
+      "level": 4
+    }
+  },
+  {
+    "code": "610727600",
+    "before": {
+      "name": "城关镇（撤销）",
+      "parent_code": "610727",
+      "level": 4
+    }
+  },
+  {
+    "code": "610727608",
+    "before": {
+      "name": "何家岩镇（撤销）",
+      "parent_code": "610727",
+      "level": 4
+    }
+  },
+  {
+    "code": "610729600",
+    "before": {
+      "name": "城关镇（撤销）",
+      "parent_code": "610729",
+      "level": 4
+    }
+  },
+  {
+    "code": "610803600",
+    "before": {
+      "name": "横山镇（撤销）",
+      "parent_code": "610803",
+      "level": 4
+    }
+  },
+  {
+    "code": "610825605",
+    "before": {
+      "name": "纪畔乡（撤销）",
+      "parent_code": "610825",
+      "level": 4
+    }
+  },
+  {
+    "code": "610826606",
+    "before": {
+      "name": "韭园沟乡（撤销）",
+      "parent_code": "610826",
+      "level": 4
+    }
+  },
+  {
+    "code": "610827601",
+    "before": {
+      "name": "桥河岔乡（撤销）",
+      "parent_code": "610827",
+      "level": 4
+    }
+  },
+  {
+    "code": "610827604",
+    "before": {
+      "name": "十里铺乡（撤销）",
+      "parent_code": "610827",
+      "level": 4
+    }
+  },
+  {
+    "code": "610831605",
+    "before": {
+      "name": "槐树岔乡（撤销）",
+      "parent_code": "610831",
+      "level": 4
+    }
+  },
+  {
+    "code": "610881600",
+    "before": {
+      "name": "神木镇（撤销）",
+      "parent_code": "610881",
+      "level": 4
+    }
+  },
+  {
+    "code": "611025612",
+    "before": {
+      "name": "东川镇（撤销）",
+      "parent_code": "611025",
+      "level": 4
+    }
+  },
+  {
+    "code": "611025616",
+    "before": {
+      "name": "灵龙镇（撤销）",
+      "parent_code": "611025",
+      "level": 4
+    }
+  },
+  {
+    "code": "620111002",
+    "before": {
+      "name": "下窑街道（撤销）",
+      "parent_code": "620111",
+      "level": 4
+    }
+  },
+  {
+    "code": "620423203",
+    "after": {
+      "name": "寺滩乡",
+      "parent_code": "620423",
+      "level": 4
+    }
+  },
+  {
+    "code": "620622210",
+    "after": {
+      "name": "新堡乡",
+      "parent_code": "620622",
+      "level": 4
+    }
+  },
+  {
+    "code": "620622211",
+    "after": {
+      "name": "干城乡",
+      "parent_code": "620622",
+      "level": 4
+    }
+  },
+  {
+    "code": "620622212",
+    "after": {
+      "name": "横梁乡",
+      "parent_code": "620622",
+      "level": 4
+    }
+  },
+  {
+    "code": "620721204",
+    "after": {
+      "name": "明花乡",
+      "parent_code": "620721",
+      "level": 4
+    }
+  },
+  {
+    "code": "630202100",
+    "before": {
+      "name": "碾伯镇（撤销）",
+      "parent_code": "630202",
+      "level": 4
+    }
+  },
+  {
+    "code": "640324201",
+    "after": {
+      "name": "田老庄乡",
+      "parent_code": "640324",
+      "level": 4
+    }
+  },
+  {
+    "code": "650103611",
+    "before": {
+      "name": "水泥厂街街道（撤销）",
+      "parent_code": "650103",
+      "level": 4
+    }
+  },
+  {
+    "code": "650203006",
+    "after": {
+      "name": "五五新镇街道",
+      "parent_code": "650203",
+      "level": 4
+    }
+  },
+  {
+    "code": "653022201",
+    "after": {
+      "name": "皮拉勒乡",
+      "parent_code": "653022",
+      "level": 4
+    }
+  },
+  {
+    "code": "653022203",
+    "after": {
+      "name": "喀热开其克乡",
+      "parent_code": "653022",
+      "level": 4
+    }
+  },
+  {
+    "code": "653022609",
+    "before": {
+      "name": "库斯拉甫乡（撤销）",
+      "parent_code": "653022",
+      "level": 4
+    }
+  },
+  {
+    "code": "653121203",
+    "after": {
+      "name": "布拉克苏乡",
+      "parent_code": "653121",
+      "level": 4
+    }
+  },
+  {
+    "code": "653122203",
+    "after": {
+      "name": "巴合齐乡",
+      "parent_code": "653122",
+      "level": 4
+    }
+  },
+  {
+    "code": "653124999",
+    "after": {
+      "name": "奎依巴格区公所",
+      "parent_code": "653124",
+      "level": 4
+    }
+  },
+  {
+    "code": "653126109",
+    "after": {
+      "name": "新华镇",
+      "parent_code": "653126",
+      "level": 4
+    }
+  },
+  {
+    "code": "653126110",
+    "after": {
+      "name": "宝玉镇",
+      "parent_code": "653126",
+      "level": 4
+    }
+  },
+  {
+    "code": "653126111",
+    "after": {
+      "name": "永康镇",
+      "parent_code": "653126",
+      "level": 4
+    }
+  },
+  {
+    "code": "653126112",
+    "after": {
+      "name": "玉叶镇",
+      "parent_code": "653126",
+      "level": 4
+    }
+  },
+  {
+    "code": "653131212",
+    "after": {
+      "name": "布伦木沙乡",
+      "parent_code": "653131",
+      "level": 4
+    }
+  },
+  {
+    "code": "654203109",
+    "before": {
+      "name": "三道河子镇（撤销）",
+      "parent_code": "654203",
+      "level": 4
+    }
+  },
+  {
+    "code": "659013100",
+    "before": {
+      "name": "四十一团草湖镇",
+      "parent_code": "659013",
+      "level": 4
+    },
+    "after": {
+      "name": "草湖镇",
+      "parent_code": "659013",
+      "level": 4
+    }
+  },
+  {
+    "code": "659013101",
+    "before": {
+      "name": "四十二团龙口镇",
+      "parent_code": "659013",
+      "level": 4
+    },
+    "after": {
+      "name": "龙口镇",
+      "parent_code": "659013",
+      "level": 4
+    }
+  },
+  {
+    "code": "659013102",
+    "before": {
+      "name": "伽师总场嘉和镇",
+      "parent_code": "659013",
+      "level": 4
+    },
+    "after": {
+      "name": "嘉和镇",
+      "parent_code": "659013",
+      "level": 4
+    }
+  },
+  {
+    "code": "659013103",
+    "before": {
+      "name": "东风农场东风镇",
+      "parent_code": "659013",
+      "level": 4
+    },
+    "after": {
+      "name": "东风镇",
+      "parent_code": "659013",
+      "level": 4
+    }
+  },
+  {
+    "code": "659013104",
+    "before": {
+      "name": "托云牧场兴边镇",
+      "parent_code": "659013",
+      "level": 4
+    },
+    "after": {
+      "name": "兴边镇",
+      "parent_code": "659013",
+      "level": 4
+    }
+  },
+  {
+    "code": "659013105",
+    "before": {
+      "name": "红旗农场红石榴镇",
+      "parent_code": "659013",
+      "level": 4
+    },
+    "after": {
+      "name": "红石榴镇",
+      "parent_code": "659013",
       "level": 4
     }
   }

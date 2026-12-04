@@ -1,7 +1,7 @@
 {
   "dataDate": "2025-12-31",
   "sourceUrl": "https://dmfw.mca.gov.cn/XzqhVersionPublish.html",
-  "previousSha256": "967bcb1f3401333548af79b29c692382658aa20b08fc1557740b4a466792fa4f",
+  "previousSha256": "c231905c4f067ff877628f740a5b50cfa0b3eab1431b13edc0b4ad0ee03909f1",
   "previousDataDate": "2025-12-31",
   "branches": {
     "110101": {
@@ -197,7 +197,7 @@
     "1307": {
       "countyCount": 16,
       "townCount": 233,
-      "codesSha256": "0828e35aa2d37d444078da8517a43601e1187c2f01fb11fca3413e7b85c7f077"
+      "codesSha256": "b684a810523e09c256deee587229644f470d7baa8c3983c538c904951f2fa0f5"
     },
     "1308": {
       "countyCount": 11,
@@ -231,13 +231,13 @@
     },
     "1403": {
       "countyCount": 5,
-      "townCount": 43,
-      "codesSha256": "ea878c00bc20a6c83c2cf0f5d367209a224154e9d9f64a0b94ca96be574665f4"
+      "townCount": 42,
+      "codesSha256": "d32f587d1547ac785a89d98e6aed28284992123e8f7f77c4c71ae1a044ca1fac"
     },
     "1404": {
       "countyCount": 12,
-      "townCount": 131,
-      "codesSha256": "d2781163e59147e633fab0ca75f062ff22759065926ca54c897a38304c02f776"
+      "townCount": 128,
+      "codesSha256": "39998c4708310885b894a60ac63b3621c36c54d6a9bec37f6c492e76979cdc4a"
     },
     "1405": {
       "countyCount": 6,
@@ -261,13 +261,13 @@
     },
     "1409": {
       "countyCount": 14,
-      "townCount": 166,
-      "codesSha256": "8d6f66be7554a85edbbf549d1f1ef72f08584a750ca366057b3e29dc4f88ac47"
+      "townCount": 164,
+      "codesSha256": "05b6a65aa6a88672d6b8efc2b222bf75f0451d21a0434085902a0047a7d0774a"
     },
     "1410": {
       "countyCount": 17,
-      "townCount": 158,
-      "codesSha256": "14a3a48e06b815a4dc91e919cd680321bec894f18dc6883fabc603c1556bc8f1"
+      "townCount": 157,
+      "codesSha256": "3c64b3ecf834507adf5a320a3fae537599a6d2dbd5ea8ae17ced0282e7859d1f"
     },
     "1411": {
       "countyCount": 13,
@@ -356,8 +356,8 @@
     },
     "2105": {
       "countyCount": 6,
-      "townCount": 50,
-      "codesSha256": "fb3b0961ef928ef689a8ae2d084651fbb2346ee12ad0ca3e2939d3df182e504d"
+      "townCount": 49,
+      "codesSha256": "142588e7a88645da6488b21390e3d3eb0cbdc09159f6a4ef9feeffc3a258d130"
     },
     "2106": {
       "countyCount": 6,
@@ -381,8 +381,8 @@
     },
     "2110": {
       "countyCount": 7,
-      "townCount": 53,
-      "codesSha256": "711e911b45aca52b6374aa9a40d360d4c00086e4adec28194525f5832cac62c3"
+      "townCount": 50,
+      "codesSha256": "12865d52f9f3b902ecfae1eee8b484b02b761147357163f133537c99c64d9e27"
     },
     "2111": {
       "countyCount": 4,
@@ -396,18 +396,18 @@
     },
     "2113": {
       "countyCount": 7,
-      "townCount": 157,
-      "codesSha256": "d980fe2084a683c839fda09e8f34e82a63d5b2b4d74de74cfa3b3b5845f9c6d2"
+      "townCount": 156,
+      "codesSha256": "c2d3a092615cabac2ba27c1e8d78360c5803280730a0e25b9c4ec3c8843ea7d4"
     },
     "2114": {
       "countyCount": 6,
-      "townCount": 123,
-      "codesSha256": "74f80cd45605d4070c9d803835c73a76f28eed26245e9b090965579c5c9b92b5"
+      "townCount": 121,
+      "codesSha256": "fe0ce9ca8f6be362f8882ff6b785180335f51527aad8f0670e9d8645f38e8b16"
     },
     "2201": {
       "countyCount": 11,
-      "townCount": 225,
-      "codesSha256": "e545cf79e5e11a73dd7e11fec8fe6cf219a311a34a014c314757ab4a1897af61"
+      "townCount": 222,
+      "codesSha256": "c80163ede350b4fc339875d97495a5bcee36b65639d248b8523a0fe9569f0352"
     },
     "2202": {
       "countyCount": 9,
@@ -451,8 +451,8 @@
     },
     "2301": {
       "countyCount": 18,
-      "townCount": 307,
-      "codesSha256": "f2aca51aaad41258c4ee72316b23d16b17e412b5c21fab24f988858f33b64d2a"
+      "townCount": 304,
+      "codesSha256": "19ff7f13fb3a6b835831d77285033617a355795d8e40e06594f00b3894db2127"
     },
     "2302": {
       "countyCount": 16,
@@ -506,8 +506,8 @@
     },
     "2312": {
       "countyCount": 10,
-      "townCount": 173,
-      "codesSha256": "9e2c41778276fc2b10501c62f2e02a77b24123e3fe5238f3b8af1392b3d502b5"
+      "townCount": 172,
+      "codesSha256": "99bb590c9df51720a5a499f88b5f28cab53eac5b43f0d79aba26cef228a4b75e"
     },
     "2327": {
       "countyCount": 3,
@@ -601,23 +601,23 @@
     },
     "3202": {
       "countyCount": 7,
-      "townCount": 76,
-      "codesSha256": "1f4232a2a4e00ded850d295f66fa601fea452bf4a524eee0e7b81a5b83fbca5e"
+      "townCount": 75,
+      "codesSha256": "6612ad92678267ae1fd1a9462fe63b6e1c4ef6ae5b6d2d51ef936404e7f05113"
     },
     "3203": {
       "countyCount": 10,
-      "townCount": 168,
-      "codesSha256": "b581380258b03f5fa6fef797f8f1b7c91d13bf3e82dbec5e5f7ad8dfe327fcee"
+      "townCount": 167,
+      "codesSha256": "2f32fbc6475583347e459ea92a9f41d06ab26aab4a00c4b668b6c1eadb4d7452"
     },
     "3204": {
       "countyCount": 6,
-      "townCount": 63,
-      "codesSha256": "2aed163ca69ac290570f33cd65ed0b79a92c0cf2b6fc421f736a11f662de262b"
+      "townCount": 62,
+      "codesSha256": "ea9e2a50739412fef247b4b50df0120ef91599e705e69e59af4169e6040e2126"
     },
     "3205": {
       "countyCount": 9,
-      "townCount": 100,
-      "codesSha256": "a1686e969ca6f9efa98a028f859455fc605af0b58c6d850ee653c86adcc591da"
+      "townCount": 97,
+      "codesSha256": "6cdadd8ec9c3b4471d26c0e57aaf540c5c4ae9f99c261dc9a788c84393454d24"
     },
     "3206": {
       "countyCount": 7,
@@ -656,8 +656,8 @@
     },
     "3213": {
       "countyCount": 5,
-      "townCount": 96,
-      "codesSha256": "96eff46a791999b91cba83c5eb02c87161853e34591c6c7398db536122d5d243"
+      "townCount": 95,
+      "codesSha256": "94b70bc4ec7518e7eac9262c5ddf52cfdf77b7a1f41d89c1803e229cddb1b048"
     },
     "3301": {
       "countyCount": 13,
@@ -676,28 +676,28 @@
     },
     "3304": {
       "countyCount": 7,
-      "townCount": 69,
-      "codesSha256": "e885028b7d34901b5dc14a8ed1883b913ccd51742bff82d52d1da80f00adaa66"
+      "townCount": 73,
+      "codesSha256": "2d2b8a7621c572478d8d198551933d0321983868c1827fe18f5ace09ed82b51c"
     },
     "3305": {
       "countyCount": 5,
-      "townCount": 73,
-      "codesSha256": "d7f63eb6ae5ff19421405acc73e10637810633cdd1de57df86e3f4ca76545cc1"
+      "townCount": 72,
+      "codesSha256": "c612946cba95b3fc33bca9a79e1f8841afc22f9686d621da767b6061edfdc7b9"
     },
     "3306": {
       "countyCount": 6,
-      "townCount": 104,
-      "codesSha256": "8fa731022770db28a016919461b6b18c55267859718076755aa10e5ebe524f8d"
+      "townCount": 103,
+      "codesSha256": "ccfe7add6a70afe15c56370785a82d1ef738abf4f45460740854ef679560411c"
     },
     "3307": {
       "countyCount": 9,
-      "townCount": 147,
-      "codesSha256": "75c1b306e1feaa5daf5fb69889d7f44e34ea0eb850f1c9ee6bd9fb920d9c0731"
+      "townCount": 146,
+      "codesSha256": "e8a1c9b06ae01f11e0c71f0f0e4f39a989e1be64802a44aa54a12228722598a8"
     },
     "3308": {
       "countyCount": 6,
-      "townCount": 97,
-      "codesSha256": "d355e35b8b937cacf330c99563c50711074c77f60e4cbb698545ce9cd4d24b69"
+      "townCount": 105,
+      "codesSha256": "c9363c87a762fe06609a60b1e5126f8d6f45210cf7ce37c64ef4b3946fe99c73"
     },
     "3309": {
       "countyCount": 4,
@@ -716,8 +716,8 @@
     },
     "3401": {
       "countyCount": 9,
-      "townCount": 140,
-      "codesSha256": "7759d10872a31ad681fa5a2f0787a7c9ec810a8891494892b427b132f4606485"
+      "townCount": 142,
+      "codesSha256": "94355de0547146c00bd21e95b6a915563131e5d2cd9b5a670410e86e7e3b0cbe"
     },
     "3402": {
       "countyCount": 7,
@@ -726,8 +726,8 @@
     },
     "3403": {
       "countyCount": 7,
-      "townCount": 77,
-      "codesSha256": "1cde9c7e16b73d8b69aa3c460a56170ec6637c62f4f5f809b00e9f30c94aa5fc"
+      "townCount": 80,
+      "codesSha256": "54e51dcf7e242ea2cea9b86e4ea5845610ead032fb8d9f5258b883b54a77dbaf"
     },
     "3404": {
       "countyCount": 7,
@@ -751,18 +751,18 @@
     },
     "3408": {
       "countyCount": 10,
-      "townCount": 154,
-      "codesSha256": "00df9e5bdc9becd72bbd4570670b825b886ce4fbc43b54df5ab7991ddeb0682e"
+      "townCount": 157,
+      "codesSha256": "8ab7efbdcb28cf7b31bb1afa6c17cd2ad9cf10bce2e25bbd9c3b331ec83d08d3"
     },
     "3410": {
       "countyCount": 7,
-      "townCount": 105,
-      "codesSha256": "a1de80b0855fbc09ba01b67adadfedef962a0791e3a27b312b3e18d09242ecc0"
+      "townCount": 107,
+      "codesSha256": "2bb2c7a8de5f823dae3b5e61346aea497e77d3da32016dc5123a5192a36d98f1"
     },
     "3411": {
       "countyCount": 8,
-      "townCount": 117,
-      "codesSha256": "c7d7094148883dfc90ffe68c27a1614a7d959377964e25e932d49980eb5089cf"
+      "townCount": 119,
+      "codesSha256": "14a9ddc29e177ebaceeea4fded4e90aab9e19730decd6c24156657c90592e67b"
     },
     "3412": {
       "countyCount": 8,
@@ -771,28 +771,28 @@
     },
     "3413": {
       "countyCount": 5,
-      "townCount": 112,
-      "codesSha256": "9b652b01171dc306830921d62ea6ea0167ce0f0a41dd98b9ea1d8ec3ca8167f1"
+      "townCount": 118,
+      "codesSha256": "45dc52ee63a82ee93ecd1c90fc41ad292593a46ca8bc03d7f15038212de5f3e2"
     },
     "3415": {
       "countyCount": 7,
-      "townCount": 141,
-      "codesSha256": "ba1fa1eaaf0a835a7e5ed933a1f81cc8f9bc9517e5a3ec34d8e2a84b32a6ff66"
+      "townCount": 142,
+      "codesSha256": "33402f8d8e1e9e3190a08ea7b5644a6a1102ebf3644181e235baba55eb4fb6c7"
     },
     "3416": {
       "countyCount": 4,
-      "townCount": 88,
-      "codesSha256": "fc5642397d58043b00f11ef4164a5b7b6794f1346cc0cbc14647759810e8d66b"
+      "townCount": 91,
+      "codesSha256": "e2e395e1ebcdff453b7643b1e633dbec322a997d67be3d2a7a266ec18bd3c1cc"
     },
     "3417": {
       "countyCount": 4,
-      "townCount": 56,
-      "codesSha256": "e40de503af501714707ac3f15fc873ec8f5b5f9da07be46cce3b853d3f9a1d77"
+      "townCount": 58,
+      "codesSha256": "863d4ed8d6d376a0415229add5e0e443a9312c2e119ea19694669fac840ff4d3"
     },
     "3418": {
       "countyCount": 7,
-      "townCount": 99,
-      "codesSha256": "6633c741f708ac2818ab8642410e54f647276c691f2eaed51810c1d242f8ebd0"
+      "townCount": 105,
+      "codesSha256": "c2f1d52ee8f1ad951a68adebeaa0a7fb0156ece214c8362a52816fe9ea99e0de"
     },
     "3501": {
       "countyCount": 13,
@@ -821,18 +821,18 @@
     },
     "3506": {
       "countyCount": 11,
-      "townCount": 123,
-      "codesSha256": "cf76bbe76d1ccb750f3613a6fac356bb4f403727f19ff9a03f3b983d22db7e21"
+      "townCount": 126,
+      "codesSha256": "0657b3fcc852c16e706eee27b7b648586c7a5b05af2ef5b9168cf438cce7ccea"
     },
     "3507": {
       "countyCount": 10,
-      "townCount": 142,
-      "codesSha256": "e0a738b4453555c419635fb4e18bf033a19a87c91670b9c162729432a45b68a4"
+      "townCount": 144,
+      "codesSha256": "f7c193da851e8f431d2e8f3b5b09f1c767c63e3f159a26dc16815f18357f3756"
     },
     "3508": {
       "countyCount": 7,
-      "townCount": 132,
-      "codesSha256": "8032935186babd2fdb6f058d718358136146e1a3e70b9eada9b9b332bced89c2"
+      "townCount": 133,
+      "codesSha256": "6fc3324a90e04c39ee9e26723e45a8b7e5b6551dce9d25a87c5df78a6d8628ed"
     },
     "3509": {
       "countyCount": 9,
@@ -1156,8 +1156,8 @@
     },
     "4302": {
       "countyCount": 9,
-      "townCount": 106,
-      "codesSha256": "96509985b0973774d782f668700b73fcf8301a36f638628300a9898fefbf4fa5"
+      "townCount": 107,
+      "codesSha256": "78b4c9825a96489638218ae8f3e724c0d36fb76b41a3750868ed0fddb89fcaac"
     },
     "4303": {
       "countyCount": 5,
@@ -1171,8 +1171,8 @@
     },
     "4305": {
       "countyCount": 12,
-      "townCount": 206,
-      "codesSha256": "cdf36418e8750905de1bf315c43f4c84204fc9285d0668f1269b5c3ffc78343e"
+      "townCount": 202,
+      "codesSha256": "5a4fd842f757cfb28d61a6266dddb0d27bb37c499239aadecc650e829bb7e66e"
     },
     "4306": {
       "countyCount": 9,
@@ -1181,33 +1181,33 @@
     },
     "4307": {
       "countyCount": 9,
-      "townCount": 173,
-      "codesSha256": "4d21d52a380f04741692ce402178208427117b43e65ab14f5cc3b02d625ba6ee"
+      "townCount": 169,
+      "codesSha256": "d9a0cae1809e9592cc198bd90cfaf91b1a9a4cce4faa6eba4e5547f2be701901"
     },
     "4308": {
       "countyCount": 4,
       "townCount": 79,
-      "codesSha256": "470c5b88c7693afab5e15c204101f58f870f1cae266c9c406568c4c045db990e"
+      "codesSha256": "4bc8df4665f1bd30b769354397aca832fcb4a8ee6f1a5e257cf59375e84af93d"
     },
     "4309": {
       "countyCount": 6,
-      "townCount": 94,
-      "codesSha256": "2c44dfe5539d1c211079320ed3cdee6df3d05508fbbb32145d49c1c64ad01e24"
+      "townCount": 92,
+      "codesSha256": "d51b27f614ebb83e68c6153491a668ae2bb2bc1db4d73e0be60b9fe53a576cf3"
     },
     "4310": {
       "countyCount": 11,
-      "townCount": 161,
-      "codesSha256": "668b810aa492c20641f26aeadb51caa94f81d5fe152419dfe475ce4e56266edb"
+      "townCount": 159,
+      "codesSha256": "cee6e2b1e4163ca1986e2f8fd90680deca8e3ee4e6c1d17d51c1b8db0e308606"
     },
     "4311": {
       "countyCount": 11,
-      "townCount": 186,
-      "codesSha256": "fc2d152d0fc8ca6293a0662f8cf6bf4f444c0ec90dd273c899573e34134b4dea"
+      "townCount": 182,
+      "codesSha256": "132df408e1decf8284e53c69d270361f1c846ad5172f94eb813efafd3e85dd0a"
     },
     "4312": {
       "countyCount": 12,
-      "townCount": 210,
-      "codesSha256": "1a693dccf382b41c115d1256780ccdcf80f11c8af0768d5262d22b3beff87ef8"
+      "townCount": 204,
+      "codesSha256": "844ed10a660e44cb28cc540137ea37ce51ff0b534e759f482bdb28c43c07836c"
     },
     "4313": {
       "countyCount": 5,
@@ -1221,13 +1221,13 @@
     },
     "4401": {
       "countyCount": 11,
-      "townCount": 178,
-      "codesSha256": "57023ae8e5e0e05d6adfcde04dbaadd5b97027166a379a491b53cac27d55293c"
+      "townCount": 177,
+      "codesSha256": "d2ad95ce753ef5b08fbd90737bae25580a31cabe12064861e7480ac9b5d6b19c"
     },
     "4402": {
       "countyCount": 10,
-      "townCount": 103,
-      "codesSha256": "275e8833d731f4a1957a05606147e51a3f0a5a358f89c911b22dfb755657367e"
+      "townCount": 107,
+      "codesSha256": "01b7fc7a65054b21eab062c63838fb559e1eade908173ef7a54a771919862b5d"
     },
     "4403": {
       "countyCount": 9,
@@ -1266,8 +1266,8 @@
     },
     "4412": {
       "countyCount": 8,
-      "townCount": 99,
-      "codesSha256": "0c790f5aac89e53bee6d89d0d16634278f827d7459c3d7f42e54b8631886557e"
+      "townCount": 108,
+      "codesSha256": "f3e8fae0af8074fd3d312d76b76cd0d31c3fe7acfad1983b01928a037fa1a9bb"
     },
     "4413": {
       "countyCount": 5,
@@ -1281,8 +1281,8 @@
     },
     "4415": {
       "countyCount": 4,
-      "townCount": 53,
-      "codesSha256": "72e15248eabf5edd55e0d9acdbeb650dc17b7ac991cee2af9b0958464e8d8473"
+      "townCount": 54,
+      "codesSha256": "81ee350c2ebec521d919717296e19e41c81380b4c6a7cabe98ce8f88d9f0a7ff"
     },
     "4416": {
       "countyCount": 6,
@@ -1491,8 +1491,8 @@
     },
     "500101": {
       "countyCount": 0,
-      "townCount": 52,
-      "codesSha256": "9461442660391efc060f5d81463807eec4639feb8b81bacd1af137e9fe565053"
+      "townCount": 60,
+      "codesSha256": "9b3f97c4b54e81780482d880ad2d53b5c321f4ada01600dc72fa0a6150f245e4"
     },
     "500102": {
       "countyCount": 0,
@@ -1526,8 +1526,8 @@
     },
     "500109": {
       "countyCount": 0,
-      "townCount": 22,
-      "codesSha256": "16e2db23ee9c6bcf5655bc4cd6f77cc2ef85e8eb6f0752aeae23cbebd4bab0ef"
+      "townCount": 17,
+      "codesSha256": "eede4bea3bd3c43f4e323675e31ccae2e8f578db75db53c550547e9d671f7c87"
     },
     "500110": {
       "countyCount": 0,
@@ -1606,8 +1606,8 @@
     },
     "500156": {
       "countyCount": 0,
-      "townCount": 27,
-      "codesSha256": "13992b565e756e2577fc12665b2d8c004bb5b58c5a3ee88c965c3f7b65057865"
+      "townCount": 26,
+      "codesSha256": "5f78015f20faffcd592eb838d7ddf9005dfcc363c3ea0f79008193b83b4c7e1f"
     },
     "500157": {
       "countyCount": 0,
@@ -1621,8 +1621,8 @@
     },
     "500230": {
       "countyCount": 0,
-      "townCount": 30,
-      "codesSha256": "0c842ef96ddd44bfbe2d48da71ae8a5a2adf700a7f6b9019db433e8194870bc9"
+      "townCount": 31,
+      "codesSha256": "d2cffc7954d911fd312a7388cc723d6a0dc048f969aa1a2aa628811ba43d016b"
     },
     "500231": {
       "countyCount": 0,
@@ -1646,8 +1646,8 @@
     },
     "500237": {
       "countyCount": 0,
-      "townCount": 26,
-      "codesSha256": "e96c6f8e8bdd5891560db0ced61fb12255be9c85fd8357d7e441972986834df1"
+      "townCount": 27,
+      "codesSha256": "7f89ade9364891718371ebf2789e273fe9cbd913da9610fb4510759a020c764b"
     },
     "500238": {
       "countyCount": 0,
@@ -1671,13 +1671,13 @@
     },
     "500243": {
       "countyCount": 0,
-      "townCount": 39,
-      "codesSha256": "d95fe9b90ab55257979f52c796c05631440042b6e95d019ca3648cfd1b259e98"
+      "townCount": 41,
+      "codesSha256": "776d05846c456f0a8a8b4b860e59de60533f1872a8d7d5c73f635dc185b1434e"
     },
     "5101": {
       "countyCount": 20,
-      "townCount": 266,
-      "codesSha256": "4c09f7b9218577014a79ad956f02ec353fb45e9b1298615235e95892beccf204"
+      "townCount": 261,
+      "codesSha256": "572c6ddb64fdba8cc9e8777454aabd7a34d243922310d1fa20c66a6b1985d26a"
     },
     "5103": {
       "countyCount": 6,
@@ -1686,18 +1686,18 @@
     },
     "5104": {
       "countyCount": 5,
-      "townCount": 50,
-      "codesSha256": "8b2237b03d917a202d4cd1371b3d3b657a0555c98038b12f903a3b8af885accd"
+      "townCount": 49,
+      "codesSha256": "081439fa6a3b753d2220c9d0601192934ee5f8a12482ccec7c78b18ea754b097"
     },
     "5105": {
       "countyCount": 7,
-      "townCount": 130,
-      "codesSha256": "58a71cca7325005f0b59968b85a0bef1d9679d89012d43f8fe36a928a66a188a"
+      "townCount": 126,
+      "codesSha256": "f41b457181515f156dfd1790316d9633a7dda4b9c7c27b60eab9159d9034c712"
     },
     "5106": {
       "countyCount": 6,
-      "townCount": 86,
-      "codesSha256": "ff05ace17966926bf005d42f9aceb898797668e78f0fc8b0110e2744cce94043"
+      "townCount": 84,
+      "codesSha256": "c71ccb21cfaa87d8de83b1e2ac124445f1274610ad9fd7a05799b3a92a6edbf0"
     },
     "5107": {
       "countyCount": 9,
@@ -1711,28 +1711,28 @@
     },
     "5109": {
       "countyCount": 5,
-      "townCount": 96,
-      "codesSha256": "2d6bf8c41d29cf5496c1dc90b9373dc78270652b3ae3ed2a24ec402993bff435"
+      "townCount": 95,
+      "codesSha256": "37c3d873f9c160d1e0c42087982eb6c8e0f6b9dac158a25285b56bd10ac695e1"
     },
     "5110": {
       "countyCount": 5,
-      "townCount": 85,
-      "codesSha256": "964c741a0da0f073cf050aee896a464f328b06c52ab81ab33e032a1ef4e9abbf"
+      "townCount": 83,
+      "codesSha256": "13b98676ad86b23bfcd5d4c04122abc51b3a5e071461f02e1108badb50976765"
     },
     "5111": {
       "countyCount": 11,
-      "townCount": 137,
-      "codesSha256": "9e1c6ce4badf9829188f57f72cdcce223fa6e82e0dd21217b8608914a0201570"
+      "townCount": 132,
+      "codesSha256": "06bebb8fe96b298e121a672e0049c708c68b354a7a44943e41fcb303b63b97ef"
     },
     "5113": {
       "countyCount": 9,
-      "townCount": 243,
-      "codesSha256": "d32c8a444044b577e8dc9d2f66dc5204150f8e5aa7ad4cdbf2eaf63695c21a0a"
+      "townCount": 242,
+      "codesSha256": "87452b1760f1d7b21c2e9b1c5e8d43b837e9dae9331dcbf7b3d2b0e141df7c2c"
     },
     "5114": {
       "countyCount": 6,
-      "townCount": 81,
-      "codesSha256": "3118da75fadf0dbee5b8f4dc265bed92a3133aa10ea6adbd2cab40fc4b619092"
+      "townCount": 80,
+      "codesSha256": "155a2bb5ddc29de7c00b6e02ee43da74eb415bdfb2d7316f0d90ec9f7c52cd31"
     },
     "5115": {
       "countyCount": 10,
@@ -1741,58 +1741,58 @@
     },
     "5116": {
       "countyCount": 6,
-      "townCount": 126,
-      "codesSha256": "084bf7d3a59c8187b0646cd3555280ddbca537cb9f113b9be101015656d70631"
+      "townCount": 124,
+      "codesSha256": "41aa0eb2553da240e81c082dcb7872e14a5f24212db4939acc084c6b26afe02c"
     },
     "5117": {
       "countyCount": 7,
-      "townCount": 210,
-      "codesSha256": "df0236eda160be15c208dd53402451fe6976c7367aec612b7284ac5dbf6da659"
+      "townCount": 200,
+      "codesSha256": "d8fe509efb4ae2bc3f199750dceaf1e6e1b4225ac8e9a2caac28c9e9e235ba9a"
     },
     "5118": {
       "countyCount": 8,
-      "townCount": 99,
-      "codesSha256": "a0b811eeb824967f548b7fed30a7559350738a0302ea7c8d21c21209d14817fc"
+      "townCount": 96,
+      "codesSha256": "d43c5c1b82a8218a98e3cf8396452cbbed81d967053f77255d6d98648bcbdb32"
     },
     "5119": {
       "countyCount": 5,
-      "townCount": 145,
-      "codesSha256": "3762132561252a18c4be567ab7c936d3654b7e3c041e9441aeae8f35f768ac29"
+      "townCount": 138,
+      "codesSha256": "20176fbd340f060220515d6fd7f8425d13f127728f11a6a3b52ddd4841442be7"
     },
     "5120": {
       "countyCount": 3,
-      "townCount": 92,
-      "codesSha256": "f97efc34eb37dd0e9b267d104b329e0117f57eb04bc7cb515f704de0f09da7e0"
+      "townCount": 89,
+      "codesSha256": "9a8e0e2c4f8d896d94f772e21238c572c8bb513771f2b45d7b328b965cf92bed"
     },
     "5132": {
       "countyCount": 13,
-      "townCount": 176,
-      "codesSha256": "63c3919c7478d821831793d780802df78730695182ebaa0dbd52f63c5f4fcbd6"
+      "townCount": 171,
+      "codesSha256": "b5ddc9aa0908a61aff8858f4d025d80d91c34fe663e5ba4f990922d21830fb8f"
     },
     "5133": {
       "countyCount": 18,
-      "townCount": 291,
-      "codesSha256": "b895d0ce440d7c3a332f9229d83f912ed8be14f6051064ac82acb71b1a163d89"
+      "townCount": 289,
+      "codesSha256": "eedba2775dedaa5514ece59b406f0518b0a624a86b81fa7fec15cb0703fc8b6d"
     },
     "5134": {
       "countyCount": 17,
-      "townCount": 335,
-      "codesSha256": "088eee679b49ce47642a867080e54d87c64b7ae7f7c8c2b2627dfb226fb02ed7"
+      "townCount": 308,
+      "codesSha256": "aa123b9df425a11527092dc33dbbb528c084e477a5335cf7098c5d1c5602f624"
     },
     "5201": {
       "countyCount": 10,
-      "townCount": 147,
-      "codesSha256": "ddf3e21274c0ba4a43f850ba14fc26e445e9ef47489585d488bf2a397079a1bb"
+      "townCount": 146,
+      "codesSha256": "2514952e25ee1850d59f4d2b3852ef6ce30d304b3f4d7fb590a93bd673e9d983"
     },
     "5202": {
       "countyCount": 4,
-      "townCount": 95,
-      "codesSha256": "1f1870452224dd6cd2adf3135fd0b769c724e12fdde58827b69cc05477589c10"
+      "townCount": 92,
+      "codesSha256": "b4895ba676be93fd22fbaf0d90b3bb5476801eb383ccf05ea43539e5c7b1797e"
     },
     "5203": {
       "countyCount": 14,
-      "townCount": 258,
-      "codesSha256": "e8e92f9a9d9c8c1476c4ad210ffc9e99955f7c222576c9e30f4ee056b1fab475"
+      "townCount": 254,
+      "codesSha256": "11d79ce2596247b04cda99e02b02168b3d415a41a9bf49eac12940ba3b6740fd"
     },
     "5204": {
       "countyCount": 6,
@@ -1806,13 +1806,13 @@
     },
     "5206": {
       "countyCount": 10,
-      "townCount": 184,
-      "codesSha256": "d5bc9e737c957a397e5ca431ade2c51839d37c8d656bcde7b9f7cce9e4a3c659"
+      "townCount": 183,
+      "codesSha256": "fd0226a06ea256440a8e11ecfa8c1142cedca493201e114abe780433a241317b"
     },
     "5223": {
       "countyCount": 8,
-      "townCount": 149,
-      "codesSha256": "204ea62cf444db50e79831e075926a5ab67d8f4efb81b77e5409199449035dcd"
+      "townCount": 140,
+      "codesSha256": "ee8fa148bbab1d04ff1f92b9010c992e6e0ce4dddd11ff03cf23507a4a09e102"
     },
     "5226": {
       "countyCount": 16,
@@ -1851,8 +1851,8 @@
     },
     "5307": {
       "countyCount": 5,
-      "townCount": 67,
-      "codesSha256": "3a288805aec4845eef7263957c78b1ba3d1d537d8b5d2fcab5fc56cce922fc86"
+      "townCount": 66,
+      "codesSha256": "976d6a78c8113bf1128c65e3a25cb7cb387043141d43f6091c5badbcebac08fc"
     },
     "5308": {
       "countyCount": 10,
@@ -1861,8 +1861,8 @@
     },
     "5309": {
       "countyCount": 8,
-      "townCount": 77,
-      "codesSha256": "1156a3acd9d7ec14246ce393db2f0f6d894caed9f61eb8c3d13f377510e945d5"
+      "townCount": 79,
+      "codesSha256": "cc7e45149d63c9880bc964dbdabcdd3fd578e4b41465927676c0289b85cbfa42"
     },
     "5323": {
       "countyCount": 10,
@@ -1871,8 +1871,8 @@
     },
     "5325": {
       "countyCount": 13,
-      "townCount": 137,
-      "codesSha256": "93400be6f1dcbcebd00d35e5526657df0787d064677e23f086087b742ed8d1fc"
+      "townCount": 136,
+      "codesSha256": "d4678b567aa870a9b24f8de02ef7fc6719601d696f6174c8582b31ef7a92d566"
     },
     "5326": {
       "countyCount": 8,
@@ -1886,8 +1886,8 @@
     },
     "5329": {
       "countyCount": 12,
-      "townCount": 113,
-      "codesSha256": "10558abcf3df7675e5332970ef974a02073c8440c30db6cde1becf861bb5eaf0"
+      "townCount": 112,
+      "codesSha256": "dbc7e303cc4e676e46a868c76b69f9bba5f88327f018693229218928b43c2a56"
     },
     "5331": {
       "countyCount": 5,
@@ -1941,8 +1941,8 @@
     },
     "6101": {
       "countyCount": 13,
-      "townCount": 174,
-      "codesSha256": "a5f8a1daaf43eb3c63f0b583afda65ca723bb602004c793866ee3e50e787e666"
+      "townCount": 172,
+      "codesSha256": "74ff3df5b3fca817fcea97d517492686f95c08c7157c79e381e83d04fe4b03f1"
     },
     "6102": {
       "countyCount": 4,
@@ -1956,28 +1956,28 @@
     },
     "6104": {
       "countyCount": 14,
-      "townCount": 153,
-      "codesSha256": "1485d2f510c9e64769fea003c9f696c6ceac0a99235eded88d357d282723b9c3"
+      "townCount": 142,
+      "codesSha256": "9e49f1461c631eb0e50e361ddb42017849bc7f27aedfea979cafa45c8b170b8d"
     },
     "6105": {
       "countyCount": 11,
-      "townCount": 137,
-      "codesSha256": "2ee71f08d6b3f63273a56ef0388e05694fc37f2c1072563a89e5fa948dce82ee"
+      "townCount": 133,
+      "codesSha256": "cfa493d36ff7eb04ac4e44b8ab0856b9c6859e2456c5d9db141b6d6a5a3015e3"
     },
     "6106": {
       "countyCount": 13,
-      "townCount": 124,
-      "codesSha256": "567fca9982fb1652e688c9b10cfabbd3f15fa37408f9939922575261912b9984"
+      "townCount": 118,
+      "codesSha256": "1a01c0129d2b7f98484170125c21b586d30db69d16f6edfe77d563bba2866ec2"
     },
     "6107": {
       "countyCount": 11,
-      "townCount": 183,
-      "codesSha256": "49ef8d1ab2f7f31ff63cee36ff1354dc6b1fd8e7595707a476748dab5042f53c"
+      "townCount": 177,
+      "codesSha256": "31db711821d6564e1df302a5fce4cb305a9ce1c4d254ec860e2894c6765f677b"
     },
     "6108": {
       "countyCount": 12,
-      "townCount": 191,
-      "codesSha256": "3636218ffe8edf9a8f90a05c7fcaa014196e56b2484d8b3091a9c007efe56543"
+      "townCount": 184,
+      "codesSha256": "33d4afe77729f17b20f6816f0bc6405e94adc60a20458a3f2efe134ce384bfa0"
     },
     "6109": {
       "countyCount": 10,
@@ -1986,13 +1986,13 @@
     },
     "6110": {
       "countyCount": 7,
-      "townCount": 100,
-      "codesSha256": "7951df8e27ba453041eddf14bc1d5b113cd645ebb4361e0fa3a893ae31ba5ad1"
+      "townCount": 98,
+      "codesSha256": "de17617ad7f865e49b73c37e246b92c670c2f580dd895d1ec01270b0ba996fe7"
     },
     "6201": {
       "countyCount": 8,
-      "townCount": 115,
-      "codesSha256": "e4e8b30669099e3e6f2929eaa75d86265830f3be587221ac769fded67108f418"
+      "townCount": 114,
+      "codesSha256": "e43b4a4927378965af10c531876946d1a07347d4a86ef9192bcfc4622da89f71"
     },
     "6202": {
       "countyCount": 0,
@@ -2006,8 +2006,8 @@
     },
     "6204": {
       "countyCount": 5,
-      "townCount": 78,
-      "codesSha256": "6669ccf6eff1c4ef6a08f8ff42206cac78a93e32a81c9e1b870d170e2081eb9f"
+      "townCount": 79,
+      "codesSha256": "ddb164cadc6ff7afb8e1e1c2494eefdb1a4108ddf3a235d8f5e7d51e5d836ef5"
     },
     "6205": {
       "countyCount": 7,
@@ -2016,13 +2016,13 @@
     },
     "6206": {
       "countyCount": 4,
-      "townCount": 102,
-      "codesSha256": "0cc5857cff165f02adb456c48dc9542836c5ab134db2104faef4b4cd254ca934"
+      "townCount": 105,
+      "codesSha256": "b9b1986b0b3127d163182815b7bb6b2d5ea52311aeb506d1d1a990d3ae1c6aef"
     },
     "6207": {
       "countyCount": 6,
-      "townCount": 65,
-      "codesSha256": "45fccf1c7483844f1609bbf0faf7148d1801797f023906f701f33d9b23ed6a6c"
+      "townCount": 66,
+      "codesSha256": "5abe34e70a91e4a577a386e82fbe394900c863b08845a27ff86a1649ce75bf52"
     },
     "6208": {
       "countyCount": 7,
@@ -2066,8 +2066,8 @@
     },
     "6302": {
       "countyCount": 6,
-      "townCount": 96,
-      "codesSha256": "714851f339c6ad217ae587b77615e4c43477bdd77f1272a9f7954120923e9a21"
+      "townCount": 95,
+      "codesSha256": "7fb2867d6989e08689f612a6dd5f0bf848718290d485a5bf577f893fa8ce54f6"
     },
     "6322": {
       "countyCount": 4,
@@ -2111,8 +2111,8 @@
     },
     "6403": {
       "countyCount": 5,
-      "townCount": 47,
-      "codesSha256": "bdb48dca8cfa226105aabd4d96cdf0db069f591f93fa9df0af7ed1d4c1160d50"
+      "townCount": 48,
+      "codesSha256": "e19c8e8dcc4149c54595e908c0e451332ae19b085e7f6362be2b0ab16005c654"
     },
     "6404": {
       "countyCount": 5,
@@ -2126,13 +2126,13 @@
     },
     "6501": {
       "countyCount": 8,
-      "townCount": 114,
-      "codesSha256": "e44676781f78407f701f156874e1498d11fcbcb0b237f4d96c6b39e836c60c2e"
+      "townCount": 113,
+      "codesSha256": "b0d48a0c8901ff65f4ec1f2a9119615cbca4796b71b547d6feb76b1e3a4cb055"
     },
     "6502": {
       "countyCount": 4,
-      "townCount": 15,
-      "codesSha256": "eff399249cec172d9b6b9c2a5d3a1fb5df9a34d9542f853ce24e399757257411"
+      "townCount": 16,
+      "codesSha256": "f420190054b6701d3a82657d043d97451e606a3e61a38bcdae0aa9cb0eecabbe"
     },
     "6504": {
       "countyCount": 3,
@@ -2166,13 +2166,13 @@
     },
     "6530": {
       "countyCount": 4,
-      "townCount": 38,
-      "codesSha256": "368c65694c727e65dcb9b6ec16d51f7b4cf3400aa43d9a17098bf5390e336b41"
+      "townCount": 39,
+      "codesSha256": "76b355f562f31be286c07ada44389893ea48f7db9c012ec2e2b905c318e1a2a3"
     },
     "6531": {
       "countyCount": 13,
-      "townCount": 186,
-      "codesSha256": "2c792d18a931ad1162e1b51324ae3ede269f3e33f8735c619e526ff08383e8f6"
+      "townCount": 194,
+      "codesSha256": "1781b57faf5c217ae036511fb1e8c98693e15e09b7e2a0f4b1289ba66fee9c08"
     },
     "6532": {
       "countyCount": 10,
@@ -2186,8 +2186,8 @@
     },
     "6542": {
       "countyCount": 7,
-      "townCount": 81,
-      "codesSha256": "e9ee44f1465a48559f1c03ce9432501cfecccc89d03911c64215173728ce2d23"
+      "townCount": 80,
+      "codesSha256": "c9318df82e4f260a3fdc8637486d6e428c7e8c5606eb440728d6e64f34a214f9"
     },
     "6543": {
       "countyCount": 7,
@@ -2261,58 +2261,3614 @@
     }
   },
   "directChecks": {
-    "140213": {
+    "130731": {
       "childCount": 18,
       "missing": [],
       "extra": [],
       "different": []
     },
-    "610628": {
+    "140322": {
+      "childCount": 13,
+      "missing": [],
+      "extra": [],
+      "different": []
+    },
+    "140403": {
+      "childCount": 16,
+      "missing": [],
+      "extra": [],
+      "different": []
+    },
+    "140405": {
+      "childCount": 10,
+      "missing": [],
+      "extra": [],
+      "different": []
+    },
+    "140430": {
+      "childCount": 11,
+      "missing": [],
+      "extra": [],
+      "different": []
+    },
+    "140902": {
+      "childCount": 19,
+      "missing": [],
+      "extra": [],
+      "different": []
+    },
+    "140930": {
+      "childCount": 11,
+      "missing": [],
+      "extra": [],
+      "different": []
+    },
+    "141026": {
+      "childCount": 6,
+      "missing": [],
+      "extra": [],
+      "different": []
+    },
+    "210505": {
+      "childCount": 3,
+      "missing": [],
+      "extra": [],
+      "different": []
+    },
+    "211003": {
+      "childCount": 4,
+      "missing": [],
+      "extra": [],
+      "different": []
+    },
+    "211004": {
+      "childCount": 4,
+      "missing": [],
+      "extra": [],
+      "different": []
+    },
+    "211005": {
+      "childCount": 4,
+      "missing": [],
+      "extra": [],
+      "different": []
+    },
+    "211382": {
+      "childCount": 27,
+      "missing": [],
+      "extra": [],
+      "different": []
+    },
+    "211403": {
+      "childCount": 9,
+      "missing": [],
+      "extra": [],
+      "different": []
+    },
+    "211481": {
+      "childCount": 26,
+      "missing": [],
+      "extra": [],
+      "different": []
+    },
+    "220103": {
+      "childCount": 18,
+      "missing": [],
+      "extra": [],
+      "different": []
+    },
+    "230113": {
+      "childCount": 27,
+      "missing": [],
+      "extra": [],
+      "different": []
+    },
+    "231224": {
+      "childCount": 14,
+      "missing": [],
+      "extra": [],
+      "different": []
+    },
+    "320281": {
+      "childCount": 17,
+      "missing": [],
+      "extra": [],
+      "different": []
+    },
+    "320324": {
+      "childCount": 18,
+      "missing": [],
+      "extra": [],
+      "different": []
+    },
+    "320411": {
+      "childCount": 10,
+      "missing": [],
+      "extra": [],
+      "different": []
+    },
+    "320509": {
+      "childCount": 11,
+      "missing": [],
+      "extra": [],
+      "different": []
+    },
+    "320582": {
+      "childCount": 10,
+      "missing": [],
+      "extra": [],
+      "different": []
+    },
+    "321324": {
+      "childCount": 19,
+      "missing": [],
+      "extra": [],
+      "different": []
+    },
+    "330383": {
+      "childCount": 0,
+      "missing": [],
+      "extra": [],
+      "different": []
+    },
+    "330521": {
+      "childCount": 13,
+      "missing": [],
+      "extra": [],
+      "different": []
+    },
+    "330602": {
+      "childCount": 17,
+      "missing": [],
+      "extra": [],
+      "different": []
+    },
+    "330702": {
+      "childCount": 26,
+      "missing": [],
+      "extra": [],
+      "different": []
+    },
+    "340303": {
+      "childCount": 12,
+      "missing": [],
+      "extra": [],
+      "different": []
+    },
+    "340826": {
+      "childCount": 25,
+      "missing": [],
+      "extra": [],
+      "different": []
+    },
+    "341102": {
+      "childCount": 10,
+      "missing": [],
+      "extra": [],
+      "different": []
+    },
+    "341504": {
+      "childCount": 7,
+      "missing": [],
+      "extra": [],
+      "different": []
+    },
+    "350527": {
+      "childCount": 0,
+      "missing": [],
+      "extra": [],
+      "different": []
+    },
+    "430281": {
+      "childCount": 24,
+      "missing": [],
+      "extra": [],
+      "different": []
+    },
+    "430502": {
+      "childCount": 12,
+      "missing": [],
+      "extra": [],
+      "different": []
+    },
+    "430524": {
+      "childCount": 25,
+      "missing": [],
+      "extra": [],
+      "different": []
+    },
+    "430723": {
+      "childCount": 19,
+      "missing": [],
+      "extra": [],
+      "different": []
+    },
+    "430821": {
+      "childCount": 26,
+      "missing": [],
+      "extra": [],
+      "different": []
+    },
+    "430822": {
+      "childCount": 23,
+      "missing": [],
+      "extra": [],
+      "different": []
+    },
+    "430981": {
+      "childCount": 13,
+      "missing": [],
+      "extra": [],
+      "different": []
+    },
+    "431023": {
+      "childCount": 16,
+      "missing": [],
+      "extra": [],
+      "different": []
+    },
+    "431081": {
+      "childCount": 13,
+      "missing": [],
+      "extra": [],
+      "different": []
+    },
+    "431124": {
+      "childCount": 22,
+      "missing": [],
+      "extra": [],
+      "different": []
+    },
+    "431125": {
+      "childCount": 10,
+      "missing": [],
+      "extra": [],
+      "different": []
+    },
+    "431129": {
+      "childCount": 16,
+      "missing": [],
+      "extra": [],
+      "different": []
+    },
+    "431227": {
+      "childCount": 11,
+      "missing": [],
+      "extra": [],
+      "different": []
+    },
+    "431281": {
+      "childCount": 26,
+      "missing": [],
+      "extra": [],
+      "different": []
+    },
+    "440112": {
+      "childCount": 17,
+      "missing": [],
+      "extra": [],
+      "different": []
+    },
+    "460202": {
+      "childCount": 0,
+      "missing": [],
+      "extra": [],
+      "different": []
+    },
+    "460203": {
+      "childCount": 0,
+      "missing": [],
+      "extra": [],
+      "different": []
+    },
+    "460204": {
+      "childCount": 0,
+      "missing": [],
+      "extra": [],
+      "different": []
+    },
+    "460205": {
+      "childCount": 0,
+      "missing": [],
+      "extra": [],
+      "different": []
+    },
+    "460302": {
+      "childCount": 0,
+      "missing": [],
+      "extra": [],
+      "different": []
+    },
+    "460303": {
+      "childCount": 0,
+      "missing": [],
+      "extra": [],
+      "different": []
+    },
+    "500109": {
+      "childCount": 17,
+      "missing": [],
+      "extra": [],
+      "different": []
+    },
+    "500156": {
+      "childCount": 26,
+      "missing": [],
+      "extra": [],
+      "different": []
+    },
+    "510129": {
+      "childCount": 11,
+      "missing": [],
+      "extra": [],
+      "different": []
+    },
+    "510181": {
+      "childCount": 11,
+      "missing": [],
+      "extra": [],
+      "different": []
+    },
+    "510422": {
+      "childCount": 12,
+      "missing": [],
+      "extra": [],
+      "different": []
+    },
+    "510502": {
+      "childCount": 15,
+      "missing": [],
+      "extra": [],
+      "different": []
+    },
+    "510503": {
+      "childCount": 13,
+      "missing": [],
+      "extra": [],
+      "different": []
+    },
+    "510525": {
+      "childCount": 23,
+      "missing": [],
+      "extra": [],
+      "different": []
+    },
+    "510623": {
+      "childCount": 30,
+      "missing": [],
+      "extra": [],
+      "different": []
+    },
+    "510681": {
+      "childCount": 12,
+      "missing": [],
+      "extra": [],
+      "different": []
+    },
+    "510903": {
+      "childCount": 24,
+      "missing": [],
+      "extra": [],
+      "different": []
+    },
+    "511083": {
+      "childCount": 13,
+      "missing": [],
+      "extra": [],
+      "different": []
+    },
+    "511111": {
+      "childCount": 9,
+      "missing": [],
+      "extra": [],
+      "different": []
+    },
+    "511123": {
+      "childCount": 15,
+      "missing": [],
+      "extra": [],
+      "different": []
+    },
+    "511323": {
+      "childCount": 21,
+      "missing": [],
+      "extra": [],
+      "different": []
+    },
+    "511421": {
+      "childCount": 32,
+      "missing": [],
+      "extra": [],
+      "different": []
+    },
+    "511603": {
+      "childCount": 12,
+      "missing": [],
+      "extra": [],
+      "different": []
+    },
+    "511722": {
+      "childCount": 37,
+      "missing": [],
+      "extra": [],
+      "different": []
+    },
+    "511723": {
+      "childCount": 13,
+      "missing": [],
+      "extra": [],
+      "different": []
+    },
+    "511725": {
+      "childCount": 37,
+      "missing": [],
+      "extra": [],
+      "different": []
+    },
+    "511781": {
+      "childCount": 31,
+      "missing": [],
+      "extra": [],
+      "different": []
+    },
+    "511802": {
+      "childCount": 13,
+      "missing": [],
+      "extra": [],
+      "different": []
+    },
+    "511822": {
+      "childCount": 12,
+      "missing": [],
+      "extra": [],
+      "different": []
+    },
+    "511902": {
+      "childCount": 25,
+      "missing": [],
+      "extra": [],
+      "different": []
+    },
+    "511903": {
+      "childCount": 17,
+      "missing": [],
+      "extra": [],
+      "different": []
+    },
+    "511922": {
+      "childCount": 32,
+      "missing": [],
+      "extra": [],
+      "different": []
+    },
+    "511923": {
+      "childCount": 31,
+      "missing": [],
+      "extra": [],
+      "different": []
+    },
+    "512002": {
+      "childCount": 22,
+      "missing": [],
+      "extra": [],
+      "different": []
+    },
+    "512021": {
+      "childCount": 46,
+      "missing": [],
+      "extra": [],
+      "different": []
+    },
+    "512022": {
+      "childCount": 21,
+      "missing": [],
+      "extra": [],
+      "different": []
+    },
+    "513223": {
+      "childCount": 11,
+      "missing": [],
+      "extra": [],
+      "different": []
+    },
+    "513233": {
+      "childCount": 7,
+      "missing": [],
+      "extra": [],
+      "different": []
+    },
+    "513323": {
+      "childCount": 12,
+      "missing": [],
+      "extra": [],
+      "different": []
+    },
+    "513326": {
+      "childCount": 19,
+      "missing": [],
+      "extra": [],
+      "different": []
+    },
+    "513401": {
+      "childCount": 25,
+      "missing": [],
+      "extra": [],
+      "different": []
+    },
+    "513402": {
+      "childCount": 20,
+      "missing": [],
+      "extra": [],
+      "different": []
+    },
+    "513422": {
+      "childCount": 27,
+      "missing": [],
+      "extra": [],
+      "different": []
+    },
+    "513423": {
+      "childCount": 24,
+      "missing": [],
+      "extra": [],
+      "different": []
+    },
+    "513428": {
+      "childCount": 14,
+      "missing": [],
+      "extra": [],
+      "different": []
+    },
+    "513429": {
+      "childCount": 12,
+      "missing": [],
+      "extra": [],
+      "different": []
+    },
+    "513434": {
+      "childCount": 20,
+      "missing": [],
+      "extra": [],
+      "different": []
+    },
+    "513435": {
+      "childCount": 13,
+      "missing": [],
+      "extra": [],
+      "different": []
+    },
+    "513437": {
+      "childCount": 21,
+      "missing": [],
+      "extra": [],
+      "different": []
+    },
+    "520121": {
+      "childCount": 18,
+      "missing": [],
+      "extra": [],
+      "different": []
+    },
+    "520203": {
+      "childCount": 18,
+      "missing": [],
+      "extra": [],
+      "different": []
+    },
+    "520204": {
+      "childCount": 30,
+      "missing": [],
+      "extra": [],
+      "different": []
+    },
+    "520302": {
+      "childCount": 23,
+      "missing": [],
+      "extra": [],
+      "different": []
+    },
+    "520327": {
+      "childCount": 14,
+      "missing": [],
+      "extra": [],
+      "different": []
+    },
+    "520328": {
+      "childCount": 15,
+      "missing": [],
+      "extra": [],
+      "different": []
+    },
+    "520627": {
+      "childCount": 23,
+      "missing": [],
+      "extra": [],
+      "different": []
+    },
+    "522323": {
+      "childCount": 14,
+      "missing": [],
+      "extra": [],
+      "different": []
+    },
+    "522326": {
+      "childCount": 16,
+      "missing": [],
+      "extra": [],
+      "different": []
+    },
+    "522327": {
+      "childCount": 13,
+      "missing": [],
+      "extra": [],
+      "different": []
+    },
+    "530724": {
+      "childCount": 16,
+      "missing": [],
+      "extra": [],
+      "different": []
+    },
+    "532501": {
+      "childCount": 11,
+      "missing": [],
+      "extra": [],
+      "different": []
+    },
+    "532901": {
+      "childCount": 13,
+      "missing": [],
+      "extra": [],
+      "different": []
+    },
+    "610117": {
+      "childCount": 7,
+      "missing": [],
+      "extra": [],
+      "different": []
+    },
+    "610118": {
+      "childCount": 14,
+      "missing": [],
+      "extra": [],
+      "different": []
+    },
+    "610422": {
+      "childCount": 10,
+      "missing": [],
+      "extra": [],
+      "different": []
+    },
+    "610426": {
+      "childCount": 7,
+      "missing": [],
+      "extra": [],
+      "different": []
+    },
+    "610428": {
       "childCount": 8,
+      "missing": [],
+      "extra": [],
+      "different": []
+    },
+    "610429": {
+      "childCount": 10,
+      "missing": [],
+      "extra": [],
+      "different": []
+    },
+    "610430": {
+      "childCount": 8,
+      "missing": [],
+      "extra": [],
+      "different": []
+    },
+    "610522": {
+      "childCount": 5,
+      "missing": [],
+      "extra": [],
+      "different": []
+    },
+    "610523": {
+      "childCount": 16,
+      "missing": [],
+      "extra": [],
+      "different": []
+    },
+    "610527": {
+      "childCount": 8,
+      "missing": [],
+      "extra": [],
+      "different": []
+    },
+    "610528": {
+      "childCount": 15,
+      "missing": [],
+      "extra": [],
+      "different": []
+    },
+    "610602": {
+      "childCount": 20,
+      "missing": [],
+      "extra": [],
+      "different": []
+    },
+    "610621": {
+      "childCount": 8,
+      "missing": [],
+      "extra": [],
+      "different": []
+    },
+    "610627": {
+      "childCount": 6,
+      "missing": [],
+      "extra": [],
+      "different": []
+    },
+    "610629": {
+      "childCount": 9,
+      "missing": [],
+      "extra": [],
+      "different": []
+    },
+    "610723": {
+      "childCount": 18,
+      "missing": [],
+      "extra": [],
+      "different": []
+    },
+    "610727": {
+      "childCount": 17,
+      "missing": [],
+      "extra": [],
+      "different": []
+    },
+    "610729": {
+      "childCount": 8,
+      "missing": [],
+      "extra": [],
+      "different": []
+    },
+    "610803": {
+      "childCount": 18,
+      "missing": [],
+      "extra": [],
+      "different": []
+    },
+    "610825": {
+      "childCount": 19,
+      "missing": [],
+      "extra": [],
+      "different": []
+    },
+    "610826": {
+      "childCount": 15,
+      "missing": [],
+      "extra": [],
+      "different": []
+    },
+    "610827": {
+      "childCount": 9,
+      "missing": [],
+      "extra": [],
+      "different": []
+    },
+    "610831": {
+      "childCount": 13,
+      "missing": [],
+      "extra": [],
+      "different": []
+    },
+    "610881": {
+      "childCount": 20,
+      "missing": [],
+      "extra": [],
+      "different": []
+    },
+    "611025": {
+      "childCount": 15,
+      "missing": [],
+      "extra": [],
+      "different": []
+    },
+    "620111": {
+      "childCount": 7,
+      "missing": [],
+      "extra": [],
+      "different": []
+    },
+    "630202": {
+      "childCount": 20,
+      "missing": [],
+      "extra": [],
+      "different": []
+    },
+    "650103": {
+      "childCount": 16,
+      "missing": [],
+      "extra": [],
+      "different": []
+    },
+    "653022": {
+      "childCount": 12,
+      "missing": [],
+      "extra": [],
+      "different": []
+    },
+    "654203": {
+      "childCount": 15,
+      "missing": [],
+      "extra": [],
+      "different": []
+    },
+    "659013": {
+      "childCount": 10,
       "missing": [],
       "extra": [],
       "different": []
     }
   },
   "reviews": {
-    "140213002": {
+    "130731400": {
       "change": {
-        "code": "140213002",
+        "code": "130731400",
         "before": {
-          "name": "北关街道（撤销）",
-          "parent_code": "140213",
+          "name": "赵家蓬区公所",
+          "parent_code": "130731",
           "level": 4
         }
       },
-      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=140213002000&maxLevel=4",
-      "reason": "单码查询无记录"
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=130731400000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
     },
-    "610628607": {
+    "140322202": {
       "change": {
-        "code": "610628607",
+        "code": "140322202",
         "before": {
-          "name": "交道镇（撤销）",
-          "parent_code": "610628",
+          "name": "下社乡（撤销）",
+          "parent_code": "140322",
           "level": 4
         }
       },
-      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=610628607000&maxLevel=4",
-      "reason": "单码查询无记录"
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=140322202000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
     },
-    "610628608": {
+    "140403012": {
       "change": {
-        "code": "610628608",
+        "code": "140403012",
         "before": {
-          "name": "吉子现镇（撤销）",
-          "parent_code": "610628",
+          "name": "故县街道（撤销）",
+          "parent_code": "140403",
           "level": 4
         }
       },
-      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=610628608000&maxLevel=4",
-      "reason": "单码查询无记录"
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=140403012000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "140405203": {
+      "change": {
+        "code": "140405203",
+        "before": {
+          "name": "西贾乡（撤销）",
+          "parent_code": "140405",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=140405203000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "140430200": {
+      "change": {
+        "code": "140430200",
+        "before": {
+          "name": "段柳乡（撤销）",
+          "parent_code": "140430",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=140430200000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "140902205": {
+      "change": {
+        "code": "140902205",
+        "before": {
+          "name": "阳坡乡（撤销）",
+          "parent_code": "140902",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=140902205000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "140930201": {
+      "change": {
+        "code": "140930201",
+        "before": {
+          "name": "前川乡（撤销）",
+          "parent_code": "140930",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=140930201000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "141026201": {
+      "change": {
+        "code": "141026201",
+        "before": {
+          "name": "杜村乡（撤销）",
+          "parent_code": "141026",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=141026201000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "210505093": {
+      "change": {
+        "code": "210505093",
+        "before": {
+          "name": "郭家街道（撤销）",
+          "parent_code": "210505",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=210505093000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "211003099": {
+      "change": {
+        "code": "211003099",
+        "before": {
+          "name": "新城街道（撤销）",
+          "parent_code": "211003",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=211003099000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "211004093": {
+      "change": {
+        "code": "211004093",
+        "before": {
+          "name": "新村街道（撤销）",
+          "parent_code": "211004",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=211004093000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "211005092": {
+      "change": {
+        "code": "211005092",
+        "before": {
+          "name": "团山街道（撤销）",
+          "parent_code": "211005",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=211005092000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "211382098": {
+      "change": {
+        "code": "211382098",
+        "before": {
+          "name": "凌北街道（撤销）",
+          "parent_code": "211382",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=211382098000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "211403094": {
+      "change": {
+        "code": "211403094",
+        "before": {
+          "name": "望海寺街道（撤销）",
+          "parent_code": "211403",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=211403094000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "211481093": {
+      "change": {
+        "code": "211481093",
+        "before": {
+          "name": "城东街道（撤销）",
+          "parent_code": "211481",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=211481093000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "220103001": {
+      "change": {
+        "code": "220103001",
+        "before": {
+          "name": "新发街道（撤销）",
+          "parent_code": "220103",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=220103001000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "220103003": {
+      "change": {
+        "code": "220103003",
+        "before": {
+          "name": "南广街道（撤销）",
+          "parent_code": "220103",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=220103003000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "220103004": {
+      "change": {
+        "code": "220103004",
+        "before": {
+          "name": "东广街道（撤销）",
+          "parent_code": "220103",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=220103004000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "230113160": {
+      "change": {
+        "code": "230113160",
+        "before": {
+          "name": "双城镇（撤销）",
+          "parent_code": "230113",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=230113160000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "230113260": {
+      "change": {
+        "code": "230113260",
+        "before": {
+          "name": "朝阳乡（撤销）",
+          "parent_code": "230113",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=230113260000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "230113604": {
+      "change": {
+        "code": "230113604",
+        "before": {
+          "name": "幸福满族乡（撤销）",
+          "parent_code": "230113",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=230113604000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "231224604": {
+      "change": {
+        "code": "231224604",
+        "before": {
+          "name": "新胜乡（撤销）",
+          "parent_code": "231224",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=231224604000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "320281607": {
+      "change": {
+        "code": "320281607",
+        "before": {
+          "name": "临港街道（撤销）",
+          "parent_code": "320281",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=320281607000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "320324601": {
+      "change": {
+        "code": "320324601",
+        "before": {
+          "name": "睢城镇（撤销）",
+          "parent_code": "320324",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=320324601000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "320411191": {
+      "change": {
+        "code": "320411191",
+        "before": {
+          "name": "春江镇（撤销）",
+          "parent_code": "320411",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=320411191000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "320509600": {
+      "change": {
+        "code": "320509600",
+        "before": {
+          "name": "松陵镇（撤销）",
+          "parent_code": "320509",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=320509600000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "320509601": {
+      "change": {
+        "code": "320509601",
+        "before": {
+          "name": "滨湖街道（撤销）",
+          "parent_code": "320509",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=320509601000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "320582118": {
+      "change": {
+        "code": "320582118",
+        "before": {
+          "name": "金港镇（撤销）",
+          "parent_code": "320582",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=320582118000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "321324600": {
+      "change": {
+        "code": "321324600",
+        "before": {
+          "name": "青阳镇（撤销）",
+          "parent_code": "321324",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=321324600000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "330521602": {
+      "change": {
+        "code": "330521602",
+        "before": {
+          "name": "三合乡（撤销）",
+          "parent_code": "330521",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=330521602000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "330602603": {
+      "change": {
+        "code": "330602603",
+        "before": {
+          "name": "蕺山街道（撤销）",
+          "parent_code": "330602",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=330602603000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "330702207": {
+      "change": {
+        "code": "330702207",
+        "before": {
+          "name": "岭上乡（2021年撤销）",
+          "parent_code": "330702",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=330702207000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "340303003": {
+      "change": {
+        "code": "340303003",
+        "before": {
+          "name": "纬二路街道",
+          "parent_code": "340303",
+          "level": 4
+        },
+        "after": {
+          "name": "湖滨街道",
+          "parent_code": "340303",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=340303003000&maxLevel=4",
+      "reason": "民政部单码确认名称和层级，直属关系以同期父级列表为准"
+    },
+    "340826212": {
+      "change": {
+        "code": "340826212",
+        "before": {
+          "name": "五里乡（2022年撤分）",
+          "parent_code": "340826",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=340826212000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "341102094": {
+      "change": {
+        "code": "341102094",
+        "before": {
+          "name": "南门街道（撤销）",
+          "parent_code": "341102",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=341102094000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "341504121": {
+      "change": {
+        "code": "341504121",
+        "before": {
+          "name": "叶集镇（撤销）",
+          "parent_code": "341504",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=341504121000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "430281604": {
+      "change": {
+        "code": "430281604",
+        "before": {
+          "name": "王坊镇（撤销）",
+          "parent_code": "430281",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=430281604000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "430502600": {
+      "change": {
+        "code": "430502600",
+        "before": {
+          "name": "城东乡（撤销）",
+          "parent_code": "430502",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=430502600000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "430524600": {
+      "change": {
+        "code": "430524600",
+        "before": {
+          "name": "桃洪镇（撤销）",
+          "parent_code": "430524",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=430524600000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "430524608": {
+      "change": {
+        "code": "430524608",
+        "before": {
+          "name": "石门乡（撤销）",
+          "parent_code": "430524",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=430524608000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "430524612": {
+      "change": {
+        "code": "430524612",
+        "before": {
+          "name": "雨山铺镇（撤销）",
+          "parent_code": "430524",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=430524612000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "430723311": {
+      "change": {
+        "code": "430723311",
+        "before": {
+          "name": "方石坪镇（撤销）",
+          "parent_code": "430723",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=430723311000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "430723601": {
+      "change": {
+        "code": "430723601",
+        "before": {
+          "name": "张公庙镇（撤销）",
+          "parent_code": "430723",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=430723601000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "430723612": {
+      "change": {
+        "code": "430723612",
+        "before": {
+          "name": "车溪乡（撤销）",
+          "parent_code": "430723",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=430723612000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "430723613": {
+      "change": {
+        "code": "430723613",
+        "before": {
+          "name": "中武乡（撤销）",
+          "parent_code": "430723",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=430723613000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "430821100": {
+      "change": {
+        "code": "430821100",
+        "before": {
+          "name": "零阳镇（撤销）",
+          "parent_code": "430821",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=430821100000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "430821601": {
+      "change": {
+        "code": "430821601",
+        "before": {
+          "name": "宜冲桥乡（撤销）",
+          "parent_code": "430821",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=430821601000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "430822606": {
+      "change": {
+        "code": "430822606",
+        "before": {
+          "name": "白石乡（撤销）",
+          "parent_code": "430822",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=430822606000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "430822609": {
+      "change": {
+        "code": "430822609",
+        "before": {
+          "name": "麦地坪白族乡（撤销）",
+          "parent_code": "430822",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=430822609000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "430822615": {
+      "change": {
+        "code": "430822615",
+        "before": {
+          "name": "谷罗山乡（撤销）",
+          "parent_code": "430822",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=430822615000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "430822622": {
+      "change": {
+        "code": "430822622",
+        "before": {
+          "name": "蹇家坡乡（撤销）",
+          "parent_code": "430822",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=430822622000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "430981309": {
+      "change": {
+        "code": "430981309",
+        "before": {
+          "name": "三眼塘镇（撤销）",
+          "parent_code": "430981",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=430981309000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "430981609": {
+      "change": {
+        "code": "430981609",
+        "before": {
+          "name": "万子湖乡（撤销）",
+          "parent_code": "430981",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=430981609000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "431023607": {
+      "change": {
+        "code": "431023607",
+        "before": {
+          "name": "油市镇（撤销）",
+          "parent_code": "431023",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=431023607000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "431081617": {
+      "change": {
+        "code": "431081617",
+        "before": {
+          "name": "龙溪乡（撤销）",
+          "parent_code": "431081",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=431081617000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "431124610": {
+      "change": {
+        "code": "431124610",
+        "before": {
+          "name": "新车镇（撤销）",
+          "parent_code": "431124",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=431124610000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "431125602": {
+      "change": {
+        "code": "431125602",
+        "before": {
+          "name": "允山镇（撤销）",
+          "parent_code": "431125",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=431125602000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "431129603": {
+      "change": {
+        "code": "431129603",
+        "before": {
+          "name": "清塘壮族乡（撤销）",
+          "parent_code": "431129",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=431129603000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "431129609": {
+      "change": {
+        "code": "431129609",
+        "before": {
+          "name": "未竹口乡（撤销）",
+          "parent_code": "431129",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=431129609000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "431227601": {
+      "change": {
+        "code": "431227601",
+        "before": {
+          "name": "洞坪乡（撤销）",
+          "parent_code": "431227",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=431227601000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "431227604": {
+      "change": {
+        "code": "431227604",
+        "before": {
+          "name": "晏家乡（撤销）",
+          "parent_code": "431227",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=431227604000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "431227607": {
+      "change": {
+        "code": "431227607",
+        "before": {
+          "name": "黄雷乡（撤销）",
+          "parent_code": "431227",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=431227607000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "431227614": {
+      "change": {
+        "code": "431227614",
+        "before": {
+          "name": "碧朗乡（撤销）",
+          "parent_code": "431227",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=431227614000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "431281600": {
+      "change": {
+        "code": "431281600",
+        "before": {
+          "name": "硖州乡（撤销）",
+          "parent_code": "431281",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=431281600000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "431281601": {
+      "change": {
+        "code": "431281601",
+        "before": {
+          "name": "龙田乡（撤销）",
+          "parent_code": "431281",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=431281601000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "440112190": {
+      "change": {
+        "code": "440112190",
+        "before": {
+          "name": "九龙镇（撤销）",
+          "parent_code": "440112",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=440112190000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "500109006": {
+      "change": {
+        "code": "500109006",
+        "before": {
+          "name": "蔡家岗街道",
+          "parent_code": "500109",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=500109006000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "500109008": {
+      "change": {
+        "code": "500109008",
+        "before": {
+          "name": "水土街道",
+          "parent_code": "500109",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=500109008000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "500109009": {
+      "change": {
+        "code": "500109009",
+        "before": {
+          "name": "复兴街道",
+          "parent_code": "500109",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=500109009000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "500109104": {
+      "change": {
+        "code": "500109104",
+        "before": {
+          "name": "童家溪镇",
+          "parent_code": "500109",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=500109104000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "500109106": {
+      "change": {
+        "code": "500109106",
+        "before": {
+          "name": "施家梁镇",
+          "parent_code": "500109",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=500109106000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "500156100": {
+      "change": {
+        "code": "500156100",
+        "before": {
+          "name": "巷口镇（已撤销）",
+          "parent_code": "500156",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=500156100000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "510129192": {
+      "change": {
+        "code": "510129192",
+        "before": {
+          "name": "三岔镇（撤销）",
+          "parent_code": "510129",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=510129192000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "510129194": {
+      "change": {
+        "code": "510129194",
+        "before": {
+          "name": "苏家镇（撤销）",
+          "parent_code": "510129",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=510129194000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "510129197": {
+      "change": {
+        "code": "510129197",
+        "before": {
+          "name": "蔡场镇（撤销）",
+          "parent_code": "510129",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=510129197000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "510129199": {
+      "change": {
+        "code": "510129199",
+        "before": {
+          "name": "斜源镇（撤销）",
+          "parent_code": "510129",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=510129199000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "510181094": {
+      "change": {
+        "code": "510181094",
+        "before": {
+          "name": "永丰街道（撤销）",
+          "parent_code": "510181",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=510181094000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "510422290": {
+      "change": {
+        "code": "510422290",
+        "before": {
+          "name": "益民乡（撤销）",
+          "parent_code": "510422",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=510422290000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "510502098": {
+      "change": {
+        "code": "510502098",
+        "before": {
+          "name": "张坝街道（撤销）",
+          "parent_code": "510502",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=510502098000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "510503195": {
+      "change": {
+        "code": "510503195",
+        "before": {
+          "name": "棉花坡镇（撤销）",
+          "parent_code": "510503",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=510503195000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "510525195": {
+      "change": {
+        "code": "510525195",
+        "before": {
+          "name": "土城镇（撤销）",
+          "parent_code": "510525",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=510525195000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "510525606": {
+      "change": {
+        "code": "510525606",
+        "before": {
+          "name": "金星乡（撤销）",
+          "parent_code": "510525",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=510525606000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "510623299": {
+      "change": {
+        "code": "510623299",
+        "before": {
+          "name": "石龙乡（撤销）",
+          "parent_code": "510623",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=510623299000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "510681192": {
+      "change": {
+        "code": "510681192",
+        "before": {
+          "name": "和兴镇（撤销）",
+          "parent_code": "510681",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=510681192000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "510903093": {
+      "change": {
+        "code": "510903093",
+        "before": {
+          "name": "高升街街道（撤销）",
+          "parent_code": "510903",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=510903093000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "511083106": {
+      "change": {
+        "code": "511083106",
+        "before": {
+          "name": "迎祥镇（已撤销）",
+          "parent_code": "511083",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=511083106000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "511083199": {
+      "change": {
+        "code": "511083199",
+        "before": {
+          "name": "周兴镇（撤销）",
+          "parent_code": "511083",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=511083199000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "511111195": {
+      "change": {
+        "code": "511111195",
+        "before": {
+          "name": "龚嘴镇（撤销）",
+          "parent_code": "511111",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=511111195000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "511111293": {
+      "change": {
+        "code": "511111293",
+        "before": {
+          "name": "铜茨乡（撤销）",
+          "parent_code": "511111",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=511111293000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "511123291": {
+      "change": {
+        "code": "511123291",
+        "before": {
+          "name": "下渡乡（撤销）",
+          "parent_code": "511123",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=511123291000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "511123294": {
+      "change": {
+        "code": "511123294",
+        "before": {
+          "name": "塘坝乡（撤销）",
+          "parent_code": "511123",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=511123294000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "511123295": {
+      "change": {
+        "code": "511123295",
+        "before": {
+          "name": "马庙乡（撤销）",
+          "parent_code": "511123",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=511123295000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "511323195": {
+      "change": {
+        "code": "511323195",
+        "before": {
+          "name": "相如镇（撤销）",
+          "parent_code": "511323",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=511323195000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "511421190": {
+      "change": {
+        "code": "511421190",
+        "before": {
+          "name": "文林镇（撤销）",
+          "parent_code": "511421",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=511421190000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "511603290": {
+      "change": {
+        "code": "511603290",
+        "before": {
+          "name": "光辉乡（撤销）",
+          "parent_code": "511603",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=511603290000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "511603292": {
+      "change": {
+        "code": "511603292",
+        "before": {
+          "name": "小井乡（撤销）",
+          "parent_code": "511603",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=511603292000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "511722190": {
+      "change": {
+        "code": "511722190",
+        "before": {
+          "name": "东乡镇（撤销）",
+          "parent_code": "511722",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=511722190000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "511722195": {
+      "change": {
+        "code": "511722195",
+        "before": {
+          "name": "柳池镇（撤销）",
+          "parent_code": "511722",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=511722195000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "511723294": {
+      "change": {
+        "code": "511723294",
+        "before": {
+          "name": "骑龙乡（撤销）",
+          "parent_code": "511723",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=511723294000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "511725194": {
+      "change": {
+        "code": "511725194",
+        "before": {
+          "name": "水口镇（撤销）",
+          "parent_code": "511725",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=511725194000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "511725293": {
+      "change": {
+        "code": "511725293",
+        "before": {
+          "name": "青神乡（撤销）",
+          "parent_code": "511725",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=511725293000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "511725294": {
+      "change": {
+        "code": "511725294",
+        "before": {
+          "name": "射洪乡（撤销）",
+          "parent_code": "511725",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=511725294000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "511725295": {
+      "change": {
+        "code": "511725295",
+        "before": {
+          "name": "屏西乡（撤销）",
+          "parent_code": "511725",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=511725295000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "511781201": {
+      "change": {
+        "code": "511781201",
+        "before": {
+          "name": "茶垭乡（已撤销）",
+          "parent_code": "511781",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=511781201000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "511781210": {
+      "change": {
+        "code": "511781210",
+        "before": {
+          "name": "花楼乡（已撤销）",
+          "parent_code": "511781",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=511781210000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "511781297": {
+      "change": {
+        "code": "511781297",
+        "before": {
+          "name": "罐坝乡（撤销）",
+          "parent_code": "511781",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=511781297000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "511802190": {
+      "change": {
+        "code": "511802190",
+        "before": {
+          "name": "北郊镇（撤销）",
+          "parent_code": "511802",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=511802190000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "511802194": {
+      "change": {
+        "code": "511802194",
+        "before": {
+          "name": "对岩镇（撤销）",
+          "parent_code": "511802",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=511802194000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "511822200": {
+      "change": {
+        "code": "511822200",
+        "before": {
+          "name": "六合乡（已撤销）",
+          "parent_code": "511822",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=511822200000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "511902196": {
+      "change": {
+        "code": "511902196",
+        "before": {
+          "name": "梓橦庙镇（撤销）",
+          "parent_code": "511902",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=511902196000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "511903120": {
+      "change": {
+        "code": "511903120",
+        "before": {
+          "name": "雪山镇",
+          "parent_code": "511903",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=511903120000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "511922197": {
+      "change": {
+        "code": "511922197",
+        "before": {
+          "name": "东榆镇（撤销）",
+          "parent_code": "511922",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=511922197000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "511922219": {
+      "change": {
+        "code": "511922219",
+        "before": {
+          "name": "双桂乡（已撤销）",
+          "parent_code": "511922",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=511922219000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "511923191": {
+      "change": {
+        "code": "511923191",
+        "before": {
+          "name": "澌滩镇（撤销）",
+          "parent_code": "511923",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=511923191000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "511923293": {
+      "change": {
+        "code": "511923293",
+        "before": {
+          "name": "福申乡（撤销）",
+          "parent_code": "511923",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=511923293000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "511923295": {
+      "change": {
+        "code": "511923295",
+        "before": {
+          "name": "双鹿乡（撤销）",
+          "parent_code": "511923",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=511923295000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "512002194": {
+      "change": {
+        "code": "512002194",
+        "before": {
+          "name": "忠义镇（撤销）",
+          "parent_code": "512002",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=512002194000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "512021210": {
+      "change": {
+        "code": "512021210",
+        "before": {
+          "name": "悦来乡（已撤销）",
+          "parent_code": "512021",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=512021210000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "512022292": {
+      "change": {
+        "code": "512022292",
+        "before": {
+          "name": "孔雀乡（撤销）",
+          "parent_code": "512022",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=512022292000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "513223292": {
+      "change": {
+        "code": "513223292",
+        "before": {
+          "name": "白溪乡（撤销）",
+          "parent_code": "513223",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=513223292000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "513223299": {
+      "change": {
+        "code": "513223299",
+        "before": {
+          "name": "飞虹乡（撤销）",
+          "parent_code": "513223",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=513223299000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "513233204": {
+      "change": {
+        "code": "513233204",
+        "before": {
+          "name": "阿木乡",
+          "parent_code": "513233",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=513233204000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "513233206": {
+      "change": {
+        "code": "513233206",
+        "before": {
+          "name": "麦洼乡",
+          "parent_code": "513233",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=513233206000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "513233208": {
+      "change": {
+        "code": "513233208",
+        "before": {
+          "name": "查尔玛乡",
+          "parent_code": "513233",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=513233208000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "513323290": {
+      "change": {
+        "code": "513323290",
+        "before": {
+          "name": "中路乡（撤销）",
+          "parent_code": "513323",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=513323290000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "513326296": {
+      "change": {
+        "code": "513326296",
+        "before": {
+          "name": "红顶乡（撤销）",
+          "parent_code": "513326",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=513326296000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "513401201": {
+      "change": {
+        "code": "513401201",
+        "before": {
+          "name": "高枧乡（已撤销）",
+          "parent_code": "513401",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=513401201000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "513401290": {
+      "change": {
+        "code": "513401290",
+        "before": {
+          "name": "西郊乡（撤销）",
+          "parent_code": "513401",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=513401290000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "513401295": {
+      "change": {
+        "code": "513401295",
+        "before": {
+          "name": "兴胜乡（撤销）",
+          "parent_code": "513401",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=513401295000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "513402295": {
+      "change": {
+        "code": "513402295",
+        "before": {
+          "name": "杨家坝乡（撤销）",
+          "parent_code": "513402",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=513402295000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "513402620": {
+      "change": {
+        "code": "513402620",
+        "before": {
+          "name": "江竹乡（撤销）",
+          "parent_code": "513402",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=513402620000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "513402626": {
+      "change": {
+        "code": "513402626",
+        "before": {
+          "name": "江普乡（撤销）",
+          "parent_code": "513402",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=513402626000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "513402629": {
+      "change": {
+        "code": "513402629",
+        "before": {
+          "name": "海潮乡（撤销）",
+          "parent_code": "513402",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=513402629000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "513402640": {
+      "change": {
+        "code": "513402640",
+        "before": {
+          "name": "龙泉乡（撤销）",
+          "parent_code": "513402",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=513402640000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "513422292": {
+      "change": {
+        "code": "513422292",
+        "before": {
+          "name": "下麦地乡（撤销）",
+          "parent_code": "513422",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=513422292000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "513423290": {
+      "change": {
+        "code": "513423290",
+        "before": {
+          "name": "双河乡（撤销）",
+          "parent_code": "513423",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=513423290000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "513423291": {
+      "change": {
+        "code": "513423291",
+        "before": {
+          "name": "大草乡（撤销）",
+          "parent_code": "513423",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=513423291000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "513423292": {
+      "change": {
+        "code": "513423292",
+        "before": {
+          "name": "博大乡（撤销）",
+          "parent_code": "513423",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=513423292000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "513423299": {
+      "change": {
+        "code": "513423299",
+        "before": {
+          "name": "盖租乡（撤销）",
+          "parent_code": "513423",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=513423299000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "513423601": {
+      "change": {
+        "code": "513423601",
+        "before": {
+          "name": "干海乡（撤销）",
+          "parent_code": "513423",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=513423601000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "513428201": {
+      "change": {
+        "code": "513428201",
+        "before": {
+          "name": "向阳乡（已撤销）",
+          "parent_code": "513428",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=513428201000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "513428210": {
+      "change": {
+        "code": "513428210",
+        "before": {
+          "name": "甘天地乡（已撤销）",
+          "parent_code": "513428",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=513428210000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "513428220": {
+      "change": {
+        "code": "513428220",
+        "before": {
+          "name": "菜子乡（已撤销）",
+          "parent_code": "513428",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=513428220000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "513428222": {
+      "change": {
+        "code": "513428222",
+        "before": {
+          "name": "刘家坪乡（已撤销）",
+          "parent_code": "513428",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=513428222000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "513429200": {
+      "change": {
+        "code": "513429200",
+        "before": {
+          "name": "木尔乡（已撤销）",
+          "parent_code": "513429",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=513429200000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "513429214": {
+      "change": {
+        "code": "513429214",
+        "before": {
+          "name": "罗家坪乡（已撤销）",
+          "parent_code": "513429",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=513429214000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "513429217": {
+      "change": {
+        "code": "513429217",
+        "before": {
+          "name": "火烈乡（已撤销）",
+          "parent_code": "513429",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=513429217000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "513429222": {
+      "change": {
+        "code": "513429222",
+        "before": {
+          "name": "瓦都乡（已撤销）",
+          "parent_code": "513429",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=513429222000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "513429225": {
+      "change": {
+        "code": "513429225",
+        "before": {
+          "name": "联补乡（已撤销）",
+          "parent_code": "513429",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=513429225000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "513434220": {
+      "change": {
+        "code": "513434220",
+        "before": {
+          "name": "乐青地乡（已撤销）",
+          "parent_code": "513434",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=513434220000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "513434227": {
+      "change": {
+        "code": "513434227",
+        "before": {
+          "name": "五里箐乡（已撤销）",
+          "parent_code": "513434",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=513434227000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "513434634": {
+      "change": {
+        "code": "513434634",
+        "before": {
+          "name": "瓦里觉乡（撤销）",
+          "parent_code": "513434",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=513434634000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "513435293": {
+      "change": {
+        "code": "513435293",
+        "before": {
+          "name": "两河乡（撤销）",
+          "parent_code": "513435",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=513435293000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "513435294": {
+      "change": {
+        "code": "513435294",
+        "before": {
+          "name": "坪坝乡（撤销）",
+          "parent_code": "513435",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=513435294000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "513435296": {
+      "change": {
+        "code": "513435296",
+        "before": {
+          "name": "阿兹觉乡（撤销）",
+          "parent_code": "513435",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=513435296000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "513437290": {
+      "change": {
+        "code": "513437290",
+        "before": {
+          "name": "回龙场乡（撤销）",
+          "parent_code": "513437",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=513437290000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "513437299": {
+      "change": {
+        "code": "513437299",
+        "before": {
+          "name": "一车乡（撤销）",
+          "parent_code": "513437",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=513437299000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "520121190": {
+      "change": {
+        "code": "520121190",
+        "before": {
+          "name": "城关镇（撤销）",
+          "parent_code": "520121",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=520121190000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "520203600": {
+      "change": {
+        "code": "520203600",
+        "before": {
+          "name": "平寨镇（撤销）",
+          "parent_code": "520203",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=520203600000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "520204600": {
+      "change": {
+        "code": "520204600",
+        "before": {
+          "name": "滥坝镇（撤销）",
+          "parent_code": "520204",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=520204600000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "520204609": {
+      "change": {
+        "code": "520204609",
+        "before": {
+          "name": "发箐苗族彝族乡（撤销）",
+          "parent_code": "520204",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=520204609000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "520302097": {
+      "change": {
+        "code": "520302097",
+        "before": {
+          "name": "南门关街道（撤销）",
+          "parent_code": "520302",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=520302097000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "520327603": {
+      "change": {
+        "code": "520327603",
+        "before": {
+          "name": "石径乡（撤销）",
+          "parent_code": "520327",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=520327603000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "520328602": {
+      "change": {
+        "code": "520328602",
+        "before": {
+          "name": "茶城街道（撤销）",
+          "parent_code": "520328",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=520328602000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "520328603": {
+      "change": {
+        "code": "520328603",
+        "before": {
+          "name": "桃花江街道（撤销）",
+          "parent_code": "520328",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=520328603000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "520627600": {
+      "change": {
+        "code": "520627600",
+        "before": {
+          "name": "黑獭乡（撤销）",
+          "parent_code": "520627",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=520627600000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "522323602": {
+      "change": {
+        "code": "522323602",
+        "before": {
+          "name": "窝沿乡（撤销）",
+          "parent_code": "522323",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=522323602000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "522323604": {
+      "change": {
+        "code": "522323604",
+        "before": {
+          "name": "三板桥镇（撤销）",
+          "parent_code": "522323",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=522323604000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "522323605": {
+      "change": {
+        "code": "522323605",
+        "before": {
+          "name": "雪浦乡（撤销）",
+          "parent_code": "522323",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=522323605000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "522323702": {
+      "change": {
+        "code": "522323702",
+        "before": {
+          "name": "罐子窑镇（撤销）",
+          "parent_code": "522323",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=522323702000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "522326600": {
+      "change": {
+        "code": "522326600",
+        "before": {
+          "name": "坎边乡（撤销）",
+          "parent_code": "522326",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=522326600000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "522326601": {
+      "change": {
+        "code": "522326601",
+        "before": {
+          "name": "岜饶乡（撤销）",
+          "parent_code": "522326",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=522326601000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "522326605": {
+      "change": {
+        "code": "522326605",
+        "before": {
+          "name": "纳夜镇（撤销）",
+          "parent_code": "522326",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=522326605000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "522327600": {
+      "change": {
+        "code": "522327600",
+        "before": {
+          "name": "庆坪乡（撤销）",
+          "parent_code": "522327",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=522327600000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "522327601": {
+      "change": {
+        "code": "522327601",
+        "before": {
+          "name": "达央乡（撤销）",
+          "parent_code": "522327",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=522327601000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "530724100": {
+      "change": {
+        "code": "530724100",
+        "before": {
+          "name": "大兴镇（撤销）",
+          "parent_code": "530724",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=530724100000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "532501001": {
+      "change": {
+        "code": "532501001",
+        "before": {
+          "name": "城区街道（撤销）",
+          "parent_code": "532501",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=532501001000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "532901190": {
+      "change": {
+        "code": "532901190",
+        "before": {
+          "name": "下关镇（撤销）",
+          "parent_code": "532901",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=532901190000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "610117603": {
+      "change": {
+        "code": "610117603",
+        "before": {
+          "name": "榆楚镇（撤销）",
+          "parent_code": "610117",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=610117603000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "610118613": {
+      "change": {
+        "code": "610118613",
+        "before": {
+          "name": "天桥镇（撤销）",
+          "parent_code": "610118",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=610118613000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "610422601": {
+      "change": {
+        "code": "610422601",
+        "before": {
+          "name": "安乐镇（撤销）",
+          "parent_code": "610422",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=610422601000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "610426603": {
+      "change": {
+        "code": "610426603",
+        "before": {
+          "name": "仪井镇（撤销）",
+          "parent_code": "610426",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=610426603000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "610426606": {
+      "change": {
+        "code": "610426606",
+        "before": {
+          "name": "窦家镇（撤销）",
+          "parent_code": "610426",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=610426606000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "610426608": {
+      "change": {
+        "code": "610426608",
+        "before": {
+          "name": "御驾宫镇（撤销）",
+          "parent_code": "610426",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=610426608000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "610426609": {
+      "change": {
+        "code": "610426609",
+        "before": {
+          "name": "永太镇（撤销）",
+          "parent_code": "610426",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=610426609000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "610428607": {
+      "change": {
+        "code": "610428607",
+        "before": {
+          "name": "地掌镇（撤销）",
+          "parent_code": "610428",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=610428607000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "610429608": {
+      "change": {
+        "code": "610429608",
+        "before": {
+          "name": "丈八寺镇（撤销）",
+          "parent_code": "610429",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=610429608000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "610430602": {
+      "change": {
+        "code": "610430602",
+        "before": {
+          "name": "马家镇（撤销）",
+          "parent_code": "610430",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=610430602000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "610430608": {
+      "change": {
+        "code": "610430608",
+        "before": {
+          "name": "胡家庙镇（撤销）",
+          "parent_code": "610430",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=610430608000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "610430610": {
+      "change": {
+        "code": "610430610",
+        "before": {
+          "name": "卜家镇（撤销）",
+          "parent_code": "610430",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=610430610000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "610430611": {
+      "change": {
+        "code": "610430611",
+        "before": {
+          "name": "固贤镇（撤销）",
+          "parent_code": "610430",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=610430611000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "610522605": {
+      "change": {
+        "code": "610522605",
+        "before": {
+          "name": "安乐镇（撤销）",
+          "parent_code": "610522",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=610522605000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "610523624": {
+      "change": {
+        "code": "610523624",
+        "before": {
+          "name": "平民镇（撤销）",
+          "parent_code": "610523",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=610523624000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "610527609": {
+      "change": {
+        "code": "610527609",
+        "before": {
+          "name": "云台镇（撤销）",
+          "parent_code": "610527",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=610527609000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "610528616": {
+      "change": {
+        "code": "610528616",
+        "before": {
+          "name": "小惠镇（撤销）",
+          "parent_code": "610528",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=610528616000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "610602604": {
+      "change": {
+        "code": "610602604",
+        "before": {
+          "name": "梁村乡（撤销）",
+          "parent_code": "610602",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=610602604000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "610621600": {
+      "change": {
+        "code": "610621600",
+        "before": {
+          "name": "郭旗乡（撤销）",
+          "parent_code": "610621",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=610621600000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "610627600": {
+      "change": {
+        "code": "610627600",
+        "before": {
+          "name": "城关镇（撤销）",
+          "parent_code": "610627",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=610627600000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "610629601": {
+      "change": {
+        "code": "610629601",
+        "before": {
+          "name": "黄章乡（撤销）",
+          "parent_code": "610629",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=610629601000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "610629604": {
+      "change": {
+        "code": "610629604",
+        "before": {
+          "name": "杨舒乡（撤销）",
+          "parent_code": "610629",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=610629604000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "610629608": {
+      "change": {
+        "code": "610629608",
+        "before": {
+          "name": "朱牛乡（撤销）",
+          "parent_code": "610629",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=610629608000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "610723616": {
+      "change": {
+        "code": "610723616",
+        "before": {
+          "name": "白石镇（撤销）",
+          "parent_code": "610723",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=610723616000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "610723617": {
+      "change": {
+        "code": "610723617",
+        "before": {
+          "name": "长溪镇（撤销）",
+          "parent_code": "610723",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=610723617000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "610723618": {
+      "change": {
+        "code": "610723618",
+        "before": {
+          "name": "四郎镇（撤销）",
+          "parent_code": "610723",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=610723618000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "610727600": {
+      "change": {
+        "code": "610727600",
+        "before": {
+          "name": "城关镇（撤销）",
+          "parent_code": "610727",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=610727600000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "610727608": {
+      "change": {
+        "code": "610727608",
+        "before": {
+          "name": "何家岩镇（撤销）",
+          "parent_code": "610727",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=610727608000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "610729600": {
+      "change": {
+        "code": "610729600",
+        "before": {
+          "name": "城关镇（撤销）",
+          "parent_code": "610729",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=610729600000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "610803600": {
+      "change": {
+        "code": "610803600",
+        "before": {
+          "name": "横山镇（撤销）",
+          "parent_code": "610803",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=610803600000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "610825605": {
+      "change": {
+        "code": "610825605",
+        "before": {
+          "name": "纪畔乡（撤销）",
+          "parent_code": "610825",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=610825605000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "610826606": {
+      "change": {
+        "code": "610826606",
+        "before": {
+          "name": "韭园沟乡（撤销）",
+          "parent_code": "610826",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=610826606000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "610827601": {
+      "change": {
+        "code": "610827601",
+        "before": {
+          "name": "桥河岔乡（撤销）",
+          "parent_code": "610827",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=610827601000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "610827604": {
+      "change": {
+        "code": "610827604",
+        "before": {
+          "name": "十里铺乡（撤销）",
+          "parent_code": "610827",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=610827604000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "610831605": {
+      "change": {
+        "code": "610831605",
+        "before": {
+          "name": "槐树岔乡（撤销）",
+          "parent_code": "610831",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=610831605000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "610881600": {
+      "change": {
+        "code": "610881600",
+        "before": {
+          "name": "神木镇（撤销）",
+          "parent_code": "610881",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=610881600000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "611025612": {
+      "change": {
+        "code": "611025612",
+        "before": {
+          "name": "东川镇（撤销）",
+          "parent_code": "611025",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=611025612000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "611025616": {
+      "change": {
+        "code": "611025616",
+        "before": {
+          "name": "灵龙镇（撤销）",
+          "parent_code": "611025",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=611025616000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "620111002": {
+      "change": {
+        "code": "620111002",
+        "before": {
+          "name": "下窑街道（撤销）",
+          "parent_code": "620111",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=620111002000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "630202100": {
+      "change": {
+        "code": "630202100",
+        "before": {
+          "name": "碾伯镇（撤销）",
+          "parent_code": "630202",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=630202100000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "650103611": {
+      "change": {
+        "code": "650103611",
+        "before": {
+          "name": "水泥厂街街道（撤销）",
+          "parent_code": "650103",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=650103611000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "653022609": {
+      "change": {
+        "code": "653022609",
+        "before": {
+          "name": "库斯拉甫乡（撤销）",
+          "parent_code": "653022",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=653022609000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "654203109": {
+      "change": {
+        "code": "654203109",
+        "before": {
+          "name": "三道河子镇（撤销）",
+          "parent_code": "654203",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=654203109000&maxLevel=4",
+      "reason": "本次全量采集已移除，民政部单码查询无记录"
+    },
+    "659013100": {
+      "change": {
+        "code": "659013100",
+        "before": {
+          "name": "四十一团草湖镇",
+          "parent_code": "659013",
+          "level": 4
+        },
+        "after": {
+          "name": "草湖镇",
+          "parent_code": "659013",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=659013100000&maxLevel=4",
+      "reason": "民政部单码确认名称和层级，直属关系以同期父级列表为准"
+    },
+    "659013101": {
+      "change": {
+        "code": "659013101",
+        "before": {
+          "name": "四十二团龙口镇",
+          "parent_code": "659013",
+          "level": 4
+        },
+        "after": {
+          "name": "龙口镇",
+          "parent_code": "659013",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=659013101000&maxLevel=4",
+      "reason": "民政部单码确认名称和层级，直属关系以同期父级列表为准"
+    },
+    "659013102": {
+      "change": {
+        "code": "659013102",
+        "before": {
+          "name": "伽师总场嘉和镇",
+          "parent_code": "659013",
+          "level": 4
+        },
+        "after": {
+          "name": "嘉和镇",
+          "parent_code": "659013",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=659013102000&maxLevel=4",
+      "reason": "民政部单码确认名称和层级，直属关系以同期父级列表为准"
+    },
+    "659013103": {
+      "change": {
+        "code": "659013103",
+        "before": {
+          "name": "东风农场东风镇",
+          "parent_code": "659013",
+          "level": 4
+        },
+        "after": {
+          "name": "东风镇",
+          "parent_code": "659013",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=659013103000&maxLevel=4",
+      "reason": "民政部单码确认名称和层级，直属关系以同期父级列表为准"
+    },
+    "659013104": {
+      "change": {
+        "code": "659013104",
+        "before": {
+          "name": "托云牧场兴边镇",
+          "parent_code": "659013",
+          "level": 4
+        },
+        "after": {
+          "name": "兴边镇",
+          "parent_code": "659013",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=659013104000&maxLevel=4",
+      "reason": "民政部单码确认名称和层级，直属关系以同期父级列表为准"
+    },
+    "659013105": {
+      "change": {
+        "code": "659013105",
+        "before": {
+          "name": "红旗农场红石榴镇",
+          "parent_code": "659013",
+          "level": 4
+        },
+        "after": {
+          "name": "红石榴镇",
+          "parent_code": "659013",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=659013105000&maxLevel=4",
+      "reason": "民政部单码确认名称和层级，直属关系以同期父级列表为准"
     }
   },
   "issues": [],
-  "mode": "verified-retirements",
-  "candidateSha256": "c231905c4f067ff877628f740a5b50cfa0b3eab1431b13edc0b4ad0ee03909f1"
+  "candidateSha256": "47541248560704b82e504132d4752165f16e051becdde09d5cb69b218c28e970"
 }
