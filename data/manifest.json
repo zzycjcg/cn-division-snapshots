@@ -6,7 +6,15 @@
   "sourceUrl": "https://dmfw.mca.gov.cn/XzqhVersionPublish.html",
   "apiUrl": "https://dmfw.mca.gov.cn/9095/xzqh/getList",
   "copyrightUrl": "https://dmfw.mca.gov.cn/version.html",
-  "sha256": "703d2368e180fee4a140c65c15521572fb69e6a2b37c3f2ddf776c91736aa66f",
+  "sha256": "708f5bf6440719ceb4591213c3fc22ef347d4c2b4ccd72e641f42eb7da0f136a",
+  "csvFields": [
+    "code",
+    "name",
+    "parent_code",
+    "level",
+    "full_code",
+    "parent_full_code"
+  ],
   "totalCount": 42038,
   "levelCounts": {
     "1": 31,

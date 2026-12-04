@@ -1,7 +1,9 @@
 """覆盖归档数据、跳级区划和更新流程的离线测试。"""
 
 import argparse
+import csv
 import io
+import json
 import tempfile
 import unittest
 from contextlib import redirect_stdout
@@ -43,6 +45,46 @@ class SnapshotTest(unittest.TestCase):
         self.assertEqual(self.divisions["110101"].parent_code, "11")
         self.assertEqual(self.divisions["429006"].parent_code, "42")
         self.assertEqual(self.divisions["441900004"].parent_code, "4419")
+
+    def test_full_codes_follow_the_actual_parent(self):
+        with (DATA / snapshots.CSV_NAME).open(encoding="utf-8", newline="") as stream:
+            rows = {row["code"]: row for row in csv.DictReader(stream)}
+        expected = {
+            "33": ("330000", ""),
+            "3301": ("330100", "330000"),
+            "330106": ("330106", "330100"),
+            "330106014": ("330106014", "330106"),
+            "110101": ("110101", "110000"),
+            "429006": ("429006", "420000"),
+            "441900004": ("441900004", "441900"),
+        }
+        for code, full_codes in expected.items():
+            row = rows[code]
+            self.assertEqual((row["full_code"], row["parent_full_code"]), full_codes)
+
+    def test_reads_legacy_csv_and_rejects_inconsistent_full_codes(self):
+        manifest = dict(self.manifest)
+        with tempfile.TemporaryDirectory() as temp:
+            output = Path(temp)
+            csv_path = output / snapshots.CSV_NAME
+            manifest_path = output / "manifest.json"
+            with (DATA / snapshots.CSV_NAME).open(encoding="utf-8", newline="") as stream:
+                rows = list(csv.reader(stream))
+            with csv_path.open("w", encoding="utf-8", newline="") as stream:
+                csv.writer(stream, lineterminator="\n").writerows(row[:4] for row in rows)
+            manifest.pop("csvFields")
+            manifest["sha256"] = snapshots.csv_digest(csv_path)
+            manifest_path.write_text(json.dumps(manifest), encoding="utf-8")
+            self.assertEqual(snapshots.read_snapshot(output)[0], self.divisions)
+
+            rows[1][-1] = "110000"
+            with csv_path.open("w", encoding="utf-8", newline="") as stream:
+                csv.writer(stream, lineterminator="\n").writerows(rows)
+            manifest["csvFields"] = list(snapshots.FIELDS)
+            manifest["sha256"] = snapshots.csv_digest(csv_path)
+            manifest_path.write_text(json.dumps(manifest), encoding="utf-8")
+            with self.assertRaisesRegex(ValueError, "CSV 完整编码与短码不一致"):
+                snapshots.read_snapshot(output)
 
     def test_extracts_valid_date_from_publication(self):
         self.assertEqual(snapshots.publication_date(PUBLICATION).isoformat(), "2025-12-31")

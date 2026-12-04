@@ -12,18 +12,22 @@
 | 区划节点数 | 42,038 |
 <!-- snapshot:end -->
 
-[下载 CSV](data/administrative-divisions.csv) · [数据清单](data/manifest.json) · [历史版本](https://github.com/zzycjcg/cn-division-snapshots/releases)
+[下载含完整码的 CSV](data/administrative-divisions.csv) · [数据清单](data/manifest.json) · [历史版本](https://github.com/zzycjcg/cn-division-snapshots/releases)
 
 ## 数据字段
 
 | 字段 | 含义 |
 | --- | --- |
-| `code` | 区划编码。作为字符串读取。省级取 2 位、地级取 4 位，县级为 6 位、乡级为 9 位。 |
+| `code` | 区划短码。省级 2 位、地级 4 位、县级 6 位、乡级 9 位。 |
 | `name` | 来源平台公布的区划名称。 |
-| `parent_code` | 直接上级编码。省级为空。 |
+| `parent_code` | 直接上级的短码。省级为空。 |
 | `level` | 1 省级、2 地级、3 县级、4 乡级。 |
+| `full_code` | 完整区划编码。省、地、县级均为 6 位，乡级为 9 位。 |
+| `parent_full_code` | 直接上级的完整编码。省级为空。 |
 
-CSV 使用 UTF-8 编码。层级以 `parent_code` 为准，允许跳级。例如直辖市可以直接下辖区县，东莞市可以直接下辖街道。省、地级短码补零至 6 位可得到相应的行政区划代码。按日期 Tag 固定版本，清单记录数据来源、截止日、分层数量及 CSV 的 SHA-256。
+CSV 使用 UTF-8 编码，编码字段应按字符串读取。省级短码末尾补四个零，地级短码末尾补两个零。例如杭州市的 `code` 为 `3301`，`full_code` 为 `330100`，`parent_full_code` 为 `330000`。上级编码按数据中的实际父子关系生成，支持直辖市直接下辖区县、地级市直接下辖街道。
+
+`20251231` Release 同时提供首版四列 CSV 和附加的六列 CSV `administrative-divisions-full.csv`，对应的清单分别为 `manifest.json` 和 `manifest-full.json`。两份 CSV 对应同一批区划记录。清单记录数据来源、截止日、分层数量及对应 CSV 的 SHA-256。
 
 ## 更新方法
 
