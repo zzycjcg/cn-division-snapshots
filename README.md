@@ -83,7 +83,7 @@ python3 scripts/build_demo.py --output-dir /tmp/cn-division-demo
 python3 -m http.server 8000 --bind 127.0.0.1 --directory /tmp/cn-division-demo
 ```
 
-打开 [本地体验页](http://127.0.0.1:8000/)。
+打开 [GitHub Pages 在线体验页](https://zzycjcg.github.io/cn-division-snapshots/)。
 
 ## 数据来源与许可
 
