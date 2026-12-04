@@ -33,7 +33,8 @@ PROVINCES = set((
 CODE_LENGTHS = {1: 2, 2: 4, 3: 6, 4: 9}
 MIN_COUNTS = {2: 300, 3: 2800, 4: 35000}
 CSV_NAME = "administrative-divisions.csv"
-FIELDS = ("code", "name", "parent_code", "level")
+SHORT_FIELDS = ("code", "name", "parent_code", "level")
+FIELDS = (*SHORT_FIELDS, "full_code", "parent_full_code")
 README_START = "<!-- snapshot:start -->"
 README_END = "<!-- snapshot:end -->"
 
@@ -130,6 +131,11 @@ def validate(divisions: dict[str, Division]) -> dict[str, int]:
     return dict(counts)
 
 
+def to_full_code(code: str) -> str:
+    """将省级和地级短码右补零至六位，保留县级、乡级编码和空上级。"""
+    return code.ljust(6, "0") if code else ""
+
+
 def read_snapshot(directory: Path) -> tuple[dict[str, Division], dict[str, Any]]:
     csv_path = directory / CSV_NAME
     manifest = json.loads((directory / "manifest.json").read_text(encoding="utf-8"))
@@ -137,10 +143,16 @@ def read_snapshot(directory: Path) -> tuple[dict[str, Division], dict[str, Any]]
         raise ValueError(f"CSV 的 SHA-256 与清单不一致 {csv_path}")
     with csv_path.open(encoding="utf-8", newline="") as stream:
         reader = csv.reader(stream)
-        if tuple(next(reader, [])) != FIELDS:
+        fields = tuple(next(reader, []))
+        if fields not in (SHORT_FIELDS, FIELDS) or list(fields) != manifest.get("csvFields", list(fields)):
             raise ValueError(f"CSV 字段不匹配 {csv_path}")
         divisions = {}
-        for code, name, parent, level in reader:
+        for values in reader:
+            if len(values) != len(fields):
+                raise ValueError(f"CSV 第 {reader.line_num} 行列数不匹配 {csv_path}")
+            code, name, parent, level = values[:4]
+            if fields == FIELDS and values[4:] != [to_full_code(code), to_full_code(parent)]:
+                raise ValueError(f"CSV 完整编码与短码不一致 {code}")
             if code in divisions:
                 raise ValueError(f"CSV 存在重复编码 {code}")
             divisions[code] = Division(code, name, parent, int(level))
@@ -163,7 +175,10 @@ def write_snapshot(output: Path, data_date: date, divisions: dict[str, Division]
         writer = csv.writer(stream, lineterminator="\n")
         writer.writerow(FIELDS)
         for row in sorted(divisions.values(), key=lambda item: int(item.code)):
-            writer.writerow((row.code, row.name, row.parent_code, row.level))
+            writer.writerow((
+                row.code, row.name, row.parent_code, row.level,
+                to_full_code(row.code), to_full_code(row.parent_code),
+            ))
     manifest = {
         "version": data_date.strftime("%Y%m%d"),
         "dataDate": data_date.isoformat(),
@@ -173,6 +188,7 @@ def write_snapshot(output: Path, data_date: date, divisions: dict[str, Division]
         "apiUrl": API_URL,
         "copyrightUrl": COPYRIGHT_URL,
         "sha256": csv_digest(csv_path),
+        "csvFields": list(FIELDS),
         "totalCount": len(divisions),
         "levelCounts": counts,
     }
