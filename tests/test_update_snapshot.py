@@ -10,6 +10,7 @@ from contextlib import redirect_stdout
 from pathlib import Path
 from unittest.mock import patch
 
+from scripts import snapshot_completeness as completeness
 from scripts import update_snapshot as snapshots
 
 DATA = Path(__file__).resolve().parents[1] / "data"
@@ -106,30 +107,84 @@ class SnapshotTest(unittest.TestCase):
         snapshots.collect_tree(nodes, "", result)
         self.assertEqual(result, self.divisions)
 
+    def fetch_against(self, rows, output, reviews=None):
+        shallow = source_tree(rows, 3)
+        def request_tree(code, depth):
+            return shallow if not code else source_tree(rows, depth, full_to_short[code])
+        full_to_short = {row.code.ljust(12, "0"): row.code for row in rows.values()}
+        args = argparse.Namespace(data_dir=DATA, data_date="2025-12-31", interval=0.3,
+                                  output_dir=output, resolutions=None, reviews=reviews)
+        with (
+            patch.object(snapshots, "request_text", return_value=PUBLICATION),
+            patch.object(snapshots, "fetch_tree", side_effect=request_tree),
+            patch.object(snapshots.time, "sleep"),
+            redirect_stdout(io.StringIO()),
+        ):
+            snapshots.fetch_snapshot(args)
+
     def test_fetch_recreates_the_csv_and_manifest(self):
-        calls = {}
-        for row in self.divisions.values():
-            if row.level == 2 or (
-                row.level == 3 and self.divisions[row.parent_code].level == 1
-            ):
-                calls[(row.code.ljust(12, "0"), 4)] = source_tree(self.divisions, 4, row.code)
-        calls[("", 3)] = source_tree(self.divisions, 3)
         with tempfile.TemporaryDirectory() as temp:
             output = Path(temp) / "candidate"
-            args = argparse.Namespace(
-                data_dir=DATA, data_date="2025-12-31", interval=0.3, output_dir=output, resolutions=None
-            )
-            with (
-                patch.object(snapshots, "request_text", return_value=PUBLICATION),
-                patch.object(snapshots, "fetch_tree", side_effect=lambda *key: calls.pop(key)),
-                patch.object(snapshots.time, "sleep"),
-                redirect_stdout(io.StringIO()),
-            ):
-                snapshots.fetch_snapshot(args)
-            self.assertFalse(calls)
+            self.fetch_against(self.divisions, output)
             for file in (snapshots.CSV_NAME, "manifest.json"):
                 self.assertEqual((output / file).read_bytes(), (DATA / file).read_bytes())
             self.assertEqual((output / "changes.json").read_text(), "[]\n")
+            completeness.check_reports(output, self.divisions, self.manifest, snapshots.VERIFIED_BASELINE_SHA,
+                                       (self.divisions, self.manifest))
+            report_path = output / "coverage.json"
+            report = json.loads(report_path.read_text())
+            del report["branches"]["659001"]
+            report_path.write_text(json.dumps(report), encoding="utf-8")
+            with self.assertRaisesRegex(ValueError, "覆盖报告与候选快照不一致"):
+                completeness.check_reports(output, self.divisions, self.manifest, snapshots.VERIFIED_BASELINE_SHA)
+
+    def test_fetch_blocks_missing_xinjiang_towns_even_when_both_requests_are_empty(self):
+        parents = {f"6590{i:02}" for i in range(1, 13)}
+        incomplete = {code: row for code, row in self.divisions.items() if row.parent_code not in parents}
+        self.assertEqual(snapshots.validate(incomplete)["4"], 38827)
+        with tempfile.TemporaryDirectory() as temp:
+            output = Path(temp) / "candidate"
+            with self.assertRaisesRegex(ValueError, "109 项完整性校验未通过"):
+                self.fetch_against(incomplete, output)
+            self.assertFalse((output / snapshots.CSV_NAME).exists())
+            changes = json.loads((output / "changes.json").read_text())
+            report = json.loads((output / "coverage.json").read_text())
+            self.assertEqual(len(changes), 109)
+            self.assertTrue(parents <= report["directChecks"].keys())
+
+    def test_branch_cannot_silently_omit_a_county_from_the_directory(self):
+        directory = source_tree(self.divisions, 3)
+        short_codes = {row.code.ljust(12, "0"): row.code for row in self.divisions.values()}
+        def fetch(code, depth):
+            if not code:
+                return directory
+            tree = source_tree(self.divisions, depth, short_codes[code])
+            if code == "130100000000":
+                tree["children"].pop()
+            return tree
+        with self.assertRaisesRegex(ValueError, "分支 1301 与全国目录不一致"):
+            completeness.collect_branches(fetch, snapshots.collect_tree)
+
+    def test_direct_recheck_detects_a_child_omitted_by_the_bulk_response(self):
+        code = "659001001"
+        reduced = dict(self.divisions)
+        del reduced[code]
+        checks = completeness.verify_direct_branches(
+            lambda _code, depth: source_tree(self.divisions, depth, "659001"),
+            snapshots.collect_tree, reduced, ["659001"],
+        )
+        self.assertEqual(checks["659001"]["extra"], [code])
+        self.assertEqual(checks["659001"]["missing"], [])
+
+    def test_unexplained_removal_requires_exact_official_review(self):
+        code = "659001001"
+        reduced = dict(self.divisions)
+        reduced.pop(code)
+        change, = completeness.describe_changes(self.divisions, reduced)
+        self.assertTrue(completeness.review_issues([change], {}))
+        official = {code: {"change": change, "source": "https://example.gov.cn/notice", "reason": "官方撤销公告"}}
+        self.assertFalse(completeness.review_issues([change], official))
+        self.assertTrue(completeness.review_issues([change], {code: dict(official[code], change={})}))
 
     def test_refuses_wrong_source_date_without_creating_candidate(self):
         with tempfile.TemporaryDirectory() as temp:

@@ -15,10 +15,19 @@ import urllib.error
 import urllib.parse
 import urllib.request
 from collections import Counter
-from dataclasses import asdict, dataclass
+from dataclasses import dataclass
 from datetime import date
 from pathlib import Path
 from typing import Any
+
+if __package__:
+    from .snapshot_completeness import (
+        check_reports, collect_branches, describe_changes, read_reviews, resolve_conflicts as resolve_source_conflicts, verify_and_record, write_json,
+    )
+else:
+    from snapshot_completeness import (
+        check_reports, collect_branches, describe_changes, read_reviews, resolve_conflicts as resolve_source_conflicts, verify_and_record, write_json,
+    )
 
 
 SOURCE = "中国·国家地名信息库（民政部）"
@@ -33,6 +42,7 @@ PROVINCES = set((
 CODE_LENGTHS = {1: 2, 2: 4, 3: 6, 4: 9}
 MIN_COUNTS = {2: 300, 3: 2800, 4: 35000}
 CSV_NAME = "administrative-divisions.csv"
+VERIFIED_BASELINE_SHA = "967bcb1f3401333548af79b29c692382658aa20b08fc1557740b4a466792fa4f"
 SHORT_FIELDS = ("code", "name", "parent_code", "level")
 FIELDS = (*SHORT_FIELDS, "full_code", "parent_full_code")
 README_START = "<!-- snapshot:start -->"
@@ -197,46 +207,8 @@ def write_snapshot(output: Path, data_date: date, divisions: dict[str, Division]
     )
 
 
-def describe_changes(previous: dict[str, Division], current: dict[str, Division]) -> list[dict[str, Any]]:
-    changes = []
-    for code in sorted(previous.keys() | current.keys()):
-        before, after = previous.get(code), current.get(code)
-        if before == after:
-            continue
-        entry: dict[str, Any] = {"code": code}
-        for label, node in (("before", before), ("after", after)):
-            if node is not None:
-                entry[label] = {"name": node.name, "parent_code": node.parent_code, "level": node.level}
-        changes.append(entry)
-    return changes
-
-
-def resolve_conflicts(
-    current: dict[str, Division],
-    conflicts: dict[str, set[Division]],
-    same_date_snapshot: dict[str, Division],
-    resolutions: dict[str, dict[str, Any]],
-) -> list[dict[str, Any]]:
-    if unexpected := resolutions.keys() - conflicts.keys():
-        raise ValueError(f"指定的解决方案没有对应冲突 {sorted(unexpected)}")
-    report = []
-    for code, variants in sorted(conflicts.items()):
-        selected = same_date_snapshot.get(code)
-        if code in resolutions:
-            selected = Division(code=code, **resolutions[code])
-        if selected not in variants:
-            if code in resolutions:
-                raise ValueError(f"指定结果不在官方返回的候选中 {code}")
-            selected = None
-        candidates = sorted(variants, key=lambda item: (item.name, item.parent_code, item.level))
-        report.append({
-            "code": code,
-            "candidates": [asdict(candidate) for candidate in candidates],
-            "selected": asdict(selected) if selected is not None else None,
-        })
-        if selected is not None:
-            current[code] = selected
-    return report
+def resolve_conflicts(current, conflicts, same_date_snapshot, resolutions):
+    return resolve_source_conflicts(current, conflicts, same_date_snapshot, resolutions, Division)
 
 
 def fetch_snapshot(args: argparse.Namespace) -> None:
@@ -253,39 +225,27 @@ def fetch_snapshot(args: argparse.Namespace) -> None:
     previous_date = date.fromisoformat(manifest["dataDate"])
     if data_date != expected or data_date < previous_date:
         raise ValueError(f"官方发布页截止日为 {data_date}，请核对版本后再生成")
-    current: dict[str, Division] = {}
-    conflicts: dict[str, set[Division]] = {}
-    time.sleep(args.interval)
-    collect_tree(fetch_tree("", 3), "", current, conflicts)
-    targets = sorted((
-        row for row in current.values()
-        if row.level == 2 or (row.level == 3 and current[row.parent_code].level == 1)
-    ), key=lambda row: row.code)
-    for index, row in enumerate(targets, start=1):
+    def fetch(code: str, level: int) -> dict[str, Any]:
         time.sleep(args.interval)
-        full_code = row.code.ljust(12, "0")
-        subtree = fetch_tree(full_code, 4)
-        if subtree.get("code") != full_code or int(subtree.get("level", 0)) != row.level:
-            raise ValueError(f"上游返回了错误的区划树 {row.code}")
-        collect_tree(subtree, row.parent_code, current, conflicts)
-        if index % 50 == 0 or index == len(targets):
-            print(f"已读取 {index}/{len(targets)} 个地级或省直管县级节点", flush=True)
+        return fetch_tree(code, level)
+
+    current, conflicts = collect_branches(fetch, collect_tree)
+    same_date_snapshot = previous if data_date == previous_date else {}
+    conflict_report = resolve_conflicts(current, conflicts, same_date_snapshot, resolutions)
+    args.output_dir.mkdir()
+    if conflict_report:
+        write_json(args.output_dir / "conflicts.json", conflict_report)
+        if any(item["selected"] is None for item in conflict_report):
+            raise ValueError("官方数据存在待核对的编码冲突，详见 conflicts.json")
+    coverage = verify_and_record(args.output_dir, SOURCE_URL, data_date, previous, manifest, current,
+                                 fetch, collect_tree, validate, read_reviews(getattr(args, "reviews", None)))
     time.sleep(args.interval)
     if publication_date(request_text(SOURCE_URL, "text/html")) != data_date:
         raise ValueError("采集期间官方数据截止日期发生变化，请重新采集")
-    same_date_snapshot = previous if data_date == previous_date else {}
-    report = resolve_conflicts(current, conflicts, same_date_snapshot, resolutions)
-    args.output_dir.mkdir()
-    if report:
-        path = args.output_dir / "conflicts.json"
-        path.write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-        if any(item["selected"] is None for item in report):
-            raise ValueError(f"官方数据存在待核对的编码冲突，详见 {path}")
     write_snapshot(args.output_dir, data_date, current)
-    changes = describe_changes(previous, current)
-    (args.output_dir / "changes.json").write_text(
-        json.dumps(changes, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
-    )
+    coverage["candidateSha256"] = csv_digest(args.output_dir / CSV_NAME)
+    write_json(args.output_dir / "coverage.json", coverage)
+    changes = json.loads((args.output_dir / "changes.json").read_text(encoding="utf-8"))
     print(f"候选版本 {data_date:%Y%m%d}，{len(current):,} 个节点，{len(changes):,} 个编码存在差异。")
 
 
@@ -310,8 +270,10 @@ def main() -> None:
     fetch.add_argument("--output-dir", required=True, type=Path, help="尚不存在的候选输出目录")
     fetch.add_argument("--interval", type=float, default=0.3, help="请求间隔秒数")
     fetch.add_argument("--resolutions", type=Path, help="经人工核实的同码冲突处理文件")
-    for command in ("check", "sync-readme"):
-        commands.add_parser(command)
+    fetch.add_argument("--reviews", type=Path, help="现有编码变更的官方复核记录")
+    check = commands.add_parser("check")
+    check.add_argument("--previous-data-dir", type=Path, help="用于重验差异的上一已发布快照目录")
+    commands.add_parser("sync-readme")
     for command in commands.choices.values():
         command.add_argument("--data-dir", type=Path, default=Path("data"), help="已发布快照目录")
     args = parser.parse_args()
@@ -319,7 +281,10 @@ def main() -> None:
         if args.command == "fetch":
             fetch_snapshot(args)
             return
-        _, manifest = read_snapshot(args.data_dir)
+        divisions, manifest = read_snapshot(args.data_dir)
+        if args.command == "check":
+            previous = read_snapshot(args.previous_data_dir) if args.previous_data_dir else None
+            check_reports(args.data_dir, divisions, manifest, VERIFIED_BASELINE_SHA, previous)
         readme = Path("README.md")
         original = readme.read_text(encoding="utf-8")
         updated, count = re.subn(
