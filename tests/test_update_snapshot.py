@@ -42,6 +42,14 @@ class SnapshotTest(unittest.TestCase):
     def setUpClass(cls):
         cls.divisions, cls.manifest = snapshots.read_snapshot(DATA)
 
+    def test_release_tag_links_to_revision_and_preserves_the_data_version(self):
+        summary = snapshots.readme_summary(self.manifest)
+        self.assertIn("| 数据版本 | `20251231` |", summary)
+        self.assertIn("/releases/tag/20251231-r1", summary)
+        self.assertEqual(snapshots.release_tag({"version": "20251231"}), "20251231")
+        with self.assertRaisesRegex(ValueError, "发布 Tag"):
+            snapshots.release_tag({"version": "20251231", "releaseTag": "20261204-r1"})
+
     def test_snapshot_preserves_real_parent_across_skipped_levels(self):
         self.assertEqual(self.divisions["110101"].parent_code, "11")
         self.assertEqual(self.divisions["429006"].parent_code, "42")
