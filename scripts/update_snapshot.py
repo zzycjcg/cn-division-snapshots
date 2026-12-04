@@ -146,6 +146,14 @@ def to_full_code(code: str) -> str:
     return code.ljust(6, "0") if code else ""
 
 
+def release_tag(manifest: dict[str, Any]) -> str:
+    version = manifest["version"]
+    tag = manifest.get("releaseTag", version)
+    if not isinstance(tag, str) or not re.fullmatch(rf"{re.escape(version)}(?:-r[1-9][0-9]*)?", tag):
+        raise ValueError("发布 Tag 必须为数据版本或 YYYYMMDD-rN")
+    return tag
+
+
 def read_snapshot(directory: Path) -> tuple[dict[str, Division], dict[str, Any]]:
     csv_path = directory / CSV_NAME
     manifest = json.loads((directory / "manifest.json").read_text(encoding="utf-8"))
@@ -171,6 +179,7 @@ def read_snapshot(directory: Path) -> tuple[dict[str, Division], dict[str, Any]]
         raise ValueError("CSV 节点数量与清单不一致")
     if date.fromisoformat(manifest["dataDate"]).strftime("%Y%m%d") != manifest["version"]:
         raise ValueError("快照版本与数据截止日期不一致")
+    release_tag(manifest)
     return divisions, manifest
 
 
@@ -178,7 +187,9 @@ def csv_digest(path: Path) -> str:
     return hashlib.sha256(path.read_bytes()).hexdigest()
 
 
-def write_snapshot(output: Path, data_date: date, divisions: dict[str, Division]) -> None:
+def write_snapshot(
+    output: Path, data_date: date, divisions: dict[str, Division], previous_manifest: dict[str, Any] | None = None,
+) -> None:
     counts = validate(divisions)
     csv_path = output / CSV_NAME
     with csv_path.open("w", encoding="utf-8", newline="") as stream:
@@ -202,6 +213,10 @@ def write_snapshot(output: Path, data_date: date, divisions: dict[str, Division]
         "totalCount": len(divisions),
         "levelCounts": counts,
     }
+    if (previous_manifest and "releaseTag" in previous_manifest
+            and manifest["sha256"] == previous_manifest["sha256"]
+            and manifest["version"] == previous_manifest["version"]):
+        manifest["releaseTag"] = release_tag(previous_manifest)
     (output / "manifest.json").write_text(
         json.dumps(manifest, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
     )
@@ -242,7 +257,7 @@ def fetch_snapshot(args: argparse.Namespace) -> None:
     time.sleep(args.interval)
     if publication_date(request_text(SOURCE_URL, "text/html")) != data_date:
         raise ValueError("采集期间官方数据截止日期发生变化，请重新采集")
-    write_snapshot(args.output_dir, data_date, current)
+    write_snapshot(args.output_dir, data_date, current, manifest)
     coverage["candidateSha256"] = csv_digest(args.output_dir / CSV_NAME)
     write_json(args.output_dir / "coverage.json", coverage)
     changes = json.loads((args.output_dir / "changes.json").read_text(encoding="utf-8"))
@@ -250,13 +265,14 @@ def fetch_snapshot(args: argparse.Namespace) -> None:
 
 
 def readme_summary(manifest: dict[str, Any]) -> str:
-    version = manifest["version"]
+    tag = release_tag(manifest)
     return "\n".join((
         README_START,
         "| 项目 | 当前快照 |",
         "| --- | --- |",
         f"| 数据同步至 | **{manifest['dataDate']}**（官方数据截止日） |",
-        f"| 版本 | [`{version}`](https://github.com/zzycjcg/cn-division-snapshots/releases/tag/{version}) |",
+        f"| 数据版本 | `{manifest['version']}` |",
+        f"| 发布 Tag | [`{tag}`](https://github.com/zzycjcg/cn-division-snapshots/releases/tag/{tag}) |",
         f"| 区划节点数 | {manifest['totalCount']:,} |",
         README_END,
     ))
