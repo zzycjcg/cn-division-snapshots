@@ -1,6 +1,7 @@
 "use strict";
 
 const levels = ["", "省级", "地级", "县级", "乡级"];
+const fieldLabels = ["", "省级", "地级", "区县", "乡镇街道"];
 const repositoryUrl = "https://github.com/zzycjcg/cn-division-snapshots";
 const picker = document.querySelector(".picker");
 const stepList = document.querySelector("#steps");
@@ -70,14 +71,14 @@ function renderSteps() {
         groups.set(node.level, document.createElement("optgroup"));
       }
       const group = groups.get(node.level);
-      group.label = levels[node.level];
+      group.label = fieldLabels[node.level];
       group.append(new Option(node.name, node.code));
     }
-    const groupNames = Array.from(groups.keys()).sort().map((level) => levels[level]);
+    const groupNames = Array.from(groups.keys()).sort().map((level) => fieldLabels[level]);
     step.label.textContent = groupNames.join(" / ");
     const labels = "请选择" + groupNames.join("或") + "区划";
     const optionGroups = Array.from(groups.values()).sort((a, b) =>
-      levels.indexOf(a.label) - levels.indexOf(b.label)
+      fieldLabels.indexOf(a.label) - fieldLabels.indexOf(b.label)
     );
     const choices = optionGroups.length === 1 ? Array.from(optionGroups[0].children) : optionGroups;
     step.select.replaceChildren(new Option(labels, ""), ...choices);

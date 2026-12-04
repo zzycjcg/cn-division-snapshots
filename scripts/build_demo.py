@@ -25,7 +25,7 @@ def main() -> None:
 
     output = args.output_dir
     output.mkdir()
-    for filename in ("index.html", "styles.css", "demo.js"):
+    for filename in ("index.html", "styles.css", "demo.js", "sitemap.xml"):
         copyfile(root / "demo" / filename, output / filename)
     copyfile(root / "data" / CSV_NAME, output / CSV_NAME)
     (output / "regions.json").write_text(

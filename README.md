@@ -12,7 +12,7 @@
 | 区划节点数 | 42,038 |
 <!-- snapshot:end -->
 
-[在线体验地址选择](https://zzycjcg.github.io/cn-division-snapshots/) · [下载含完整码的 CSV](data/administrative-divisions.csv) · [数据清单](data/manifest.json) · [历史版本](https://github.com/zzycjcg/cn-division-snapshots/releases)
+[在线查询行政区划代码](https://zzycjcg.github.io/cn-division-snapshots/) · [下载含完整码的 CSV](data/administrative-divisions.csv) · [数据清单](data/manifest.json) · [历史版本](https://github.com/zzycjcg/cn-division-snapshots/releases)
 
 ## 数据字段
 
