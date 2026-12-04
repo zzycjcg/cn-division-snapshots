@@ -43,7 +43,7 @@ class SnapshotTest(unittest.TestCase):
         cls.divisions, cls.manifest = snapshots.read_snapshot(DATA)
 
     def test_release_tag_links_to_revision_and_preserves_the_data_version(self):
-        summary = snapshots.readme_summary(self.manifest)
+        summary = snapshots.readme_summary(dict(self.manifest, releaseTag="20251231-r1"))
         self.assertIn("| 数据版本 | `20251231` |", summary)
         self.assertIn("/releases/tag/20251231-r1", summary)
         self.assertEqual(snapshots.release_tag({"version": "20251231"}), "20251231")
