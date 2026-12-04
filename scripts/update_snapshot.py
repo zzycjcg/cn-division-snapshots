@@ -22,11 +22,13 @@ from typing import Any
 
 if __package__:
     from .snapshot_completeness import (
-        check_reports, collect_branches, describe_changes, read_reviews, resolve_conflicts as resolve_source_conflicts, verify_and_record, write_json,
+        active_rows, check_reports, collect_branches, describe_changes, read_reviews, resolve_conflicts,
+        verify_and_record, verified_retirements, write_json,
     )
 else:
     from snapshot_completeness import (
-        check_reports, collect_branches, describe_changes, read_reviews, resolve_conflicts as resolve_source_conflicts, verify_and_record, write_json,
+        active_rows, check_reports, collect_branches, describe_changes, read_reviews, resolve_conflicts,
+        verify_and_record, verified_retirements, write_json,
     )
 
 
@@ -84,12 +86,28 @@ def publication_date(document: str) -> date:
     return date(*(int(part) for part in match.groups()))
 
 
-def fetch_tree(code: str, max_level: int) -> dict[str, Any]:
+def request_tree(code: str, max_level: int) -> dict[str, Any] | None:
     query = urllib.parse.urlencode({"code": code, "maxLevel": max_level})
     payload = json.loads(request_text(f"{API_URL}?{query}", "application/json"))
-    if payload.get("status") != 200 or not isinstance(payload.get("data"), dict):
+    if payload.get("status") != 200 or "data" not in payload:
         raise ValueError(f"官方接口返回异常，查询编码为 {code or '全国'}")
     return payload["data"]
+
+
+def fetch_tree(code: str, max_level: int) -> dict[str, Any]:
+    tree = request_tree(code, max_level)
+    if not isinstance(tree, dict):
+        raise ValueError(f"官方接口未返回区划树，查询编码为 {code or '全国'}")
+    return tree
+
+
+def lookup_node(code: str) -> dict[str, Any] | None:
+    full_code = code.ljust(12, "0")
+    node = request_tree(full_code, 4)
+    if node is not None and (not isinstance(node, dict) or node.get("code") != full_code
+                             or not isinstance(node.get("name"), str) or not node["name"].strip()):
+        raise ValueError(f"民政部单码响应与查询不符 {code}")
+    return node
 
 
 def collect_tree(
@@ -222,19 +240,12 @@ def write_snapshot(
     )
 
 
-def resolve_conflicts(current, conflicts, same_date_snapshot, resolutions):
-    return resolve_source_conflicts(current, conflicts, same_date_snapshot, resolutions, Division)
-
-
 def fetch_snapshot(args: argparse.Namespace) -> None:
     if args.output_dir.exists():
         raise ValueError("请为候选快照指定一个尚不存在的目录")
     if not math.isfinite(args.interval) or args.interval < 0.25:
         raise ValueError("请求间隔须至少为 0.25 秒")
     expected = date.fromisoformat(args.data_date)
-    resolutions = json.loads(args.resolutions.read_text(encoding="utf-8")) if args.resolutions else {}
-    if not isinstance(resolutions, dict):
-        raise ValueError("冲突处理文件必须为 JSON 对象")
     previous, manifest = read_snapshot(args.data_dir)
     data_date = publication_date(request_text(SOURCE_URL, "text/html"))
     previous_date = date.fromisoformat(manifest["dataDate"])
@@ -244,16 +255,27 @@ def fetch_snapshot(args: argparse.Namespace) -> None:
         time.sleep(args.interval)
         return fetch_tree(code, level)
 
-    current, conflicts = collect_branches(fetch, collect_tree)
-    same_date_snapshot = previous if data_date == previous_date else {}
-    conflict_report = resolve_conflicts(current, conflicts, same_date_snapshot, resolutions)
+    def lookup(code: str) -> dict[str, Any] | None:
+        time.sleep(args.interval)
+        return lookup_node(code)
+
     args.output_dir.mkdir()
-    if conflict_report:
-        write_json(args.output_dir / "conflicts.json", conflict_report)
-        if any(item["selected"] is None for item in conflict_report):
-            raise ValueError("官方数据存在待核对的编码冲突，详见 conflicts.json")
+    retire = getattr(args, "remove_retired", None)
+    if retire:
+        if data_date != previous_date:
+            raise ValueError("定向核验只适用于同一官方截止日")
+        current, reviews = verified_retirements(previous, retire, lookup)
+    else:
+        current, conflicts = collect_branches(fetch, collect_tree)
+        conflict_report = resolve_conflicts(current, conflicts, lookup)
+        if conflict_report:
+            write_json(args.output_dir / "conflicts.json", conflict_report)
+            if any(item["selected"] is None for item in conflict_report):
+                raise ValueError("民政部仍有未能确认的编码冲突，详见 conflicts.json")
+        current = active_rows(current)
+        reviews = read_reviews(getattr(args, "reviews", None))
     coverage = verify_and_record(args.output_dir, SOURCE_URL, data_date, previous, manifest, current,
-                                 fetch, collect_tree, validate, read_reviews(getattr(args, "reviews", None)))
+                                 fetch, collect_tree, validate, reviews, lookup=lookup, targeted=bool(retire))
     time.sleep(args.interval)
     if publication_date(request_text(SOURCE_URL, "text/html")) != data_date:
         raise ValueError("采集期间官方数据截止日期发生变化，请重新采集")
@@ -293,8 +315,9 @@ def main() -> None:
     fetch.add_argument("--data-date", required=True, help="官方发布页显示的截止日期，YYYY-MM-DD")
     fetch.add_argument("--output-dir", required=True, type=Path, help="尚不存在的候选输出目录")
     fetch.add_argument("--interval", type=float, default=0.3, help="请求间隔秒数")
-    fetch.add_argument("--resolutions", type=Path, help="经人工核实的同码冲突处理文件")
-    fetch.add_argument("--reviews", type=Path, help="现有编码变更的官方复核记录")
+    scope = fetch.add_mutually_exclusive_group()
+    scope.add_argument("--reviews", type=Path, help="现有编码变更的民政部复核记录")
+    scope.add_argument("--remove-retired", nargs="+", metavar="CODE", help="按民政部接口定向核验并移除撤销记录")
     check = commands.add_parser("check")
     check.add_argument("--previous-data-dir", type=Path, help="用于重验差异的上一已发布快照目录")
     commands.add_parser("sync-readme")

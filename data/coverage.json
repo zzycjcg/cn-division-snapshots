@@ -1,0 +1,2318 @@
+{
+  "dataDate": "2025-12-31",
+  "sourceUrl": "https://dmfw.mca.gov.cn/XzqhVersionPublish.html",
+  "previousSha256": "967bcb1f3401333548af79b29c692382658aa20b08fc1557740b4a466792fa4f",
+  "previousDataDate": "2025-12-31",
+  "branches": {
+    "110101": {
+      "countyCount": 0,
+      "townCount": 17,
+      "codesSha256": "39badc7e1a73d637146f6dff94cda41f905b7ca9f1d1feeadbd07ebc1990860c"
+    },
+    "110102": {
+      "countyCount": 0,
+      "townCount": 15,
+      "codesSha256": "1fa825146f18f2620af955c902cf603089549173cdf2815b359c68a4c889c66c"
+    },
+    "110105": {
+      "countyCount": 0,
+      "townCount": 43,
+      "codesSha256": "746bc7ded5acca29dbf2aaf767d37020632c7bd30ec81828b09690909366d64c"
+    },
+    "110106": {
+      "countyCount": 0,
+      "townCount": 26,
+      "codesSha256": "7d9ea733cb9664ab93e65922a4a8d81ff6b6cb729771bb6288377d6599d8a48e"
+    },
+    "110107": {
+      "countyCount": 0,
+      "townCount": 9,
+      "codesSha256": "160a6593ceb6a9e67841a800f9875a9b3a4d1323d40de41ce457c7060fc7917c"
+    },
+    "110108": {
+      "countyCount": 0,
+      "townCount": 29,
+      "codesSha256": "14b4be7130e928bb8ee3911f30f52997eb178eb1effdf266c03331f4d040f536"
+    },
+    "110109": {
+      "countyCount": 0,
+      "townCount": 13,
+      "codesSha256": "cfcb96bf075fedeb6a14abd46f513c632e7b6d35f3078add163241aa1f80b56a"
+    },
+    "110111": {
+      "countyCount": 0,
+      "townCount": 28,
+      "codesSha256": "f4af6d40b54769be8f5345c0a76405f8c3059e629ab08d42a47c00cdf4399e02"
+    },
+    "110112": {
+      "countyCount": 0,
+      "townCount": 22,
+      "codesSha256": "b4fea57905f41fa1e80b8f1c62f32bd7eb90711abf595305bc9d43ce5ec70f02"
+    },
+    "110113": {
+      "countyCount": 0,
+      "townCount": 25,
+      "codesSha256": "78848b8cd529ed88efcfdd115c52ac4dc6142f076807767b79b5018c8498fdb0"
+    },
+    "110114": {
+      "countyCount": 0,
+      "townCount": 22,
+      "codesSha256": "b011f7bb8c1d207ea489d162316f536f1b841ef57aeb1ceb7df904a67fe77e69"
+    },
+    "110115": {
+      "countyCount": 0,
+      "townCount": 22,
+      "codesSha256": "4a43fb286694fefb0d58ad879851ed2ca51bec92be72cd3a17a2f546c9b72888"
+    },
+    "110116": {
+      "countyCount": 0,
+      "townCount": 16,
+      "codesSha256": "40498dc478344ea73d19937acca984404e1fb8e74eba2f070a4525b8460b1773"
+    },
+    "110117": {
+      "countyCount": 0,
+      "townCount": 18,
+      "codesSha256": "58e56ab92823e12ce3ed0458091a6eae432d7e7cb937e0e35fcf7c4edf5f2338"
+    },
+    "110118": {
+      "countyCount": 0,
+      "townCount": 20,
+      "codesSha256": "1cf2f1bc7b7bd1af563bc5916052bef60035e7ee0d78862cfb41710d6c4118d9"
+    },
+    "110119": {
+      "countyCount": 0,
+      "townCount": 18,
+      "codesSha256": "b098023b8e2b9677c2e348be06f01014ac7c2f7797a28991c85822f23bc817f5"
+    },
+    "120101": {
+      "countyCount": 0,
+      "townCount": 6,
+      "codesSha256": "48ccaac7157b22d5c42b5c1d47438b59f4418164e2ada030ec4d13c55d07eb22"
+    },
+    "120102": {
+      "countyCount": 0,
+      "townCount": 13,
+      "codesSha256": "3500789b9900dfc5f02d47ff0bf86261488723b0a45f8a0e989f10e055a756e7"
+    },
+    "120103": {
+      "countyCount": 0,
+      "townCount": 14,
+      "codesSha256": "b3070df79f84e66b4e2efa1f67a4b11a85030d8ade42b1a75dcbe711856092ce"
+    },
+    "120104": {
+      "countyCount": 0,
+      "townCount": 12,
+      "codesSha256": "92daf7427781c187287ca5804f7cbe68b7dda11445194596ac3912891d39722d"
+    },
+    "120105": {
+      "countyCount": 0,
+      "townCount": 10,
+      "codesSha256": "99b6216c04af9edc20b9ba6a45eb00841648833abf131a8d54a68e34d18b62d8"
+    },
+    "120106": {
+      "countyCount": 0,
+      "townCount": 9,
+      "codesSha256": "9724b9b59f957cce84690a983486e71bdc7402ad7032be08bfaafb5f4fc092b6"
+    },
+    "120110": {
+      "countyCount": 0,
+      "townCount": 11,
+      "codesSha256": "703be32a997221e15aff1ba441f717579114955a689a4f132d9425e6e559e73b"
+    },
+    "120111": {
+      "countyCount": 0,
+      "townCount": 12,
+      "codesSha256": "90bb502bf62a5c34144beee97afad79c14aa621c7b6d8519b63729cb78aab855"
+    },
+    "120112": {
+      "countyCount": 0,
+      "townCount": 11,
+      "codesSha256": "1f1487c98ca33cf42fe61c73fb7dae62c07edb234524ac20da80eccc50bb6c3b"
+    },
+    "120113": {
+      "countyCount": 0,
+      "townCount": 17,
+      "codesSha256": "dfea20a7d0b09de1b4b6deccb89d94deb4e7420130fa4207faf8bc58e2dc5fac"
+    },
+    "120114": {
+      "countyCount": 0,
+      "townCount": 30,
+      "codesSha256": "531db8a9562d58cca08e9f31d96b040a58e490496b83668272be9d4a637f4e91"
+    },
+    "120115": {
+      "countyCount": 0,
+      "townCount": 24,
+      "codesSha256": "9e41061ad6f1ffff3a0876c9f9d36c6540e2073afd8a35d5c3e190729bed257d"
+    },
+    "120116": {
+      "countyCount": 0,
+      "townCount": 21,
+      "codesSha256": "c8e41c6ed627853525d77c6aa356e6407308c1e0e0c0e0c249521120fe82be95"
+    },
+    "120117": {
+      "countyCount": 0,
+      "townCount": 15,
+      "codesSha256": "f2266857180a6b85819175b655e31f37c72316162f57b7c3d7b38446c49aa9c1"
+    },
+    "120118": {
+      "countyCount": 0,
+      "townCount": 20,
+      "codesSha256": "c26097923ecf25cc4df30b2c4422b2ea09ea6e27e7d98a18503d3c5eecc57cf3"
+    },
+    "120119": {
+      "countyCount": 0,
+      "townCount": 27,
+      "codesSha256": "752fd5a65479fda3db8474c77767c181473dffff3842fd005949fd4d841971c3"
+    },
+    "1301": {
+      "countyCount": 22,
+      "townCount": 276,
+      "codesSha256": "3e1a22173c06e37d433e94ec2f7e93a72267f1c6874fadd4b61277b9a575df7d"
+    },
+    "1302": {
+      "countyCount": 14,
+      "townCount": 231,
+      "codesSha256": "19b8aafddf6430c4d2ededd6c3dbd484a4f2f4c71815fc1e245923075aa81ee6"
+    },
+    "1303": {
+      "countyCount": 7,
+      "townCount": 97,
+      "codesSha256": "8958a12ff55307b170af6d4ef4e3abfeadf24087e0f06ebe37b6794bd0b5948a"
+    },
+    "1304": {
+      "countyCount": 18,
+      "townCount": 242,
+      "codesSha256": "4134021654e2070e709933d4d59da2bb9213c9bbbbba99642b7284586da80323"
+    },
+    "1305": {
+      "countyCount": 18,
+      "townCount": 198,
+      "codesSha256": "6dd2f3118bb9d574bbe31665c2b5316a68c02921c9705d9151d8922c82ddf3c2"
+    },
+    "1306": {
+      "countyCount": 24,
+      "townCount": 340,
+      "codesSha256": "8fd9fb2e62419005a0d614fb27fdc90e4a2a27718e47ffcc76b7e5291c3fdebc"
+    },
+    "1307": {
+      "countyCount": 16,
+      "townCount": 233,
+      "codesSha256": "0828e35aa2d37d444078da8517a43601e1187c2f01fb11fca3413e7b85c7f077"
+    },
+    "1308": {
+      "countyCount": 11,
+      "townCount": 217,
+      "codesSha256": "3c50a8c7124623410d803c5105d2db9cc5176b481c63f1d7d848993993e399ba"
+    },
+    "1309": {
+      "countyCount": 16,
+      "townCount": 194,
+      "codesSha256": "125e6f352694fa7ed7f9e0288829aaba97f59f90f2fe45ffe8f7290900bad648"
+    },
+    "1310": {
+      "countyCount": 10,
+      "townCount": 108,
+      "codesSha256": "b5d2cab44b6630e4853638a80c51f17820a7ea08e162542c523da39e0060d071"
+    },
+    "1311": {
+      "countyCount": 11,
+      "townCount": 118,
+      "codesSha256": "975933a7141d72fdc057f922fd18ac420939c478e8a883d630f73cc4d2a8e081"
+    },
+    "1401": {
+      "countyCount": 10,
+      "townCount": 103,
+      "codesSha256": "c63fd1ebc83ee55735903315c65fca34a020512d4337cdb209a9d1bae1a9274b"
+    },
+    "1402": {
+      "countyCount": 10,
+      "townCount": 126,
+      "codesSha256": "b5138018251ed3613cbc745cd8d285ffc88487ab81897682c07c2c582e2f2a27"
+    },
+    "1403": {
+      "countyCount": 5,
+      "townCount": 43,
+      "codesSha256": "ea878c00bc20a6c83c2cf0f5d367209a224154e9d9f64a0b94ca96be574665f4"
+    },
+    "1404": {
+      "countyCount": 12,
+      "townCount": 131,
+      "codesSha256": "d2781163e59147e633fab0ca75f062ff22759065926ca54c897a38304c02f776"
+    },
+    "1405": {
+      "countyCount": 6,
+      "townCount": 77,
+      "codesSha256": "ef1ae9cf464f8c84c17de3903f02afd72ea9e0bbeb9ad3b39538ef2962defaad"
+    },
+    "1406": {
+      "countyCount": 6,
+      "townCount": 70,
+      "codesSha256": "ce1d5404d6d533b69047c969511bfceeb53f7e3bd87ffcbb48e6f238a7007b58"
+    },
+    "1407": {
+      "countyCount": 11,
+      "townCount": 118,
+      "codesSha256": "d16461bdcebb12a5596fd13efa67bce9484053e7cb74e8540c70cd54d21d5476"
+    },
+    "1408": {
+      "countyCount": 13,
+      "townCount": 147,
+      "codesSha256": "f6fa3ac6080683b8bfc5f50f0a949da7f4f89ddc67ca72c9bfcdb3595a47a850"
+    },
+    "1409": {
+      "countyCount": 14,
+      "townCount": 166,
+      "codesSha256": "8d6f66be7554a85edbbf549d1f1ef72f08584a750ca366057b3e29dc4f88ac47"
+    },
+    "1410": {
+      "countyCount": 17,
+      "townCount": 158,
+      "codesSha256": "14a3a48e06b815a4dc91e919cd680321bec894f18dc6883fabc603c1556bc8f1"
+    },
+    "1411": {
+      "countyCount": 13,
+      "townCount": 151,
+      "codesSha256": "62d12d524955f775498f014c7447921391c1cc13e3e5edd79c29b3374e9d62b2"
+    },
+    "1501": {
+      "countyCount": 9,
+      "townCount": 84,
+      "codesSha256": "a5b3ace53fee03732a6ea55d87f044a5a85e36cec2ea5f2a92673b6815d4b952"
+    },
+    "1502": {
+      "countyCount": 9,
+      "townCount": 85,
+      "codesSha256": "656e426bfb2bfecd456164afd496f678810003f37b753d767cc914469e373e51"
+    },
+    "1503": {
+      "countyCount": 3,
+      "townCount": 20,
+      "codesSha256": "f055a222aab9bac19fe0ad67016b378d101502440059d48fa190ae41632ac2fb"
+    },
+    "1504": {
+      "countyCount": 12,
+      "townCount": 153,
+      "codesSha256": "05f173b8761cb62bc07a91b4c8d5112d34c8d93e98f26cab138a202163263637"
+    },
+    "1505": {
+      "countyCount": 8,
+      "townCount": 110,
+      "codesSha256": "74fe5cdf60f83ea7b73487089a0830f0f13ea002fe70b803a11931799b4fffb6"
+    },
+    "1506": {
+      "countyCount": 9,
+      "townCount": 77,
+      "codesSha256": "499c93353dfc01aa7ba3bbbc10387636aa76ad7ae64eed78571d28f86243a9cb"
+    },
+    "1507": {
+      "countyCount": 14,
+      "townCount": 142,
+      "codesSha256": "67a316c758ae262d16ca252a66bad6211a02a04049576aae633ade7c1de6fd79"
+    },
+    "1508": {
+      "countyCount": 7,
+      "townCount": 70,
+      "codesSha256": "ece8a410376ae845b9f91d980f44e789c4a99705d7a93840d825d77915ad63be"
+    },
+    "1509": {
+      "countyCount": 11,
+      "townCount": 105,
+      "codesSha256": "bc3fbabda98153a85eacc91382165a10ee74bf0997c61f757b6cf9efb194ca39"
+    },
+    "1522": {
+      "countyCount": 6,
+      "townCount": 71,
+      "codesSha256": "82fd379af808a5aac5c8ed2cef60d635f6bd94349cc6e61e4675587563c6919c"
+    },
+    "1525": {
+      "countyCount": 12,
+      "townCount": 82,
+      "codesSha256": "29fdbbe5120feff2b04becca42466655529f447a09df3ac183af75099f88bb41"
+    },
+    "1529": {
+      "countyCount": 3,
+      "townCount": 34,
+      "codesSha256": "7392e7ce277b8f453c4577cf599f6f4f9b2c9fa77d88dc0560927f5188d4f9d6"
+    },
+    "2101": {
+      "countyCount": 13,
+      "townCount": 181,
+      "codesSha256": "02a5ec22ed165f5301e90de72c1947e4b062e66bc56cf4d012d21f75b27925b5"
+    },
+    "2102": {
+      "countyCount": 10,
+      "townCount": 149,
+      "codesSha256": "7cf663457bb4a966e6aff809a25736e1d0c3ce31b3fc7f09c52a46149daf250c"
+    },
+    "2103": {
+      "countyCount": 7,
+      "townCount": 95,
+      "codesSha256": "65b47d7b811fa7e91601c8cbf459c3e1c63bdc81e8b019eb51b470d15cff4af6"
+    },
+    "2104": {
+      "countyCount": 7,
+      "townCount": 72,
+      "codesSha256": "780c4fb7cfca0c1782d08858a0217b79d0c95a17099bbfe83cfc68ccf3230d80"
+    },
+    "2105": {
+      "countyCount": 6,
+      "townCount": 50,
+      "codesSha256": "fb3b0961ef928ef689a8ae2d084651fbb2346ee12ad0ca3e2939d3df182e504d"
+    },
+    "2106": {
+      "countyCount": 6,
+      "townCount": 84,
+      "codesSha256": "ef81c26b23a0831f51f30f64562435319ed72d6da4dea18c6d5134ebc4830a37"
+    },
+    "2107": {
+      "countyCount": 7,
+      "townCount": 99,
+      "codesSha256": "3f12ec704311870a27fc47035c924d84915824b953e36f0421040c4ad1e239fd"
+    },
+    "2108": {
+      "countyCount": 6,
+      "townCount": 65,
+      "codesSha256": "8908a7998eb930085a1b7e43b71af01a78315fff30bd78b34054c7979d4f6394"
+    },
+    "2109": {
+      "countyCount": 7,
+      "townCount": 82,
+      "codesSha256": "ce64d21bfe015241cd7fbfc6d9fc23e8b37660041f4713397f86b70a6e7c5e35"
+    },
+    "2110": {
+      "countyCount": 7,
+      "townCount": 53,
+      "codesSha256": "711e911b45aca52b6374aa9a40d360d4c00086e4adec28194525f5832cac62c3"
+    },
+    "2111": {
+      "countyCount": 4,
+      "townCount": 48,
+      "codesSha256": "f2a27d82f02a9e61104cef2c988af25aed6b9e08037c57d57cba95d1c0da54cc"
+    },
+    "2112": {
+      "countyCount": 7,
+      "townCount": 103,
+      "codesSha256": "f8135c2e2a4482da5bfec6a6eadcd3acd101896647588b10b5e66186149ab300"
+    },
+    "2113": {
+      "countyCount": 7,
+      "townCount": 157,
+      "codesSha256": "d980fe2084a683c839fda09e8f34e82a63d5b2b4d74de74cfa3b3b5845f9c6d2"
+    },
+    "2114": {
+      "countyCount": 6,
+      "townCount": 123,
+      "codesSha256": "74f80cd45605d4070c9d803835c73a76f28eed26245e9b090965579c5c9b92b5"
+    },
+    "2201": {
+      "countyCount": 11,
+      "townCount": 225,
+      "codesSha256": "e545cf79e5e11a73dd7e11fec8fe6cf219a311a34a014c314757ab4a1897af61"
+    },
+    "2202": {
+      "countyCount": 9,
+      "townCount": 144,
+      "codesSha256": "4d2b0d62ed0f297d3d3269279e4c97bcd6a634697b15eda46565e5b38ff9f133"
+    },
+    "2203": {
+      "countyCount": 5,
+      "townCount": 77,
+      "codesSha256": "69a567d6484438308f56d703c7fff460ea5574730c02e373f909e7fb70f8baf4"
+    },
+    "2204": {
+      "countyCount": 4,
+      "townCount": 48,
+      "codesSha256": "2823f4d95a05f172822115be543bf177c5158b7d9dfe76a353a51d105f9f0f97"
+    },
+    "2205": {
+      "countyCount": 7,
+      "townCount": 106,
+      "codesSha256": "9b0a2b0176dc4da872f66ea21f153a6d55913bfb86bdeecb7d58e9a154199143"
+    },
+    "2206": {
+      "countyCount": 6,
+      "townCount": 65,
+      "codesSha256": "fa888c7ea29f74a2ece22ed49934d931af04ff368bf3b902c2e6f6047d9520f1"
+    },
+    "2207": {
+      "countyCount": 5,
+      "townCount": 109,
+      "codesSha256": "db0c6420dceb11594190e4ad3cd1b120a4097487029d7c3283157d7cb281f4b4"
+    },
+    "2208": {
+      "countyCount": 5,
+      "townCount": 105,
+      "codesSha256": "aa970d0f6f7ac70903fa64fd0658e03e34ad1ecb1f3877bc7d397aeb919dbf2c"
+    },
+    "2224": {
+      "countyCount": 8,
+      "townCount": 96,
+      "codesSha256": "8c32d95159f39f97e50c9997de2bcd79f8f9256e8f3a994d695f283cc062ae30"
+    },
+    "2301": {
+      "countyCount": 18,
+      "townCount": 307,
+      "codesSha256": "f2aca51aaad41258c4ee72316b23d16b17e412b5c21fab24f988858f33b64d2a"
+    },
+    "2302": {
+      "countyCount": 16,
+      "townCount": 164,
+      "codesSha256": "0759313ecfa4d974fc6eb22a6df8c1dd89e19b17a7dc23149700db80018f772b"
+    },
+    "2303": {
+      "countyCount": 9,
+      "townCount": 77,
+      "codesSha256": "653316a2662b5a411b670cf38fd65b4628d98441a83a56011cb8b67bf00fdbad"
+    },
+    "2304": {
+      "countyCount": 8,
+      "townCount": 53,
+      "codesSha256": "36fe26e1df72d898f7ca16dc14cad85be51c42926734edbe8dde8538f042e473"
+    },
+    "2305": {
+      "countyCount": 8,
+      "townCount": 66,
+      "codesSha256": "cad76715a0d3b5948de4a9c07d09b709396c6ed33912cb62e24d6f8f25ba1f51"
+    },
+    "2306": {
+      "countyCount": 9,
+      "townCount": 102,
+      "codesSha256": "05f10735e0392499a2ca49f819ea2dbdce64f384c7874884db8a06bd830da2a9"
+    },
+    "2307": {
+      "countyCount": 10,
+      "townCount": 44,
+      "codesSha256": "4069ceaf01b174a365c56c9f149a8565a35d84a896a45b08830a9c5895e6469c"
+    },
+    "2308": {
+      "countyCount": 10,
+      "townCount": 96,
+      "codesSha256": "46538224b56bca1786fe5c52722c7bc7e4b9523b94ebc824ac88ee489dcd268d"
+    },
+    "2309": {
+      "countyCount": 4,
+      "townCount": 38,
+      "codesSha256": "63f53620e5ebfdd862c6be95a7c783022e0101a9980f7ff1f63624e57a631cce"
+    },
+    "2310": {
+      "countyCount": 10,
+      "townCount": 79,
+      "codesSha256": "5cccc38aa6e82dcdd47dd28a91a17c915a2c624cfcb61d343eff6a142b91051d"
+    },
+    "2311": {
+      "countyCount": 6,
+      "townCount": 76,
+      "codesSha256": "c8f10938157e07b86e644c1e45d63095df3c26dc90f45f100b846b44e9bd0854"
+    },
+    "2312": {
+      "countyCount": 10,
+      "townCount": 173,
+      "codesSha256": "9e2c41778276fc2b10501c62f2e02a77b24123e3fe5238f3b8af1392b3d502b5"
+    },
+    "2327": {
+      "countyCount": 3,
+      "townCount": 21,
+      "codesSha256": "54ea2bc585d95d48ec010a1722ee57b7a4e9c8f9b323111bc2ce740864c7d1f0"
+    },
+    "310101": {
+      "countyCount": 0,
+      "townCount": 10,
+      "codesSha256": "ad76ca9d3676eab7a5315d374e9ff1edefc82fca41885bd72eb3d34283dac8d6"
+    },
+    "310104": {
+      "countyCount": 0,
+      "townCount": 13,
+      "codesSha256": "a5fb34aa0c79b2d0961274128e0b5c10f44e2818689c9d1474aaf620e1b1bf0b"
+    },
+    "310105": {
+      "countyCount": 0,
+      "townCount": 10,
+      "codesSha256": "50c24fc224cd2d27b5890fe87a2d3055aee0bfdcbc69057c8e78c80e0d35d380"
+    },
+    "310106": {
+      "countyCount": 0,
+      "townCount": 14,
+      "codesSha256": "4ee27c7a7311ecd5bcbb873f94e8ecee03abd3db73594ccaf5c087a02fbb2ea6"
+    },
+    "310107": {
+      "countyCount": 0,
+      "townCount": 10,
+      "codesSha256": "a22c81c1a5e2e7f4b1f8e6887fdf557d78dca75e7ede3e4317176e26dd240d9c"
+    },
+    "310109": {
+      "countyCount": 0,
+      "townCount": 8,
+      "codesSha256": "d5d7cece5a06ca040de71834afca100d88a0b0abe82fe9ff3bb469d43f0e0da4"
+    },
+    "310110": {
+      "countyCount": 0,
+      "townCount": 12,
+      "codesSha256": "6b9b427ca705146220aea822cf7ec069c4cb99a25cbac33cea29f2e58d830622"
+    },
+    "310112": {
+      "countyCount": 0,
+      "townCount": 13,
+      "codesSha256": "1f16fc8d62bb0cf42986f23404188ce25e05f97df41469a5e460a373894fc1a3"
+    },
+    "310113": {
+      "countyCount": 0,
+      "townCount": 12,
+      "codesSha256": "f52e3c186e0935c7a21d086ae3bfac661516b58d50c1e2ac7d3d9851d10d0125"
+    },
+    "310114": {
+      "countyCount": 0,
+      "townCount": 10,
+      "codesSha256": "91cc1a50b822776d1cd65cc7a65dbf2d3c8f658a4683f882871debaf26962a42"
+    },
+    "310115": {
+      "countyCount": 0,
+      "townCount": 36,
+      "codesSha256": "ba59d5c814597e25276c1d8a7921d88d63173f26805df671641204002e53b91c"
+    },
+    "310116": {
+      "countyCount": 0,
+      "townCount": 10,
+      "codesSha256": "330b0f83a7e0a2214d6eea1cc5f806a01033b533301a39827b3d7aeecaad4e91"
+    },
+    "310117": {
+      "countyCount": 0,
+      "townCount": 17,
+      "codesSha256": "6c5e2ff3a08c1bc5b1e68e2980fe59d09de221e6d2fd35ca74608e4d519f5e36"
+    },
+    "310118": {
+      "countyCount": 0,
+      "townCount": 11,
+      "codesSha256": "a7e37d3eb4b24fde995effb47243e84b2e9a1b73965adcb413f2b71dddf093db"
+    },
+    "310120": {
+      "countyCount": 0,
+      "townCount": 12,
+      "codesSha256": "5352eb8c1809735f11e78e4808e8cb65cc9aa3ae020a45488d668c24987c7c5e"
+    },
+    "310151": {
+      "countyCount": 0,
+      "townCount": 18,
+      "codesSha256": "580b46465e11a56cf46a31824580ea649db94d36041f01beb4e6e72cbda5ff62"
+    },
+    "3201": {
+      "countyCount": 11,
+      "townCount": 101,
+      "codesSha256": "562fb3727cc265c4de3d0c49bf2a1e9c81b759cec8ec64ed21f371c8e34a97a1"
+    },
+    "3202": {
+      "countyCount": 7,
+      "townCount": 76,
+      "codesSha256": "1f4232a2a4e00ded850d295f66fa601fea452bf4a524eee0e7b81a5b83fbca5e"
+    },
+    "3203": {
+      "countyCount": 10,
+      "townCount": 168,
+      "codesSha256": "b581380258b03f5fa6fef797f8f1b7c91d13bf3e82dbec5e5f7ad8dfe327fcee"
+    },
+    "3204": {
+      "countyCount": 6,
+      "townCount": 63,
+      "codesSha256": "2aed163ca69ac290570f33cd65ed0b79a92c0cf2b6fc421f736a11f662de262b"
+    },
+    "3205": {
+      "countyCount": 9,
+      "townCount": 100,
+      "codesSha256": "a1686e969ca6f9efa98a028f859455fc605af0b58c6d850ee653c86adcc591da"
+    },
+    "3206": {
+      "countyCount": 7,
+      "townCount": 103,
+      "codesSha256": "f6b23ad137949988a14de084b3039e57d57009856151ae49ebaa412de7b99dbc"
+    },
+    "3207": {
+      "countyCount": 6,
+      "townCount": 90,
+      "codesSha256": "bce0165125b635b0bd9850edb25c707d270028f03af84b13fbdd6d6f5ad156c0"
+    },
+    "3208": {
+      "countyCount": 7,
+      "townCount": 95,
+      "codesSha256": "149229d764d9d546caa1f2c40c0c45deec5c737c2028c15158c1b60eaac93e69"
+    },
+    "3209": {
+      "countyCount": 9,
+      "townCount": 125,
+      "codesSha256": "a9ce580b2ca2fc051e1fc255f17952b70a32464f1adee542498f26fc379e1cc0"
+    },
+    "3210": {
+      "countyCount": 6,
+      "townCount": 83,
+      "codesSha256": "6d1034390b864c7fb781ab4a25bfd49bfc267b3b3e76535d044a642d9397108e"
+    },
+    "3211": {
+      "countyCount": 6,
+      "townCount": 56,
+      "codesSha256": "f76c265ceb67015f8591d1c9d8f41c5c6589b680eb759adc4fb559cabcd15e01"
+    },
+    "3212": {
+      "countyCount": 6,
+      "townCount": 88,
+      "codesSha256": "abe408857aed81627f222ed5cf29e6862f656f5b70519f11f41ef32c70adc44a"
+    },
+    "3213": {
+      "countyCount": 5,
+      "townCount": 96,
+      "codesSha256": "96eff46a791999b91cba83c5eb02c87161853e34591c6c7398db536122d5d243"
+    },
+    "3301": {
+      "countyCount": 13,
+      "townCount": 191,
+      "codesSha256": "02d03dc1ca5159cea768b6b9cadcfa7dc6bd1d9ab50541cef10bc70b63aa3770"
+    },
+    "3302": {
+      "countyCount": 10,
+      "townCount": 157,
+      "codesSha256": "91cc04e575c3f4fa7efbc023f4af4857ec5b2d2dfe9f78ba5e532406154a2384"
+    },
+    "3303": {
+      "countyCount": 12,
+      "townCount": 185,
+      "codesSha256": "9db594aa753cab7cb8bb807602a8e2daf16f151a16d2e2cfb5d93a4799ed625b"
+    },
+    "3304": {
+      "countyCount": 7,
+      "townCount": 69,
+      "codesSha256": "e885028b7d34901b5dc14a8ed1883b913ccd51742bff82d52d1da80f00adaa66"
+    },
+    "3305": {
+      "countyCount": 5,
+      "townCount": 73,
+      "codesSha256": "d7f63eb6ae5ff19421405acc73e10637810633cdd1de57df86e3f4ca76545cc1"
+    },
+    "3306": {
+      "countyCount": 6,
+      "townCount": 104,
+      "codesSha256": "8fa731022770db28a016919461b6b18c55267859718076755aa10e5ebe524f8d"
+    },
+    "3307": {
+      "countyCount": 9,
+      "townCount": 147,
+      "codesSha256": "75c1b306e1feaa5daf5fb69889d7f44e34ea0eb850f1c9ee6bd9fb920d9c0731"
+    },
+    "3308": {
+      "countyCount": 6,
+      "townCount": 97,
+      "codesSha256": "d355e35b8b937cacf330c99563c50711074c77f60e4cbb698545ce9cd4d24b69"
+    },
+    "3309": {
+      "countyCount": 4,
+      "townCount": 36,
+      "codesSha256": "1d2710259a7f5ec3c4d30e0bbcdd586d6fcc860095051e0f8519735d9da41dec"
+    },
+    "3310": {
+      "countyCount": 9,
+      "townCount": 130,
+      "codesSha256": "8a965a29445ef5381d2bc6836cd3825869f0a3b121a8de64ecf1c6d3f1b8b11b"
+    },
+    "3311": {
+      "countyCount": 9,
+      "townCount": 173,
+      "codesSha256": "1d730a1ce55c629bf438e74506f5376591cbc72ab93a18f58bcccad0e8add173"
+    },
+    "3401": {
+      "countyCount": 9,
+      "townCount": 140,
+      "codesSha256": "7759d10872a31ad681fa5a2f0787a7c9ec810a8891494892b427b132f4606485"
+    },
+    "3402": {
+      "countyCount": 7,
+      "townCount": 71,
+      "codesSha256": "0391e79777c88e290ff2a36a565f53fd90bfe4b744700162a7adfe9e59ef536d"
+    },
+    "3403": {
+      "countyCount": 7,
+      "townCount": 77,
+      "codesSha256": "1cde9c7e16b73d8b69aa3c460a56170ec6637c62f4f5f809b00e9f30c94aa5fc"
+    },
+    "3404": {
+      "countyCount": 7,
+      "townCount": 90,
+      "codesSha256": "83683d44462c38fe31604b68d700fdfc0d2a96a760b28111d15c0833736350ec"
+    },
+    "3405": {
+      "countyCount": 6,
+      "townCount": 48,
+      "codesSha256": "27453db934fa0cf003f1f5081522e81f438d89a6822036b9d9966df132a84a9a"
+    },
+    "3406": {
+      "countyCount": 4,
+      "townCount": 33,
+      "codesSha256": "7d705dd31a0078342a25ff93726feaebde3858e1dab37c435e735c29df9f07ca"
+    },
+    "3407": {
+      "countyCount": 4,
+      "townCount": 36,
+      "codesSha256": "4fa5cec382d7e9c21f9c71db3d6ceb01db9bbb54c404808ec33fe33196d1d025"
+    },
+    "3408": {
+      "countyCount": 10,
+      "townCount": 154,
+      "codesSha256": "00df9e5bdc9becd72bbd4570670b825b886ce4fbc43b54df5ab7991ddeb0682e"
+    },
+    "3410": {
+      "countyCount": 7,
+      "townCount": 105,
+      "codesSha256": "a1de80b0855fbc09ba01b67adadfedef962a0791e3a27b312b3e18d09242ecc0"
+    },
+    "3411": {
+      "countyCount": 8,
+      "townCount": 117,
+      "codesSha256": "c7d7094148883dfc90ffe68c27a1614a7d959377964e25e932d49980eb5089cf"
+    },
+    "3412": {
+      "countyCount": 8,
+      "townCount": 167,
+      "codesSha256": "f56f1e679d0cc8739d04ed969bd47007c3be71f11a52745bf61278b2e5b5cf71"
+    },
+    "3413": {
+      "countyCount": 5,
+      "townCount": 112,
+      "codesSha256": "9b652b01171dc306830921d62ea6ea0167ce0f0a41dd98b9ea1d8ec3ca8167f1"
+    },
+    "3415": {
+      "countyCount": 7,
+      "townCount": 141,
+      "codesSha256": "ba1fa1eaaf0a835a7e5ed933a1f81cc8f9bc9517e5a3ec34d8e2a84b32a6ff66"
+    },
+    "3416": {
+      "countyCount": 4,
+      "townCount": 88,
+      "codesSha256": "fc5642397d58043b00f11ef4164a5b7b6794f1346cc0cbc14647759810e8d66b"
+    },
+    "3417": {
+      "countyCount": 4,
+      "townCount": 56,
+      "codesSha256": "e40de503af501714707ac3f15fc873ec8f5b5f9da07be46cce3b853d3f9a1d77"
+    },
+    "3418": {
+      "countyCount": 7,
+      "townCount": 99,
+      "codesSha256": "6633c741f708ac2818ab8642410e54f647276c691f2eaed51810c1d242f8ebd0"
+    },
+    "3501": {
+      "countyCount": 13,
+      "townCount": 181,
+      "codesSha256": "88c77ce30e8d7a4373f0910cd08132c92986d4ccc0cc67ed17ab379242ea9a16"
+    },
+    "3502": {
+      "countyCount": 6,
+      "townCount": 45,
+      "codesSha256": "45877bb42bb12509200b4467d544ef15cde736dcaea8477693d23e9eafead475"
+    },
+    "3503": {
+      "countyCount": 5,
+      "townCount": 54,
+      "codesSha256": "6242c2a79e3789e0aed1693a3eacf4734a22d7595c3d1cbdeb0de5b5e08a1b8f"
+    },
+    "3504": {
+      "countyCount": 11,
+      "townCount": 141,
+      "codesSha256": "abf79fa712c4f7044a01c4f93b1efd7b62bf59c2314bd501005eed2fc6f49a20"
+    },
+    "3505": {
+      "countyCount": 12,
+      "townCount": 164,
+      "codesSha256": "85f1144c10475ec516938578a9dca22931ecfa2c39be940aa813c9f2b39c0664"
+    },
+    "3506": {
+      "countyCount": 11,
+      "townCount": 123,
+      "codesSha256": "cf76bbe76d1ccb750f3613a6fac356bb4f403727f19ff9a03f3b983d22db7e21"
+    },
+    "3507": {
+      "countyCount": 10,
+      "townCount": 142,
+      "codesSha256": "e0a738b4453555c419635fb4e18bf033a19a87c91670b9c162729432a45b68a4"
+    },
+    "3508": {
+      "countyCount": 7,
+      "townCount": 132,
+      "codesSha256": "8032935186babd2fdb6f058d718358136146e1a3e70b9eada9b9b332bced89c2"
+    },
+    "3509": {
+      "countyCount": 9,
+      "townCount": 127,
+      "codesSha256": "ad4abe5ac72130c8b6b911362c012614601e28da22ae37aba1aedf1f74384af9"
+    },
+    "3601": {
+      "countyCount": 9,
+      "townCount": 113,
+      "codesSha256": "8099a117cc832b41ad89198b7e66bb1829fb09217756d9fd5a39c1ec7fb87b5a"
+    },
+    "3602": {
+      "countyCount": 4,
+      "townCount": 52,
+      "codesSha256": "5e9f6aa50eca531e1f9d9415367aa1a3723e4bf52fd3439a12c57649820f594f"
+    },
+    "3603": {
+      "countyCount": 5,
+      "townCount": 57,
+      "codesSha256": "59a6f9f42ef17cfe2cc6eaa65f9d40ec32cbb9be9820dc17cb8d12552da13be0"
+    },
+    "3604": {
+      "countyCount": 13,
+      "townCount": 201,
+      "codesSha256": "4ff125c8290b3f71e379fa93791e97481ad63ca51ccca1201dfd18e2d1c086b4"
+    },
+    "3605": {
+      "countyCount": 2,
+      "townCount": 33,
+      "codesSha256": "4c38642dc8ed866a4d87514f932c66224d097680369891276a4353d27f8b2412"
+    },
+    "3606": {
+      "countyCount": 3,
+      "townCount": 45,
+      "codesSha256": "1cad8a9291006140319c14f9b7f493ddccafaba2989abd2144ff1e7f475d69d9"
+    },
+    "3607": {
+      "countyCount": 18,
+      "townCount": 296,
+      "codesSha256": "e8e00e52b065c47364c6efb6647ff8c05baa3a6c59f544cbace727606638011b"
+    },
+    "3608": {
+      "countyCount": 13,
+      "townCount": 224,
+      "codesSha256": "88434879b51cc32919a1b0e1f538600f8ab1ef649dba86d013c75c970e1350de"
+    },
+    "3609": {
+      "countyCount": 10,
+      "townCount": 186,
+      "codesSha256": "c2f5269bf479da322c7d6434590941e45c0902daaa28f3921856bd706f3b8096"
+    },
+    "3610": {
+      "countyCount": 11,
+      "townCount": 162,
+      "codesSha256": "53f5095f3feb9fff724646a64b1074249c344daff243c6708ce8d2289871d54b"
+    },
+    "3611": {
+      "countyCount": 12,
+      "townCount": 212,
+      "codesSha256": "98c45450e77b01e13717f3ffd71f9ab99ef59a69f66946cc4eb83a2350b70d0c"
+    },
+    "3701": {
+      "countyCount": 12,
+      "townCount": 161,
+      "codesSha256": "d7682bceb08f96286ea471ed78493c98bea834a39690bb8c6040bc692fcb4a52"
+    },
+    "3702": {
+      "countyCount": 10,
+      "townCount": 144,
+      "codesSha256": "10fe9b92be4b4021724686b16c0a41c5aa7001218d64df6958c5197a6bb2aa16"
+    },
+    "3703": {
+      "countyCount": 8,
+      "townCount": 88,
+      "codesSha256": "4a3f8f3233aa7751a06dbeb77f324cd2576a717485cb0a4c6294b718925b049d"
+    },
+    "3704": {
+      "countyCount": 6,
+      "townCount": 65,
+      "codesSha256": "9c71482b804d33ba46f1c37000ded1b70da294e57efb0a1e75e2e40d8c2abae1"
+    },
+    "3705": {
+      "countyCount": 5,
+      "townCount": 40,
+      "codesSha256": "1eaffd685913b3e790ffd584c33f6fadfd3a33211fc0b6b87bbaa5c416dfc9dd"
+    },
+    "3706": {
+      "countyCount": 11,
+      "townCount": 153,
+      "codesSha256": "2388e723133ddcb8a43b7ab16ac6d7fa20ad3e33e78fe55b035ff3827f170539"
+    },
+    "3707": {
+      "countyCount": 12,
+      "townCount": 120,
+      "codesSha256": "d0cf9f8fc8083415c5eeac42af38e4b1e2e1e6d6a57b2e4dcb98c203f02875d2"
+    },
+    "3708": {
+      "countyCount": 11,
+      "townCount": 156,
+      "codesSha256": "98b4e888c5e87abaada3756f7da602f2b9bd249b3cfa5dcaed264afb5c857c17"
+    },
+    "3709": {
+      "countyCount": 6,
+      "townCount": 88,
+      "codesSha256": "c825138aaf63d445e3a2330a45087423409eaa3980504aa1883d842c8ebe6749"
+    },
+    "3710": {
+      "countyCount": 4,
+      "townCount": 72,
+      "codesSha256": "3275c81fe7662eaea4290c587f39071c9b2e7ec4fe2162e5aa1c790b31c7ae0a"
+    },
+    "3711": {
+      "countyCount": 4,
+      "townCount": 55,
+      "codesSha256": "312abfec3446945cf8d02f228770216c4acfe0a2c49332485032249a22137c50"
+    },
+    "3713": {
+      "countyCount": 12,
+      "townCount": 156,
+      "codesSha256": "992378ed286673401baba90bb9572c79176f451a9979f2e99a0fcc47af48f746"
+    },
+    "3714": {
+      "countyCount": 11,
+      "townCount": 134,
+      "codesSha256": "001820be40a44f58d2b0324817ecad3a8d61bfd85c295fdb0aefb5cca14132ea"
+    },
+    "3715": {
+      "countyCount": 8,
+      "townCount": 136,
+      "codesSha256": "592edd831da0252af2da02f9bea4bd5a2e59761e1a59826ea5897a7bd725eb7a"
+    },
+    "3716": {
+      "countyCount": 7,
+      "townCount": 91,
+      "codesSha256": "c743b41116059688c8c95c504ddb2481142b019e18b36e47dcb189ae6ca70ea3"
+    },
+    "3717": {
+      "countyCount": 9,
+      "townCount": 167,
+      "codesSha256": "9d68d1af9731f910b7a4d1a26bfb6384f6b1a01155aabf911d4636d80715603a"
+    },
+    "4101": {
+      "countyCount": 12,
+      "townCount": 180,
+      "codesSha256": "a6c2b53fd3deac5e2c0415c359a3247574265c4b58aee837d5a487eac2a99908"
+    },
+    "4102": {
+      "countyCount": 9,
+      "townCount": 116,
+      "codesSha256": "b7c470210e628569f37a9fc759023ce25a2e090508f75e9cb040a6f6d2ba5fab"
+    },
+    "4103": {
+      "countyCount": 14,
+      "townCount": 189,
+      "codesSha256": "4df06535818731979f443a2319f10ac7fd3500c9c363d1c4ac0fecb99d9a550f"
+    },
+    "4104": {
+      "countyCount": 10,
+      "townCount": 143,
+      "codesSha256": "4b9800062e563084b3769b6d0951e2cc81808738737e307906b0738cb70884c8"
+    },
+    "4105": {
+      "countyCount": 9,
+      "townCount": 135,
+      "codesSha256": "7465680d0aec062b0c9f92dffe5b7aef8cbb091d3f4a4aca8f01e33bafae5169"
+    },
+    "4106": {
+      "countyCount": 5,
+      "townCount": 44,
+      "codesSha256": "935ecd58e329f691982d5ab7a38d6b94163865fe8c9c1663df145dd4afba2cf8"
+    },
+    "4107": {
+      "countyCount": 12,
+      "townCount": 154,
+      "codesSha256": "09ecd43494dd6a4819695381b070383817442b12eacbb36b9bc97ef50754a87a"
+    },
+    "4108": {
+      "countyCount": 10,
+      "townCount": 108,
+      "codesSha256": "943b1a3c004e90e48aeb653a0be71eb0cc4a92d93ac46ae9f1725f504c03a179"
+    },
+    "4109": {
+      "countyCount": 6,
+      "townCount": 89,
+      "codesSha256": "1f10449a6bb59203fc2c30d1f152df811f8072fe230d231501926d27cd0ca1f7"
+    },
+    "4110": {
+      "countyCount": 6,
+      "townCount": 103,
+      "codesSha256": "eb0cdcdf40669c9fb30d264311dc40b487f18188165280f3416052ca7cce2a1a"
+    },
+    "4111": {
+      "countyCount": 5,
+      "townCount": 56,
+      "codesSha256": "79a20d0689abae62080a44772b0215a9405caad0504a332a3b48fa3f4c4769ca"
+    },
+    "4112": {
+      "countyCount": 6,
+      "townCount": 74,
+      "codesSha256": "35dc84ba3e01865fc960339db1a8205d469ccebb43d000f3f3b56636ef63cf20"
+    },
+    "4113": {
+      "countyCount": 13,
+      "townCount": 246,
+      "codesSha256": "4ec92d8febf118c726342adf8cf7a6e8beb0456dcca0fcfe43a27d71ae366e3c"
+    },
+    "4114": {
+      "countyCount": 9,
+      "townCount": 199,
+      "codesSha256": "3bfc8a2f9008c6cb594d6707498c65c76cce506f1c7e18c0e9b84c072d77c575"
+    },
+    "4115": {
+      "countyCount": 10,
+      "townCount": 215,
+      "codesSha256": "70164827f70b38edac06ef973dfb080d793d3e7bc53aab120c0e5d1d8539f634"
+    },
+    "4116": {
+      "countyCount": 10,
+      "townCount": 208,
+      "codesSha256": "b9b0869b23715b40065a4060aad793f31fc6c4dfbf02304074aa4c183bf13c7f"
+    },
+    "4117": {
+      "countyCount": 10,
+      "townCount": 196,
+      "codesSha256": "cf37b701a87412d41522d6d6bca3b6abfdbd8ccd9d033680e4ddd902f644d51d"
+    },
+    "419001": {
+      "countyCount": 0,
+      "townCount": 16,
+      "codesSha256": "deecb1e61ab54fde269971d7dba2e2e04e625f9c472f115aab0ed97ccafcd151"
+    },
+    "4201": {
+      "countyCount": 13,
+      "townCount": 160,
+      "codesSha256": "6f64397f9bbd111da7764cc963ce65e0e30c0471617b4c55752bbddb3e08d2d3"
+    },
+    "4202": {
+      "countyCount": 6,
+      "townCount": 47,
+      "codesSha256": "b529d7e8fc6ac20c97e1fc1772bfa8f93f0e749f4cd58e88a7c7638ac339406d"
+    },
+    "4203": {
+      "countyCount": 8,
+      "townCount": 119,
+      "codesSha256": "6976e626e9c8a18f6a457ed2da26a1a339297964e077105b703d254fe327f16b"
+    },
+    "4205": {
+      "countyCount": 13,
+      "townCount": 110,
+      "codesSha256": "bcd7a3a884ed60e746325ad2ecc3d9155eb6c310913c5a62857b968c36dd756f"
+    },
+    "4206": {
+      "countyCount": 9,
+      "townCount": 108,
+      "codesSha256": "21ea37920d544cfb1b8d5e379eb261637ef79f2c400b3b9603fa76aa2ed05544"
+    },
+    "4207": {
+      "countyCount": 3,
+      "townCount": 25,
+      "codesSha256": "ecce0901af7e726a7cb5c648b54440819f995efef1db1eed910d3853a13f8013"
+    },
+    "4208": {
+      "countyCount": 5,
+      "townCount": 61,
+      "codesSha256": "add9a3ff033109d0131625cc433cedcc210b01c57a3d6257b1f1720f0e153db3"
+    },
+    "4209": {
+      "countyCount": 7,
+      "townCount": 108,
+      "codesSha256": "6d4a9de5d94afe514d5136e9d28ac3ef7295b223b129cc98db1998e7210dec23"
+    },
+    "4210": {
+      "countyCount": 8,
+      "townCount": 119,
+      "codesSha256": "485d4dcbd7992f5f10e15b5d04baf6360c5f9af5dfacbb5bdf020455be4062fb"
+    },
+    "4211": {
+      "countyCount": 10,
+      "townCount": 128,
+      "codesSha256": "90625101a9ec4bd729f5d9c4d526ad810254ddf8af9db2ae2c55bd16d1e72f18"
+    },
+    "4212": {
+      "countyCount": 6,
+      "townCount": 70,
+      "codesSha256": "4d854c2f7256c5b2bb8304b22adb160d4684fdf96fbbfa9a6353301f114e74cb"
+    },
+    "4213": {
+      "countyCount": 3,
+      "townCount": 46,
+      "codesSha256": "357f1496b7f280a2ebc65244446534218d7dde0bee263aba95c62557d25d5eb1"
+    },
+    "4228": {
+      "countyCount": 8,
+      "townCount": 90,
+      "codesSha256": "29f27cf2c1be80b828635e9fc6ed22f1f28092e030ad6923dfb30f64ff72746d"
+    },
+    "429004": {
+      "countyCount": 0,
+      "townCount": 19,
+      "codesSha256": "eb9078abdf64d9d7c7dc8601dd2cdd3c152a70f24c5143eb8249997efa553d23"
+    },
+    "429005": {
+      "countyCount": 0,
+      "townCount": 17,
+      "codesSha256": "7603dcef1d2da1ca4c1d0b3acd1360ab20a7f057024f8f28ad06a0b02bde902b"
+    },
+    "429006": {
+      "countyCount": 0,
+      "townCount": 25,
+      "codesSha256": "8b257e6d44f10fa7090416e607eebcf32ddff14aedc94e98a86fccae8cb42941"
+    },
+    "429021": {
+      "countyCount": 0,
+      "townCount": 8,
+      "codesSha256": "6a421b84e8ddd75e215703af4845d6856c0970170c83f4131238d1496ba3956c"
+    },
+    "4301": {
+      "countyCount": 9,
+      "townCount": 170,
+      "codesSha256": "a92e7d28e0a4b798a4c7775dec9c397ba9562b5aa8ed7f14fe272341e76c5847"
+    },
+    "4302": {
+      "countyCount": 9,
+      "townCount": 106,
+      "codesSha256": "96509985b0973774d782f668700b73fcf8301a36f638628300a9898fefbf4fa5"
+    },
+    "4303": {
+      "countyCount": 5,
+      "townCount": 70,
+      "codesSha256": "c8666847e47e02071c780ad14f2f25d8973c67d23d8f947eb5bfc294d07890c6"
+    },
+    "4304": {
+      "countyCount": 12,
+      "townCount": 187,
+      "codesSha256": "b09646e11450217652935acc2dc0c06ca327f4a6e5405abbb3aa23d92486123e"
+    },
+    "4305": {
+      "countyCount": 12,
+      "townCount": 206,
+      "codesSha256": "cdf36418e8750905de1bf315c43f4c84204fc9285d0668f1269b5c3ffc78343e"
+    },
+    "4306": {
+      "countyCount": 9,
+      "townCount": 132,
+      "codesSha256": "9cb867f12c6d19fecbeada676d90a0d332674df72020e3b4b86fb87a0ddd46b5"
+    },
+    "4307": {
+      "countyCount": 9,
+      "townCount": 173,
+      "codesSha256": "4d21d52a380f04741692ce402178208427117b43e65ab14f5cc3b02d625ba6ee"
+    },
+    "4308": {
+      "countyCount": 4,
+      "townCount": 79,
+      "codesSha256": "470c5b88c7693afab5e15c204101f58f870f1cae266c9c406568c4c045db990e"
+    },
+    "4309": {
+      "countyCount": 6,
+      "townCount": 94,
+      "codesSha256": "2c44dfe5539d1c211079320ed3cdee6df3d05508fbbb32145d49c1c64ad01e24"
+    },
+    "4310": {
+      "countyCount": 11,
+      "townCount": 161,
+      "codesSha256": "668b810aa492c20641f26aeadb51caa94f81d5fe152419dfe475ce4e56266edb"
+    },
+    "4311": {
+      "countyCount": 11,
+      "townCount": 186,
+      "codesSha256": "fc2d152d0fc8ca6293a0662f8cf6bf4f444c0ec90dd273c899573e34134b4dea"
+    },
+    "4312": {
+      "countyCount": 12,
+      "townCount": 210,
+      "codesSha256": "1a693dccf382b41c115d1256780ccdcf80f11c8af0768d5262d22b3beff87ef8"
+    },
+    "4313": {
+      "countyCount": 5,
+      "townCount": 87,
+      "codesSha256": "4acd0d2dbac0058b0fc96e2d0a537bcd545ab25d8f2bfa2add79fa24720f5d15"
+    },
+    "4331": {
+      "countyCount": 8,
+      "townCount": 115,
+      "codesSha256": "536290b2b420dd37d78e436df5a50d364f568f6710ba8de80143f5d5f93a7975"
+    },
+    "4401": {
+      "countyCount": 11,
+      "townCount": 178,
+      "codesSha256": "57023ae8e5e0e05d6adfcde04dbaadd5b97027166a379a491b53cac27d55293c"
+    },
+    "4402": {
+      "countyCount": 10,
+      "townCount": 103,
+      "codesSha256": "275e8833d731f4a1957a05606147e51a3f0a5a358f89c911b22dfb755657367e"
+    },
+    "4403": {
+      "countyCount": 9,
+      "townCount": 74,
+      "codesSha256": "e7861b0f7c4375808bcdc7972398c5dc4a9c0f6b8bf4c9d5af2eefe3f21a0ed7"
+    },
+    "4404": {
+      "countyCount": 3,
+      "townCount": 26,
+      "codesSha256": "049c90151412234799190afbd635cc017f40a8303c30b569c7908b93ce9a5026"
+    },
+    "4405": {
+      "countyCount": 7,
+      "townCount": 67,
+      "codesSha256": "e856270187c0d6f2deedf9577ec431038c88bfd3d5a066481e51e4a7cacc71bc"
+    },
+    "4406": {
+      "countyCount": 5,
+      "townCount": 32,
+      "codesSha256": "1bb45d87149fd65823f54824eb9f5026ccd0b2a5d3e661b72b0b605129a4fb81"
+    },
+    "4407": {
+      "countyCount": 7,
+      "townCount": 73,
+      "codesSha256": "e7b1fa3701228591fc029530f6a478fd0e2c843ffc202206587d534a9afbf4a6"
+    },
+    "4408": {
+      "countyCount": 9,
+      "townCount": 122,
+      "codesSha256": "d019a36e6176c3c28f25d3b103041137eda7b48eaf50bfd6f8a84cf182ed5cc3"
+    },
+    "4409": {
+      "countyCount": 5,
+      "townCount": 112,
+      "codesSha256": "f098baf174713fb97834a8c23dfe76a9676d647694f911ac7f788cb09b984c2a"
+    },
+    "4412": {
+      "countyCount": 8,
+      "townCount": 99,
+      "codesSha256": "0c790f5aac89e53bee6d89d0d16634278f827d7459c3d7f42e54b8631886557e"
+    },
+    "4413": {
+      "countyCount": 5,
+      "townCount": 70,
+      "codesSha256": "7cf6aeb87da3813c7679bbfdcd6e2c2eca92e4cffae42d12fd52797bc5ff495a"
+    },
+    "4414": {
+      "countyCount": 8,
+      "townCount": 110,
+      "codesSha256": "aff163da96ddea06d4aaa908578b4b90c77480e91ef9d6d50528f50f93a01b6b"
+    },
+    "4415": {
+      "countyCount": 4,
+      "townCount": 53,
+      "codesSha256": "72e15248eabf5edd55e0d9acdbeb650dc17b7ac991cee2af9b0958464e8d8473"
+    },
+    "4416": {
+      "countyCount": 6,
+      "townCount": 101,
+      "codesSha256": "2afd6283c02dc05d849abf90efbd2e1380000765ca7b41c6fc3260fd1e9d5850"
+    },
+    "4417": {
+      "countyCount": 4,
+      "townCount": 48,
+      "codesSha256": "8f0fffc79c921e91992bc6d58d54a111b0a478ad8478b4b4701acb036f635ccb"
+    },
+    "4418": {
+      "countyCount": 8,
+      "townCount": 85,
+      "codesSha256": "4187b6006598e87be5e4a6188a997af5c0e65f07d492076c0ce2635af307e325"
+    },
+    "4419": {
+      "countyCount": 0,
+      "townCount": 32,
+      "codesSha256": "9a055506714103698a80d311a0471192938dcea92d21d98856b66b0053ec35b1"
+    },
+    "4420": {
+      "countyCount": 0,
+      "townCount": 23,
+      "codesSha256": "39d924ca053e73d77a3a30c9ce6541dc4e222b4a895dde12481bc8b396ef2d10"
+    },
+    "4451": {
+      "countyCount": 3,
+      "townCount": 46,
+      "codesSha256": "8e92a1c9d5ba24d9f43e2382ad1778450cb2d421625225d30f357b91b6cde027"
+    },
+    "4452": {
+      "countyCount": 5,
+      "townCount": 87,
+      "codesSha256": "18fb8d48db5e1e0ebbcc1c34e7b139c0335604aaa1683ab1400a97d20ffd657a"
+    },
+    "4453": {
+      "countyCount": 5,
+      "townCount": 63,
+      "codesSha256": "1598abe2f2a930378d1987f49c1ad5c0718b75881ef8063ada902d29711e4fb4"
+    },
+    "4501": {
+      "countyCount": 12,
+      "townCount": 127,
+      "codesSha256": "d89dd8cd1ac5bd0777a5dd99ad52133502a10d8d57595a6905b8079ac7e0e9ab"
+    },
+    "4502": {
+      "countyCount": 10,
+      "townCount": 118,
+      "codesSha256": "7c0da9cbcff09d44dfc9e0fdbe35765dad700a5e195ac68c6fabf4870afa3e96"
+    },
+    "4503": {
+      "countyCount": 17,
+      "townCount": 148,
+      "codesSha256": "992b11ddfb168297360b2aebd82c8b962d7800f875fec534d81b73217c80b540"
+    },
+    "4504": {
+      "countyCount": 7,
+      "townCount": 66,
+      "codesSha256": "32f57cff893c62f124d5ac18f80e41435c1483519a0aab79ca72400240c37ae4"
+    },
+    "4505": {
+      "countyCount": 4,
+      "townCount": 30,
+      "codesSha256": "e929d775aaf529ca2d4daff4c73666063e18868205b87cba0578ba218e9e263c"
+    },
+    "4506": {
+      "countyCount": 4,
+      "townCount": 30,
+      "codesSha256": "75816f4fd414d9cfeac53472b491108dfb591c08529a3cd784461f7142baa5dd"
+    },
+    "4507": {
+      "countyCount": 4,
+      "townCount": 66,
+      "codesSha256": "35f5448acc6f14dc056cd07df642fe5ff86dbf02534a86b63782fef3393d1084"
+    },
+    "4508": {
+      "countyCount": 5,
+      "townCount": 77,
+      "codesSha256": "489fb5255b2f28101d40da8e6ac92257f04288994088ce68de4fbd48c382b5cc"
+    },
+    "4509": {
+      "countyCount": 7,
+      "townCount": 110,
+      "codesSha256": "fcf3d7bb82cb928ad3febf51c71dd942e92671f618c22cc55bc0534b1108c24b"
+    },
+    "4510": {
+      "countyCount": 12,
+      "townCount": 135,
+      "codesSha256": "f33630fa5df05eb1228bdc8564296313d8364a252c55f0af8fdfe1414c7fdb96"
+    },
+    "4511": {
+      "countyCount": 5,
+      "townCount": 61,
+      "codesSha256": "d94a5b3979d157794cd60f418bfab805e53d132e5674669b92b7f315841819a4"
+    },
+    "4512": {
+      "countyCount": 11,
+      "townCount": 141,
+      "codesSha256": "fd7b81be274e04a0036f99678e906093eb1682047247dda6d4c6ebe79d36d7ec"
+    },
+    "4513": {
+      "countyCount": 6,
+      "townCount": 70,
+      "codesSha256": "bd3a3f5f23b7b107439e762a3092dff07f2ff93ed4e027208e7d02c24c807a14"
+    },
+    "4514": {
+      "countyCount": 7,
+      "townCount": 78,
+      "codesSha256": "f0794a39f202db4c82828e02713d2274bae6e569b317fd429b92c263a713a1bd"
+    },
+    "4601": {
+      "countyCount": 4,
+      "townCount": 43,
+      "codesSha256": "43485a81cc664e356a609eb710f1ba4a88f4e82cced77f741e29caf93d626178"
+    },
+    "4602": {
+      "countyCount": 4,
+      "townCount": 0,
+      "codesSha256": "54d5c757de6cf22e564ab7db9663f5651f5ec3e17acf4fd5967e0a920859de69"
+    },
+    "4603": {
+      "countyCount": 2,
+      "townCount": 0,
+      "codesSha256": "13e4530c14d34680feb9af83a2d75f622b9669efaea6f73667f516bbdf4b2c7d"
+    },
+    "4604": {
+      "countyCount": 0,
+      "townCount": 17,
+      "codesSha256": "8e6153258e24157412b716bc4a1b7c2550493d963264a80907534b18ee8a5084"
+    },
+    "469001": {
+      "countyCount": 0,
+      "townCount": 7,
+      "codesSha256": "ebc863085726545306bb6c27eedcc1b67afa473839dfdb76956871bc38c6c6a7"
+    },
+    "469002": {
+      "countyCount": 0,
+      "townCount": 12,
+      "codesSha256": "d0b82bd2dda978ac4165ceafb04209edf59e6e5394881965b6eb18db2e2fdbe7"
+    },
+    "469005": {
+      "countyCount": 0,
+      "townCount": 17,
+      "codesSha256": "ee809d55544ec00f312fb6c39e1e42a987f5056fca9c18aa5689c10c1115a4b0"
+    },
+    "469006": {
+      "countyCount": 0,
+      "townCount": 12,
+      "codesSha256": "5a10e1bc08aea9f617653defb33e1c6c4ebba7e17b481df4b723d8d236ecee3c"
+    },
+    "469007": {
+      "countyCount": 0,
+      "townCount": 10,
+      "codesSha256": "631e23c3445789c1f37295ce9bba964369954e7fbaf9e2b33f7dfcb2bc233490"
+    },
+    "469021": {
+      "countyCount": 0,
+      "townCount": 10,
+      "codesSha256": "0dce1de1d765feb15ee5b6e0fa9e229bfd2030c7b5c5910f7b3b0f176c296e38"
+    },
+    "469022": {
+      "countyCount": 0,
+      "townCount": 8,
+      "codesSha256": "b2ca6152507f230f66a4569015dae94faf1ee127b450722f426109022390b966"
+    },
+    "469023": {
+      "countyCount": 0,
+      "townCount": 11,
+      "codesSha256": "5d630ec51f74541babfef3f84dc505465df1a0c4fc3e1f56f3ecbc5ed9fddf3c"
+    },
+    "469024": {
+      "countyCount": 0,
+      "townCount": 11,
+      "codesSha256": "2210d195fca857a5a129ad01976be043cd6cda4a2236e5d930e07d134e3407d6"
+    },
+    "469025": {
+      "countyCount": 0,
+      "townCount": 11,
+      "codesSha256": "a6e61ffa331f8bb2e1db7f1836b5673d17896d6b7a9af65681adc052d8c5ba97"
+    },
+    "469026": {
+      "countyCount": 0,
+      "townCount": 8,
+      "codesSha256": "d1c594a2eae86746808fc93a9e79c1fc872ef610537287ce5766dd5818a83e26"
+    },
+    "469027": {
+      "countyCount": 0,
+      "townCount": 11,
+      "codesSha256": "cbd95e2f4e4f4db5a1b5e93d8eaa56d9138dc6fd442fb913cf74b965066c8a93"
+    },
+    "469028": {
+      "countyCount": 0,
+      "townCount": 11,
+      "codesSha256": "f1162849595b3ba7eacd5944840364857255752f3879df3aecb00b301b8d2cf2"
+    },
+    "469029": {
+      "countyCount": 0,
+      "townCount": 9,
+      "codesSha256": "8563250d4aba68d3ee1a6a961d45a3e9f48e8a5c5bf9adc8d714ce60754f201f"
+    },
+    "469030": {
+      "countyCount": 0,
+      "townCount": 10,
+      "codesSha256": "304d0337ef2b83d168784f85a842fead05b23eb2d1b91c6df8b331d7e4a38a2a"
+    },
+    "500101": {
+      "countyCount": 0,
+      "townCount": 52,
+      "codesSha256": "9461442660391efc060f5d81463807eec4639feb8b81bacd1af137e9fe565053"
+    },
+    "500102": {
+      "countyCount": 0,
+      "townCount": 27,
+      "codesSha256": "ac0f25f3b7b6408d8cfa6383b539c8c74ebb79b8997525759dbff608b79290b1"
+    },
+    "500103": {
+      "countyCount": 0,
+      "townCount": 11,
+      "codesSha256": "509a25d6f8d56cf9c880bf23040598330fcbe7283acd9ee8b4356402af5fdfb5"
+    },
+    "500104": {
+      "countyCount": 0,
+      "townCount": 8,
+      "codesSha256": "99d8a563e1a751eee5e3421b63a79d51f53123ce54a30aff189274b1ca6d5b34"
+    },
+    "500106": {
+      "countyCount": 0,
+      "townCount": 26,
+      "codesSha256": "307707f0e7bce4ce078fd17546de63c7611434eae9bae34255d97628b606ede6"
+    },
+    "500107": {
+      "countyCount": 0,
+      "townCount": 19,
+      "codesSha256": "44e2d49f9a4058d9981a858f9868cfe9aaabc7b217ad9927d017b4a4467613b2"
+    },
+    "500108": {
+      "countyCount": 0,
+      "townCount": 15,
+      "codesSha256": "8bb4689f909bf1b30dd45df3a6790b0e2d4b8b046d269d74029b7e1bbdcbb260"
+    },
+    "500109": {
+      "countyCount": 0,
+      "townCount": 22,
+      "codesSha256": "16e2db23ee9c6bcf5655bc4cd6f77cc2ef85e8eb6f0752aeae23cbebd4bab0ef"
+    },
+    "500110": {
+      "countyCount": 0,
+      "townCount": 31,
+      "codesSha256": "1d1a8dfa588117900d1c03867a5d013d78832c2e894033c3f183c0d0150f44ca"
+    },
+    "500111": {
+      "countyCount": 0,
+      "townCount": 27,
+      "codesSha256": "52a920860b923c33e5eaa95359854567f98bf2a6ffd853895bebe0e15a31bcd3"
+    },
+    "500113": {
+      "countyCount": 0,
+      "townCount": 23,
+      "codesSha256": "1d7fd7d3724f2c849c6e78e1aec6909effb1ac0cd44c01395e41a658ed2f2771"
+    },
+    "500114": {
+      "countyCount": 0,
+      "townCount": 30,
+      "codesSha256": "a0914091cf1eef26360e429d87e52347f871283f165c6413cc3cb97897d51f1f"
+    },
+    "500115": {
+      "countyCount": 0,
+      "townCount": 19,
+      "codesSha256": "04fce6e8590138eed998f89dff066bbf854feb791dee287bc899735d24b96bb3"
+    },
+    "500116": {
+      "countyCount": 0,
+      "townCount": 30,
+      "codesSha256": "30d4ca7c02bac246186023a23729beb71e3111576ddb4f8c539dbb1b44bc7378"
+    },
+    "500117": {
+      "countyCount": 0,
+      "townCount": 30,
+      "codesSha256": "efe66c27f96fec3c0bfa3f70cddba3fde342d381d3150bd1bf3acf46d666ccb7"
+    },
+    "500118": {
+      "countyCount": 0,
+      "townCount": 24,
+      "codesSha256": "b333b04d61b621c023c6a8cec72414fd217d4287289a0f9fbf18a9032c1f722e"
+    },
+    "500119": {
+      "countyCount": 0,
+      "townCount": 34,
+      "codesSha256": "f8472ddc3723a8f71471fc74f98aed72fdf8cef3a509d55afac1f26e2f4cd5ab"
+    },
+    "500120": {
+      "countyCount": 0,
+      "townCount": 15,
+      "codesSha256": "c8760d06f8e406160626aa4137bac418a3a1d2295ecb7e06f2ec508272656f51"
+    },
+    "500151": {
+      "countyCount": 0,
+      "townCount": 28,
+      "codesSha256": "c3450b264b0de0833a79eae091dc105ec189f567e63b3844f8977e4e77bcb1bb"
+    },
+    "500152": {
+      "countyCount": 0,
+      "townCount": 23,
+      "codesSha256": "8004b172799107b3b2ecba380094e2e7a59b17883123a89c869f5efddb44165d"
+    },
+    "500153": {
+      "countyCount": 0,
+      "townCount": 21,
+      "codesSha256": "cb289ab389e59a1d6fc68063d85a75c6a9a8dbf563889cd6f3c3a0699a085abc"
+    },
+    "500154": {
+      "countyCount": 0,
+      "townCount": 40,
+      "codesSha256": "b4c152830cc98aef6734ab9e66c82f661ab9a12d97ab6c9c04f2c1de87947fc3"
+    },
+    "500155": {
+      "countyCount": 0,
+      "townCount": 33,
+      "codesSha256": "ec1a41efbc211f3512115d14dec582d354ea24f93c7714f211c2709235f2320c"
+    },
+    "500156": {
+      "countyCount": 0,
+      "townCount": 27,
+      "codesSha256": "13992b565e756e2577fc12665b2d8c004bb5b58c5a3ee88c965c3f7b65057865"
+    },
+    "500157": {
+      "countyCount": 0,
+      "townCount": 42,
+      "codesSha256": "aa5316f561d3837d5925e279cc24f8f0896d7b21c15e2202e585d76716a51321"
+    },
+    "500229": {
+      "countyCount": 0,
+      "townCount": 25,
+      "codesSha256": "33fd354b97dd7c5493368972838869f8c62151d928f9c8b76f1116077fee7402"
+    },
+    "500230": {
+      "countyCount": 0,
+      "townCount": 30,
+      "codesSha256": "0c842ef96ddd44bfbe2d48da71ae8a5a2adf700a7f6b9019db433e8194870bc9"
+    },
+    "500231": {
+      "countyCount": 0,
+      "townCount": 24,
+      "codesSha256": "5d17dad096368c5dfa614bdbe7b31dcb73c25105ee7e308635ed10b7ca283242"
+    },
+    "500233": {
+      "countyCount": 0,
+      "townCount": 29,
+      "codesSha256": "7b739c2076a4a1c7734e40922a6f2062407bb50ab09c187b603ba7f12bd8528a"
+    },
+    "500235": {
+      "countyCount": 0,
+      "townCount": 42,
+      "codesSha256": "77a092d66a10e7a593f79e66acddfe9b07809ae87f21b26bd967b9ba48bf2c41"
+    },
+    "500236": {
+      "countyCount": 0,
+      "townCount": 33,
+      "codesSha256": "83a9ee2882fccdaedf17ba0679bba7f757c6cf88e8cf8cd1479cd0bd20fd86ea"
+    },
+    "500237": {
+      "countyCount": 0,
+      "townCount": 26,
+      "codesSha256": "e96c6f8e8bdd5891560db0ced61fb12255be9c85fd8357d7e441972986834df1"
+    },
+    "500238": {
+      "countyCount": 0,
+      "townCount": 32,
+      "codesSha256": "3fc48a23d42eab0c0b5aef07603b1d23a845f0e41ca2110a489e45a8f3108de7"
+    },
+    "500240": {
+      "countyCount": 0,
+      "townCount": 31,
+      "codesSha256": "fda04429786d69e17d32adb15c6f66a734c2e499b1a87163b3d9071cf835a158"
+    },
+    "500241": {
+      "countyCount": 0,
+      "townCount": 27,
+      "codesSha256": "ce64cb0561ab0f847dea9d1678b03e66ed83d6821fa7ed404bc63cfc5eb7aed5"
+    },
+    "500242": {
+      "countyCount": 0,
+      "townCount": 39,
+      "codesSha256": "26fbe310bebade34945b25b7e1f4823816271782d94a79f80ef9665c672990e3"
+    },
+    "500243": {
+      "countyCount": 0,
+      "townCount": 39,
+      "codesSha256": "d95fe9b90ab55257979f52c796c05631440042b6e95d019ca3648cfd1b259e98"
+    },
+    "5101": {
+      "countyCount": 20,
+      "townCount": 266,
+      "codesSha256": "4c09f7b9218577014a79ad956f02ec353fb45e9b1298615235e95892beccf204"
+    },
+    "5103": {
+      "countyCount": 6,
+      "townCount": 90,
+      "codesSha256": "0f5d11053faf235f44c5f1d4bcb77438c835eb23c3858692b1066a885bb84606"
+    },
+    "5104": {
+      "countyCount": 5,
+      "townCount": 50,
+      "codesSha256": "8b2237b03d917a202d4cd1371b3d3b657a0555c98038b12f903a3b8af885accd"
+    },
+    "5105": {
+      "countyCount": 7,
+      "townCount": 130,
+      "codesSha256": "58a71cca7325005f0b59968b85a0bef1d9679d89012d43f8fe36a928a66a188a"
+    },
+    "5106": {
+      "countyCount": 6,
+      "townCount": 86,
+      "codesSha256": "ff05ace17966926bf005d42f9aceb898797668e78f0fc8b0110e2744cce94043"
+    },
+    "5107": {
+      "countyCount": 9,
+      "townCount": 166,
+      "codesSha256": "ba2450a0f8a0e703c27844ae54777259e4518aa7731cb5c22c44899bf5829d1f"
+    },
+    "5108": {
+      "countyCount": 7,
+      "townCount": 142,
+      "codesSha256": "7c57303cf190db2dfb0a048bf12c4dfd210a55b4dc66962e04f340bc712a2e74"
+    },
+    "5109": {
+      "countyCount": 5,
+      "townCount": 96,
+      "codesSha256": "2d6bf8c41d29cf5496c1dc90b9373dc78270652b3ae3ed2a24ec402993bff435"
+    },
+    "5110": {
+      "countyCount": 5,
+      "townCount": 85,
+      "codesSha256": "964c741a0da0f073cf050aee896a464f328b06c52ab81ab33e032a1ef4e9abbf"
+    },
+    "5111": {
+      "countyCount": 11,
+      "townCount": 137,
+      "codesSha256": "9e1c6ce4badf9829188f57f72cdcce223fa6e82e0dd21217b8608914a0201570"
+    },
+    "5113": {
+      "countyCount": 9,
+      "townCount": 243,
+      "codesSha256": "d32c8a444044b577e8dc9d2f66dc5204150f8e5aa7ad4cdbf2eaf63695c21a0a"
+    },
+    "5114": {
+      "countyCount": 6,
+      "townCount": 81,
+      "codesSha256": "3118da75fadf0dbee5b8f4dc265bed92a3133aa10ea6adbd2cab40fc4b619092"
+    },
+    "5115": {
+      "countyCount": 10,
+      "townCount": 136,
+      "codesSha256": "5c88e651ca4456b888a0b3c9f95f974fbd96895ca6315621f3c7d1f566cea43c"
+    },
+    "5116": {
+      "countyCount": 6,
+      "townCount": 126,
+      "codesSha256": "084bf7d3a59c8187b0646cd3555280ddbca537cb9f113b9be101015656d70631"
+    },
+    "5117": {
+      "countyCount": 7,
+      "townCount": 210,
+      "codesSha256": "df0236eda160be15c208dd53402451fe6976c7367aec612b7284ac5dbf6da659"
+    },
+    "5118": {
+      "countyCount": 8,
+      "townCount": 99,
+      "codesSha256": "a0b811eeb824967f548b7fed30a7559350738a0302ea7c8d21c21209d14817fc"
+    },
+    "5119": {
+      "countyCount": 5,
+      "townCount": 145,
+      "codesSha256": "3762132561252a18c4be567ab7c936d3654b7e3c041e9441aeae8f35f768ac29"
+    },
+    "5120": {
+      "countyCount": 3,
+      "townCount": 92,
+      "codesSha256": "f97efc34eb37dd0e9b267d104b329e0117f57eb04bc7cb515f704de0f09da7e0"
+    },
+    "5132": {
+      "countyCount": 13,
+      "townCount": 176,
+      "codesSha256": "63c3919c7478d821831793d780802df78730695182ebaa0dbd52f63c5f4fcbd6"
+    },
+    "5133": {
+      "countyCount": 18,
+      "townCount": 291,
+      "codesSha256": "b895d0ce440d7c3a332f9229d83f912ed8be14f6051064ac82acb71b1a163d89"
+    },
+    "5134": {
+      "countyCount": 17,
+      "townCount": 335,
+      "codesSha256": "088eee679b49ce47642a867080e54d87c64b7ae7f7c8c2b2627dfb226fb02ed7"
+    },
+    "5201": {
+      "countyCount": 10,
+      "townCount": 147,
+      "codesSha256": "ddf3e21274c0ba4a43f850ba14fc26e445e9ef47489585d488bf2a397079a1bb"
+    },
+    "5202": {
+      "countyCount": 4,
+      "townCount": 95,
+      "codesSha256": "1f1870452224dd6cd2adf3135fd0b769c724e12fdde58827b69cc05477589c10"
+    },
+    "5203": {
+      "countyCount": 14,
+      "townCount": 258,
+      "codesSha256": "e8e92f9a9d9c8c1476c4ad210ffc9e99955f7c222576c9e30f4ee056b1fab475"
+    },
+    "5204": {
+      "countyCount": 6,
+      "townCount": 92,
+      "codesSha256": "d85d62bed7955e4882e524cc4222680f3613d105b39ed3930a7584b61812d625"
+    },
+    "5205": {
+      "countyCount": 8,
+      "townCount": 279,
+      "codesSha256": "6bf7dbf5495db3765162b1ca96d6b7ca57a836c9ecc643324134c4f37b6d56be"
+    },
+    "5206": {
+      "countyCount": 10,
+      "townCount": 184,
+      "codesSha256": "d5bc9e737c957a397e5ca431ade2c51839d37c8d656bcde7b9f7cce9e4a3c659"
+    },
+    "5223": {
+      "countyCount": 8,
+      "townCount": 149,
+      "codesSha256": "204ea62cf444db50e79831e075926a5ab67d8f4efb81b77e5409199449035dcd"
+    },
+    "5226": {
+      "countyCount": 16,
+      "townCount": 217,
+      "codesSha256": "f2969d961fc8e455224c3414b65a3ab6405e0f080d4e38d0370e6bfb21ab4190"
+    },
+    "5227": {
+      "countyCount": 12,
+      "townCount": 110,
+      "codesSha256": "50280bde371e5e3695d898205e496be8acf2b084989beee9e172a65836500c61"
+    },
+    "5301": {
+      "countyCount": 14,
+      "townCount": 141,
+      "codesSha256": "e5e9df8b0444adf922a424b48c965ccd012e8a61157a7bf7c7a5daa7201f9b22"
+    },
+    "5303": {
+      "countyCount": 9,
+      "townCount": 137,
+      "codesSha256": "69d0a124acd1a21a1cca8e69c4eae0288df1b4ed2fab9c8d6f062db15c4353e9"
+    },
+    "5304": {
+      "countyCount": 9,
+      "townCount": 76,
+      "codesSha256": "7b7869b19beebc1a78031db4a43cb3b289318edfe49cc96e3890fb911dee9c3e"
+    },
+    "5305": {
+      "countyCount": 5,
+      "townCount": 76,
+      "codesSha256": "373f43dac25d73a7bec3d5e7920c98cb86fac10c663f139bf53849345f173f63"
+    },
+    "5306": {
+      "countyCount": 11,
+      "townCount": 150,
+      "codesSha256": "97beb18758f4818cac5ec7bf0f329935c28aef38c0269af04e6b7bb9840a58e3"
+    },
+    "5307": {
+      "countyCount": 5,
+      "townCount": 67,
+      "codesSha256": "3a288805aec4845eef7263957c78b1ba3d1d537d8b5d2fcab5fc56cce922fc86"
+    },
+    "5308": {
+      "countyCount": 10,
+      "townCount": 103,
+      "codesSha256": "f2ba3b570509454104fe7c92e497aae9e6975433c39793125e06f4e80fd3d431"
+    },
+    "5309": {
+      "countyCount": 8,
+      "townCount": 77,
+      "codesSha256": "1156a3acd9d7ec14246ce393db2f0f6d894caed9f61eb8c3d13f377510e945d5"
+    },
+    "5323": {
+      "countyCount": 10,
+      "townCount": 104,
+      "codesSha256": "a6856670284082a51a0dc65ea0c98a3dc543d796981b580c5c507f16adc9d45b"
+    },
+    "5325": {
+      "countyCount": 13,
+      "townCount": 137,
+      "codesSha256": "93400be6f1dcbcebd00d35e5526657df0787d064677e23f086087b742ed8d1fc"
+    },
+    "5326": {
+      "countyCount": 8,
+      "townCount": 104,
+      "codesSha256": "e07d041c68bc80fd9454725e27000c5bd24b06e0cd29647dd849e4f8a4df042e"
+    },
+    "5328": {
+      "countyCount": 3,
+      "townCount": 36,
+      "codesSha256": "b58816afac8914e50ec36d86c5fdcaf3adbeb3bbff615720d06cf5def06a3e0d"
+    },
+    "5329": {
+      "countyCount": 12,
+      "townCount": 113,
+      "codesSha256": "10558abcf3df7675e5332970ef974a02073c8440c30db6cde1becf861bb5eaf0"
+    },
+    "5331": {
+      "countyCount": 5,
+      "townCount": 51,
+      "codesSha256": "d732987e4a8c77f6cd79c6d8aac6f8537a28ee18d41385c1d1b913fa748eca52"
+    },
+    "5333": {
+      "countyCount": 4,
+      "townCount": 31,
+      "codesSha256": "3db979f561b6e3784c2b29cfcfe6bbe205b8cbb9a28b3d4864b205341263028f"
+    },
+    "5334": {
+      "countyCount": 3,
+      "townCount": 29,
+      "codesSha256": "2f8858d304274aceff17982dd7e6a6272ec8d5ced0f3aa8040f0067c71c12d90"
+    },
+    "5401": {
+      "countyCount": 8,
+      "townCount": 70,
+      "codesSha256": "ea425277d7773c211a375585044da382bf9852adbdf13b39e357eb3bd8bb3743"
+    },
+    "5402": {
+      "countyCount": 18,
+      "townCount": 206,
+      "codesSha256": "697d039ba8bd2cf70bcf13cae65bbeb3933fd6d22f762ab8df46ccaec74909da"
+    },
+    "5403": {
+      "countyCount": 11,
+      "townCount": 141,
+      "codesSha256": "07ab49f2d43131d9893fa948667ed32573fcd83f854c0b1798897e3ae70a23cb"
+    },
+    "5404": {
+      "countyCount": 7,
+      "townCount": 56,
+      "codesSha256": "f5cd54755c521ca22c82957537dda1ea4ecae5fa03df914a31bdf3a373092db0"
+    },
+    "5405": {
+      "countyCount": 12,
+      "townCount": 85,
+      "codesSha256": "dbae203eb6e1f6a69ec35f8183ba7f4732ceab60b2d74800fb4e97a47977c2ab"
+    },
+    "5406": {
+      "countyCount": 11,
+      "townCount": 119,
+      "codesSha256": "7242168f1832cb2f4dc0d22563e17bdd598773cea1bc460a5d9628c3124fd7c8"
+    },
+    "5425": {
+      "countyCount": 7,
+      "townCount": 37,
+      "codesSha256": "13851d1073a5c055346720e793845362b076d322adaf7bae0d632f58043fae18"
+    },
+    "6101": {
+      "countyCount": 13,
+      "townCount": 174,
+      "codesSha256": "a5f8a1daaf43eb3c63f0b583afda65ca723bb602004c793866ee3e50e787e666"
+    },
+    "6102": {
+      "countyCount": 4,
+      "townCount": 38,
+      "codesSha256": "53349d7749356dc16768962cd68fea0bdca77a0d1160c9be5d1301fe7e9a4db3"
+    },
+    "6103": {
+      "countyCount": 12,
+      "townCount": 116,
+      "codesSha256": "667158beeb123533c97e72e5f6cf21e668be2cd5299336ea51dd606516c54de1"
+    },
+    "6104": {
+      "countyCount": 14,
+      "townCount": 153,
+      "codesSha256": "1485d2f510c9e64769fea003c9f696c6ceac0a99235eded88d357d282723b9c3"
+    },
+    "6105": {
+      "countyCount": 11,
+      "townCount": 137,
+      "codesSha256": "2ee71f08d6b3f63273a56ef0388e05694fc37f2c1072563a89e5fa948dce82ee"
+    },
+    "6106": {
+      "countyCount": 13,
+      "townCount": 124,
+      "codesSha256": "567fca9982fb1652e688c9b10cfabbd3f15fa37408f9939922575261912b9984"
+    },
+    "6107": {
+      "countyCount": 11,
+      "townCount": 183,
+      "codesSha256": "49ef8d1ab2f7f31ff63cee36ff1354dc6b1fd8e7595707a476748dab5042f53c"
+    },
+    "6108": {
+      "countyCount": 12,
+      "townCount": 191,
+      "codesSha256": "3636218ffe8edf9a8f90a05c7fcaa014196e56b2484d8b3091a9c007efe56543"
+    },
+    "6109": {
+      "countyCount": 10,
+      "townCount": 139,
+      "codesSha256": "b752c1aefe5c4d6399d19aa69d747f0026d60c0d28b176642976033a25decef2"
+    },
+    "6110": {
+      "countyCount": 7,
+      "townCount": 100,
+      "codesSha256": "7951df8e27ba453041eddf14bc1d5b113cd645ebb4361e0fa3a893ae31ba5ad1"
+    },
+    "6201": {
+      "countyCount": 8,
+      "townCount": 115,
+      "codesSha256": "e4e8b30669099e3e6f2929eaa75d86265830f3be587221ac769fded67108f418"
+    },
+    "6202": {
+      "countyCount": 0,
+      "townCount": 6,
+      "codesSha256": "b516d96db8119c95e08aa2822e66e3e061808a36360e1c398fdfbfb82cfb1697"
+    },
+    "6203": {
+      "countyCount": 2,
+      "townCount": 18,
+      "codesSha256": "d1e0ccacf72ce4ba151d598625f86e497277374c02a102dd93aa8080cf8a07ed"
+    },
+    "6204": {
+      "countyCount": 5,
+      "townCount": 78,
+      "codesSha256": "6669ccf6eff1c4ef6a08f8ff42206cac78a93e32a81c9e1b870d170e2081eb9f"
+    },
+    "6205": {
+      "countyCount": 7,
+      "townCount": 123,
+      "codesSha256": "62edee3373bcb9d36b4a2e7a706660031adc15bc09841ca7129b44cd2ad21dae"
+    },
+    "6206": {
+      "countyCount": 4,
+      "townCount": 102,
+      "codesSha256": "0cc5857cff165f02adb456c48dc9542836c5ab134db2104faef4b4cd254ca934"
+    },
+    "6207": {
+      "countyCount": 6,
+      "townCount": 65,
+      "codesSha256": "45fccf1c7483844f1609bbf0faf7148d1801797f023906f701f33d9b23ed6a6c"
+    },
+    "6208": {
+      "countyCount": 7,
+      "townCount": 105,
+      "codesSha256": "074d8516bb02f7a51032bbd3d06911bc0dc0246aa13cbb290a4282f716db2ccb"
+    },
+    "6209": {
+      "countyCount": 7,
+      "townCount": 76,
+      "codesSha256": "0ff29be8296d8c64ec333e37e885df996878fd1db034fdabd6cdad02c3a806a5"
+    },
+    "6210": {
+      "countyCount": 8,
+      "townCount": 119,
+      "codesSha256": "d79c91bbbe2022a5e7c831663defe037a5042684fa3889ab9d95cacce75d6a51"
+    },
+    "6211": {
+      "countyCount": 7,
+      "townCount": 122,
+      "codesSha256": "6193252013fb5367546771001dd71686f330629f57daa959b6ea19afe882de1e"
+    },
+    "6212": {
+      "countyCount": 9,
+      "townCount": 199,
+      "codesSha256": "f12074d409d47ea5c0f513a939aa4a4a5b195880c2988d31ab98a00ff3413a83"
+    },
+    "6229": {
+      "countyCount": 8,
+      "townCount": 130,
+      "codesSha256": "f5b06bfc686b7434a318c1ba9b0b00372bb18d3dd7fa3287e013fad04d3532c5"
+    },
+    "6230": {
+      "countyCount": 8,
+      "townCount": 99,
+      "codesSha256": "0930076471e78291bbd00e6a430d56245ab826bb264bd159056420a5db7ff917"
+    },
+    "6301": {
+      "countyCount": 7,
+      "townCount": 76,
+      "codesSha256": "39f1b00221f2b4d0a1a70d101b199b8363ff5e7b61f11b10c91ac9b3813d3e4b"
+    },
+    "6302": {
+      "countyCount": 6,
+      "townCount": 96,
+      "codesSha256": "714851f339c6ad217ae587b77615e4c43477bdd77f1272a9f7954120923e9a21"
+    },
+    "6322": {
+      "countyCount": 4,
+      "townCount": 30,
+      "codesSha256": "3aec2d63dc06ffa6268d6705eee320ec3ecb1961615cf0e372b987904489241e"
+    },
+    "6323": {
+      "countyCount": 4,
+      "townCount": 33,
+      "codesSha256": "7dd4ed5bbd4567d99e30dda62a702f7e008f12637eae718d1a9d037d50c0405e"
+    },
+    "6325": {
+      "countyCount": 5,
+      "townCount": 36,
+      "codesSha256": "508370d8ddd7fa67b1752f73b90459bcf512aec22041f3942f2fa26269d73c36"
+    },
+    "6326": {
+      "countyCount": 6,
+      "townCount": 44,
+      "codesSha256": "58669d00a145c0df979e5309ff9dc43ac59cbefe9033fb1e33dcfee949d75c5e"
+    },
+    "6327": {
+      "countyCount": 6,
+      "townCount": 48,
+      "codesSha256": "6fd126dcfc0d1bca4a02aa10c7c9fe0c16b4ba9526022acfd1b4177a5ce69735"
+    },
+    "6328": {
+      "countyCount": 6,
+      "townCount": 41,
+      "codesSha256": "33665118d7103429826513370b748f5aff06270d9ebbf822aded7a88d55b174e"
+    },
+    "6401": {
+      "countyCount": 6,
+      "townCount": 55,
+      "codesSha256": "b618f516f0471233d6446e640430814823c7c4f9818e2d1657b81c744a13c9ce"
+    },
+    "6402": {
+      "countyCount": 3,
+      "townCount": 36,
+      "codesSha256": "e197b41dc89fac744b16953990d046f4b9c2b247d62caa2f16be98c26b2dd304"
+    },
+    "6403": {
+      "countyCount": 5,
+      "townCount": 47,
+      "codesSha256": "bdb48dca8cfa226105aabd4d96cdf0db069f591f93fa9df0af7ed1d4c1160d50"
+    },
+    "6404": {
+      "countyCount": 5,
+      "townCount": 65,
+      "codesSha256": "4a78f1c4be65c2d24873f570aced452651fc0defbd2fd25385037a499c273e41"
+    },
+    "6405": {
+      "countyCount": 3,
+      "townCount": 40,
+      "codesSha256": "b42c233fe1bda9309982489c8efab201ff9e14444955688b5de01edbb8adc079"
+    },
+    "6501": {
+      "countyCount": 8,
+      "townCount": 114,
+      "codesSha256": "e44676781f78407f701f156874e1498d11fcbcb0b237f4d96c6b39e836c60c2e"
+    },
+    "6502": {
+      "countyCount": 4,
+      "townCount": 15,
+      "codesSha256": "eff399249cec172d9b6b9c2a5d3a1fb5df9a34d9542f853ce24e399757257411"
+    },
+    "6504": {
+      "countyCount": 3,
+      "townCount": 31,
+      "codesSha256": "e35ad10b7a45bc2f278ad1697a5d927af5519f442c718b1008ad275f4791fd13"
+    },
+    "6505": {
+      "countyCount": 3,
+      "townCount": 43,
+      "codesSha256": "e41944593906462b7f6ad57d760a913429fdbbe76b7dde493afe910d7a1e7479"
+    },
+    "6523": {
+      "countyCount": 7,
+      "townCount": 82,
+      "codesSha256": "c1a80ad33b6627d7785716e8525cdfec599e166fba9049461dd78a5a077640bf"
+    },
+    "6527": {
+      "countyCount": 4,
+      "townCount": 23,
+      "codesSha256": "2cb9a80ac94c8f200d6d33889b6820d84daf70eb07248e2c564ba16f5369d38d"
+    },
+    "6528": {
+      "countyCount": 9,
+      "townCount": 101,
+      "codesSha256": "03b0295fd44b6f4965a6a44923accbcfff2f07fe5c0f82fafe2b7da666a06f9c"
+    },
+    "6529": {
+      "countyCount": 9,
+      "townCount": 105,
+      "codesSha256": "d0d594fb14907a487742724af464cc550704f6200621c07fdb7976e8bad52504"
+    },
+    "6530": {
+      "countyCount": 4,
+      "townCount": 38,
+      "codesSha256": "368c65694c727e65dcb9b6ec16d51f7b4cf3400aa43d9a17098bf5390e336b41"
+    },
+    "6531": {
+      "countyCount": 13,
+      "townCount": 186,
+      "codesSha256": "2c792d18a931ad1162e1b51324ae3ede269f3e33f8735c619e526ff08383e8f6"
+    },
+    "6532": {
+      "countyCount": 10,
+      "townCount": 100,
+      "codesSha256": "f128aab430fca3a22e94326befba092b38e47143b3043f80942d52ea967a8c09"
+    },
+    "6540": {
+      "countyCount": 11,
+      "townCount": 121,
+      "codesSha256": "e8c8d20cb6191fc19d62c0a1feeb442cd045b774935fcf6704b824511946e497"
+    },
+    "6542": {
+      "countyCount": 7,
+      "townCount": 81,
+      "codesSha256": "e9ee44f1465a48559f1c03ce9432501cfecccc89d03911c64215173728ce2d23"
+    },
+    "6543": {
+      "countyCount": 7,
+      "townCount": 60,
+      "codesSha256": "d70d54660cf57eddc10699ab31c4404c29c46774d1acad91485c50900819bf47"
+    },
+    "659001": {
+      "countyCount": 0,
+      "townCount": 7,
+      "codesSha256": "fefbdf21fde81d375619b849aa0a9e9f0e5110c3ec7da2d5a0478d12ddbf817e"
+    },
+    "659002": {
+      "countyCount": 0,
+      "townCount": 20,
+      "codesSha256": "87b3785d68540fc341d8a028fdc34982f1ef5ba2a9a356cacec368cf4e7f7c28"
+    },
+    "659003": {
+      "countyCount": 0,
+      "townCount": 19,
+      "codesSha256": "9f72f81160b951758fdd313e5946d2d4fbbf761a45f0e7a9a13737c8471a002c"
+    },
+    "659004": {
+      "countyCount": 0,
+      "townCount": 6,
+      "codesSha256": "d21033d50047e03279494098c7d2f7ba029e2fd33c09aaf9b4322a40b2cf965d"
+    },
+    "659005": {
+      "countyCount": 0,
+      "townCount": 6,
+      "codesSha256": "d20f59bbf9301bad7214e4cabbf3d230faf153a99d246400442ebf049d381121"
+    },
+    "659006": {
+      "countyCount": 0,
+      "townCount": 15,
+      "codesSha256": "23b3c896b863443368f19d65ee11d01d7565fcfa181fb2dc56fdfc53bc50295c"
+    },
+    "659007": {
+      "countyCount": 0,
+      "townCount": 6,
+      "codesSha256": "345c82638574c150c94e0cf710c9427a73a30081fe3faf5fa83af619fac31251"
+    },
+    "659008": {
+      "countyCount": 0,
+      "townCount": 7,
+      "codesSha256": "8436097df245b5b7f9a8cc58eb3eeccb6d58895c86d392e8e141b42060a1e032"
+    },
+    "659009": {
+      "countyCount": 0,
+      "townCount": 6,
+      "codesSha256": "0ac8cc9007e22798f1363df47231d0013553a3d91d576585355480c785701f8f"
+    },
+    "659010": {
+      "countyCount": 0,
+      "townCount": 2,
+      "codesSha256": "9facdf86f3fddc4e6b9e8c1de3e03073805e3d740cb4e2f7f4a8841854a78c5f"
+    },
+    "659011": {
+      "countyCount": 0,
+      "townCount": 3,
+      "codesSha256": "96d98adb6a7aeead4ad7a9af4b63206dbcdb68077c5302bd2dc833b30d352aa1"
+    },
+    "659012": {
+      "countyCount": 0,
+      "townCount": 12,
+      "codesSha256": "3337bad37fd5df571d4259a6467e8124d43b07c8b2a9d7b5df30a757df58fb9a"
+    },
+    "659013": {
+      "countyCount": 0,
+      "townCount": 10,
+      "codesSha256": "1291502d4539e3c4915cbec01360ad2950caf81a0c733723bdc7a67b440c54cb"
+    }
+  },
+  "directChecks": {
+    "140213": {
+      "childCount": 18,
+      "missing": [],
+      "extra": [],
+      "different": []
+    },
+    "610628": {
+      "childCount": 8,
+      "missing": [],
+      "extra": [],
+      "different": []
+    }
+  },
+  "reviews": {
+    "140213002": {
+      "change": {
+        "code": "140213002",
+        "before": {
+          "name": "北关街道（撤销）",
+          "parent_code": "140213",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=140213002000&maxLevel=4",
+      "reason": "单码查询无记录"
+    },
+    "610628607": {
+      "change": {
+        "code": "610628607",
+        "before": {
+          "name": "交道镇（撤销）",
+          "parent_code": "610628",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=610628607000&maxLevel=4",
+      "reason": "单码查询无记录"
+    },
+    "610628608": {
+      "change": {
+        "code": "610628608",
+        "before": {
+          "name": "吉子现镇（撤销）",
+          "parent_code": "610628",
+          "level": 4
+        }
+      },
+      "source": "https://dmfw.mca.gov.cn/9095/xzqh/getList?code=610628608000&maxLevel=4",
+      "reason": "单码查询无记录"
+    }
+  },
+  "issues": [],
+  "mode": "verified-retirements",
+  "candidateSha256": "c231905c4f067ff877628f740a5b50cfa0b3eab1431b13edc0b4ad0ee03909f1"
+}
