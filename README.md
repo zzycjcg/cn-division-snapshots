@@ -39,10 +39,24 @@ CSV 使用 UTF-8 编码，编码字段应按字符串读取。省级短码末尾
 python3 scripts/update_snapshot.py fetch --data-date 2025-12-31 --output-dir .snapshot-candidate
 ```
 
-脚本校验官方发布页日期，按省、地、县目录补采乡级节点，并将候选 CSV、清单和 `changes.json` 写到新目录。差异文件包含变动编码的前后名称、上级和层级，只有新值表示新增，只有旧值表示移除。审核差异和跳级链路后，复制候选 CSV 和清单，再同步 README 版本并校验。
+脚本按全国省、地、县目录逐支验收覆盖，定向复查空分支和发生乡级编码缺失的上级。`coverage.json` 记录数据截止日、各分支子节点数量、编码摘要和定向复查结果。`changes.json` 逐编码记录前后的名称、上级和层级。未通过时保留已生成的诊断报告，候选 CSV 不会生成。
+
+已有编码被移除、改名、改级或变更上级时，按官方公告逐条核对。将 `changes.json` 中该编码的完整差异对象作为 `change`，连同官方 HTTPS 公告地址 `source` 和说明 `reason` 写入以编码为键的 JSON。例如：
+
+```json
+{
+  "000000001": {
+    "change": {"code": "000000001", "before": {"name": "示例镇", "parent_code": "000000", "level": 4}},
+    "source": "https://example.gov.cn/notice",
+    "reason": "公告明确撤销该镇，生效时间覆盖本次快照截止日"
+  }
+}
+```
+
+加 `--reviews 复核文件.json` 换一个新候选目录重跑。定向接口与批量结果不一致时，须等源数据一致后再采集。校验通过后，将 CSV、清单及两份校验文件一并提交。
 
 ```bash
-cp .snapshot-candidate/administrative-divisions.csv .snapshot-candidate/manifest.json data/
+cp .snapshot-candidate/{administrative-divisions.csv,manifest.json,coverage.json,changes.json} data/
 python3 scripts/update_snapshot.py sync-readme
 python3 scripts/update_snapshot.py check
 python3 -m unittest discover -s tests
@@ -50,7 +64,7 @@ python3 -m unittest discover -s tests
 
 如果源接口对同一编码返回多条不同记录，脚本会生成 `conflicts.json`。复核同一截止日时，只有已发布记录仍出现在源接口候选中，才会沿用该记录。其余冲突须核对官方公告或来源后处理。将确认结果写为 JSON，例如 `{"区划编码":{"name":"核实后的名称","parent_code":"上级编码","level":4}}`，再加 `--resolutions 处理文件.json`，使用新候选目录重跑。指定结果必须与源接口候选完全一致。
 
-数据更新提交合并后，用官方数据截止日的 `YYYYMMDD` 创建 Git Tag，并发布对应的 GitHub Release，附上 CSV、JSON 清单和差异摘要。例如数据截止到 2025 年 12 月 31 日时，发布 Tag `20251231`。同一版本重复采集且内容一致时，无需发版。上游在同一截止日修订数据时，先核实差异，再约定修订版本，保留已有 Tag。
+GitHub Actions 会重验快照和覆盖报告。数据更新时，流水线还会用上一提交的快照重新计算差异。数据更新提交合并后，用官方数据截止日的 `YYYYMMDD` 创建 Git Tag，并发布对应的 GitHub Release，附上 CSV、JSON 清单和差异摘要。例如数据截止到 2025 年 12 月 31 日时，发布 Tag `20251231`。同一版本重复采集且内容一致时，无需发版。上游在同一截止日修订数据时，先核实差异，再约定修订版本，保留已有 Tag。
 
 ## 本地预览
 
