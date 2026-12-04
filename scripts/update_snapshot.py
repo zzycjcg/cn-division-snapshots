@@ -266,6 +266,7 @@ def fetch_snapshot(args: argparse.Namespace) -> None:
 
 def readme_summary(manifest: dict[str, Any]) -> str:
     tag = release_tag(manifest)
+    counts = manifest["levelCounts"]
     return "\n".join((
         README_START,
         "| 项目 | 当前快照 |",
@@ -274,6 +275,13 @@ def readme_summary(manifest: dict[str, Any]) -> str:
         f"| 数据版本 | `{manifest['version']}` |",
         f"| 发布 Tag | [`{tag}`](https://github.com/zzycjcg/cn-division-snapshots/releases/tag/{tag}) |",
         f"| 区划节点数 | {manifest['totalCount']:,} |",
+        "",
+        "| 层级 | 数量 |",
+        "| --- | ---: |",
+        f"| 省级 | {counts['1']:,} |",
+        f"| 地级 | {counts['2']:,} |",
+        f"| 县级 | {counts['3']:,} |",
+        f"| 乡级 | {counts['4']:,} |",
         README_END,
     ))
 

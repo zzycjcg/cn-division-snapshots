@@ -11,6 +11,13 @@
 | 数据版本 | `20251231` |
 | 发布 Tag | [`20251231`](https://github.com/zzycjcg/cn-division-snapshots/releases/tag/20251231) |
 | 区划节点数 | 42,147 |
+
+| 层级 | 数量 |
+| --- | ---: |
+| 省级 | 31 |
+| 地级 | 333 |
+| 县级 | 2,847 |
+| 乡级 | 38,936 |
 <!-- snapshot:end -->
 
 [在线体验中国大陆地址选择器](https://zzycjcg.github.io/cn-division-snapshots/) · [下载地址库 CSV](data/administrative-divisions.csv) · [数据清单](data/manifest.json) · [历史版本](https://github.com/zzycjcg/cn-division-snapshots/releases)

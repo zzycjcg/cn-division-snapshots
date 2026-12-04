@@ -50,6 +50,17 @@ class SnapshotTest(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "发布 Tag"):
             snapshots.release_tag({"version": "20251231", "releaseTag": "20261204-r1"})
 
+    def test_readme_counts_follow_manifest_and_use_thousands_separators(self):
+        manifest = dict(self.manifest, levelCounts={"1": 31, "2": 333, "3": 1234, "4": 56789})
+        self.assertIn("\n".join((
+            "| 层级 | 数量 |",
+            "| --- | ---: |",
+            "| 省级 | 31 |",
+            "| 地级 | 333 |",
+            "| 县级 | 1,234 |",
+            "| 乡级 | 56,789 |",
+        )), snapshots.readme_summary(manifest))
+
     def test_snapshot_preserves_real_parent_across_skipped_levels(self):
         self.assertEqual(self.divisions["110101"].parent_code, "11")
         self.assertEqual(self.divisions["429006"].parent_code, "42")
