@@ -1,6 +1,6 @@
-# 中国大陆行政区划快照
+# 中国大陆行政区划地址库
 
-中国大陆行政区划快照基于民政部中国·国家地名信息库的公开数据整理。项目提供省级、地级、县级、乡级区划的编码、名称和实际父子关系，可用于地区选择器、地址表单和行政区划编码查询。数据覆盖中国大陆 31 个省级行政区，最细到镇、乡、街道等乡级单位。
+中国大陆行政区划地址库基于民政部中国·国家地名信息库的公开数据整理。项目提供省级、地级、县级、乡级区划的编码、名称和实际父子关系，可用于地区选择器、地址表单和行政区划编码查询。数据覆盖中国大陆 31 个省级行政区，最细到镇、乡、街道等乡级单位。
 
 ## 当前数据版本
 
@@ -12,7 +12,7 @@
 | 区划节点数 | 42,038 |
 <!-- snapshot:end -->
 
-[在线查询行政区划代码](https://zzycjcg.github.io/cn-division-snapshots/) · [下载含完整码的 CSV](data/administrative-divisions.csv) · [数据清单](data/manifest.json) · [历史版本](https://github.com/zzycjcg/cn-division-snapshots/releases)
+[在线体验中国大陆地址选择器](https://zzycjcg.github.io/cn-division-snapshots/) · [下载地址库 CSV](data/administrative-divisions.csv) · [数据清单](data/manifest.json) · [历史版本](https://github.com/zzycjcg/cn-division-snapshots/releases)
 
 ## 数据字段
 
