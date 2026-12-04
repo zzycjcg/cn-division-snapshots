@@ -45,6 +45,9 @@ class SnapshotTest(unittest.TestCase):
         self.assertEqual(self.divisions["110101"].parent_code, "11")
         self.assertEqual(self.divisions["429006"].parent_code, "42")
         self.assertEqual(self.divisions["441900004"].parent_code, "4419")
+        self.assertEqual(self.divisions["659001"].parent_code, "65")
+        self.assertEqual(self.divisions["659001001"].parent_code, "659001")
+        self.assertEqual(self.divisions["659002001"].parent_code, "659002")
 
     def test_full_codes_follow_the_actual_parent(self):
         with (DATA / snapshots.CSV_NAME).open(encoding="utf-8", newline="") as stream:

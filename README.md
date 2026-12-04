@@ -9,7 +9,7 @@
 | --- | --- |
 | 数据同步至 | **2025-12-31**（官方数据截止日） |
 | 版本 | [`20251231`](https://github.com/zzycjcg/cn-division-snapshots/releases/tag/20251231) |
-| 区划节点数 | 42,038 |
+| 区划节点数 | 42,147 |
 <!-- snapshot:end -->
 
 [在线体验中国大陆地址选择器](https://zzycjcg.github.io/cn-division-snapshots/) · [下载地址库 CSV](data/administrative-divisions.csv) · [数据清单](data/manifest.json) · [历史版本](https://github.com/zzycjcg/cn-division-snapshots/releases)
@@ -27,7 +27,9 @@
 
 CSV 使用 UTF-8 编码，编码字段应按字符串读取。省级短码末尾补四个零，地级短码末尾补两个零。例如杭州市的 `code` 为 `3301`，`full_code` 为 `330100`，`parent_full_code` 为 `330000`。上级编码按数据中的实际父子关系生成，支持直辖市直接下辖区县、地级市直接下辖街道。
 
-`20251231` Release 同时提供首版四列 CSV 和附加的六列 CSV `administrative-divisions-full.csv`，对应的清单分别为 `manifest.json` 和 `manifest-full.json`。两份 CSV 对应同一批区划记录。清单记录数据来源、截止日、分层数量及对应 CSV 的 SHA-256。
+`20251231` Release 的首版四列 CSV 和六列 CSV 对应同一批 42,038 条记录，校验清单分别为 `manifest.json` 和 `manifest-full.json`。
+
+2026-12-04 根据民政部同一截止日的数据补录新疆 12 个自治区直辖县级市（`659001` 至 `659012`）的 109 条乡级区划。主分支和在线选择器已采用补录数据，官方数据截止日为 2025-12-31。 [下载补录后的完整 CSV](https://github.com/zzycjcg/cn-division-snapshots/releases/download/20251231/administrative-divisions-revised-20261204.csv) · [补录版校验清单](https://github.com/zzycjcg/cn-division-snapshots/releases/download/20251231/manifest-revised-20261204.json)
 
 ## 更新方法
 
