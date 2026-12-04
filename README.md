@@ -9,7 +9,7 @@
 | --- | --- |
 | 数据同步至 | **2025-12-31**（官方数据截止日） |
 | 数据版本 | `20251231` |
-| 发布 Tag | [`20251231-r1`](https://github.com/zzycjcg/cn-division-snapshots/releases/tag/20251231-r1) |
+| 发布 Tag | [`20251231`](https://github.com/zzycjcg/cn-division-snapshots/releases/tag/20251231) |
 | 区划节点数 | 42,147 |
 <!-- snapshot:end -->
 
@@ -28,9 +28,9 @@
 
 CSV 使用 UTF-8 编码，编码字段应按字符串读取。省级短码末尾补四个零，地级短码末尾补两个零。例如杭州市的 `code` 为 `3301`，`full_code` 为 `330100`，`parent_full_code` 为 `330000`。上级编码按数据中的实际父子关系生成，支持直辖市直接下辖区县、地级市直接下辖街道。
 
-`20251231-r1` 修订版收录 42,147 个节点，包含新疆 12 个自治区直辖县级市（`659001` 至 `659012`）补齐的 109 条乡级区划。官方数据截止日为 2025-12-31。
+`20251231` 收录 42,147 个节点，包含新疆 12 个自治区直辖县级市（`659001` 至 `659012`）补齐的 109 条乡级区划。官方数据截止日为 2025-12-31。
 
-Release 提供六列 CSV 和兼容原字段的四列 CSV，两种格式包含相同的区划记录。 [六列 CSV](https://github.com/zzycjcg/cn-division-snapshots/releases/download/20251231-r1/administrative-divisions-full.csv) · [六列校验清单](https://github.com/zzycjcg/cn-division-snapshots/releases/download/20251231-r1/manifest-full.json) · [四列 CSV](https://github.com/zzycjcg/cn-division-snapshots/releases/download/20251231-r1/administrative-divisions.csv) · [四列校验清单](https://github.com/zzycjcg/cn-division-snapshots/releases/download/20251231-r1/manifest.json)
+Release 提供六列 CSV 和兼容原字段的四列 CSV，两种格式包含相同的区划记录。 [六列 CSV](https://github.com/zzycjcg/cn-division-snapshots/releases/download/20251231/administrative-divisions-full.csv) · [六列校验清单](https://github.com/zzycjcg/cn-division-snapshots/releases/download/20251231/manifest-full.json) · [四列 CSV](https://github.com/zzycjcg/cn-division-snapshots/releases/download/20251231/administrative-divisions.csv) · [四列校验清单](https://github.com/zzycjcg/cn-division-snapshots/releases/download/20251231/manifest.json)
 
 ## 更新方法
 
@@ -65,7 +65,7 @@ python3 -m unittest discover -s tests
 
 如果源接口对同一编码返回多条不同记录，脚本会生成 `conflicts.json`。复核同一截止日时，只有已发布记录仍出现在源接口候选中，才会沿用该记录。其余冲突须核对官方公告或来源后处理。将确认结果写为 JSON，例如 `{"区划编码":{"name":"核实后的名称","parent_code":"上级编码","level":4}}`，再加 `--resolutions 处理文件.json`，使用新候选目录重跑。指定结果必须与源接口候选完全一致。
 
-GitHub Actions 会重验快照和覆盖报告。数据更新时，流水线还会用上一提交的快照重新计算差异。数据更新提交合并后，用官方数据截止日的 `YYYYMMDD` 创建 Git Tag，并发布对应的 GitHub Release，附上 CSV、JSON 清单和差异摘要。例如数据截止到 2025 年 12 月 31 日时，发布 Tag `20251231`。同一截止日的内容有修订时，使用 `YYYYMMDD-rN` 发布完整快照，如 `20251231-r1`。在 `data/manifest.json` 设置 `releaseTag` 后运行 `sync-readme`，`version` 继续使用官方截止日。内容一致时无需发版。
+GitHub Actions 会重验快照和覆盖报告。数据更新时，流水线还会用上一提交的快照重新计算差异。数据更新提交合并后，用官方数据截止日的 `YYYYMMDD` 创建 Git Tag，并发布对应的 GitHub Release，附上 CSV、JSON 清单和差异摘要。例如数据截止到 2025 年 12 月 31 日时，发布 Tag `20251231`。同一截止日需要保留独立修订版时，可使用 `YYYYMMDD-rN` 发布完整快照。在 `data/manifest.json` 设置 `releaseTag` 后运行 `sync-readme`，`version` 继续使用官方截止日。内容一致时无需发版。
 
 ## 本地预览
 
