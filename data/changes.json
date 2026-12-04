@@ -1,0 +1,26 @@
+[
+  {
+    "code": "140213002",
+    "before": {
+      "name": "北关街道（撤销）",
+      "parent_code": "140213",
+      "level": 4
+    }
+  },
+  {
+    "code": "610628607",
+    "before": {
+      "name": "交道镇（撤销）",
+      "parent_code": "610628",
+      "level": 4
+    }
+  },
+  {
+    "code": "610628608",
+    "before": {
+      "name": "吉子现镇（撤销）",
+      "parent_code": "610628",
+      "level": 4
+    }
+  }
+]

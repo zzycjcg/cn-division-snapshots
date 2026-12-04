@@ -144,27 +144,31 @@ class SnapshotTest(unittest.TestCase):
     def test_fetch_recreates_the_csv_and_manifest(self):
         with tempfile.TemporaryDirectory() as temp:
             output = Path(temp) / "candidate"
-            self.fetch_against(self.divisions, output)
-            for file in (snapshots.CSV_NAME, "manifest.json"):
-                self.assertEqual((output / file).read_bytes(), (DATA / file).read_bytes())
+            active = completeness.active_rows(self.divisions)
+            with patch.object(snapshots, "read_snapshot", return_value=(active, self.manifest)):
+                self.fetch_against(self.divisions, output)
+            candidate, manifest = snapshots.read_snapshot(output)
+            self.assertEqual(candidate, active)
             self.assertEqual((output / "changes.json").read_text(), "[]\n")
-            completeness.check_reports(output, self.divisions, self.manifest, snapshots.VERIFIED_BASELINE_SHA,
-                                       (self.divisions, self.manifest))
+            completeness.check_reports(output, candidate, manifest, snapshots.VERIFIED_BASELINE_SHA,
+                                       (active, self.manifest))
             report_path = output / "coverage.json"
             report = json.loads(report_path.read_text())
             del report["branches"]["659001"]
             report_path.write_text(json.dumps(report), encoding="utf-8")
             with self.assertRaisesRegex(ValueError, "覆盖报告与候选快照不一致"):
-                completeness.check_reports(output, self.divisions, self.manifest, snapshots.VERIFIED_BASELINE_SHA)
+                completeness.check_reports(output, candidate, manifest, snapshots.VERIFIED_BASELINE_SHA)
 
     def test_fetch_blocks_missing_xinjiang_towns_even_when_both_requests_are_empty(self):
         parents = {f"6590{i:02}" for i in range(1, 13)}
-        incomplete = {code: row for code, row in self.divisions.items() if row.parent_code not in parents}
-        self.assertEqual(snapshots.validate(incomplete)["4"], 38827)
+        active = completeness.active_rows(self.divisions)
+        incomplete = {code: row for code, row in active.items() if row.parent_code not in parents}
+        self.assertEqual(snapshots.validate(active)["4"] - snapshots.validate(incomplete)["4"], 109)
         with tempfile.TemporaryDirectory() as temp:
             output = Path(temp) / "candidate"
-            with self.assertRaisesRegex(ValueError, "109 项完整性校验未通过"):
-                self.fetch_against(incomplete, output)
+            with patch.object(snapshots, "read_snapshot", return_value=(active, self.manifest)):
+                with self.assertRaisesRegex(ValueError, "109 项完整性校验未通过"):
+                    self.fetch_against(incomplete, output)
             self.assertFalse((output / snapshots.CSV_NAME).exists())
             changes = json.loads((output / "changes.json").read_text())
             report = json.loads((output / "coverage.json").read_text())
@@ -201,7 +205,9 @@ class SnapshotTest(unittest.TestCase):
         reduced.pop(code)
         change, = completeness.describe_changes(self.divisions, reduced)
         self.assertTrue(completeness.review_issues([change], {}))
-        official = {code: {"change": change, "source": "https://example.gov.cn/notice", "reason": "官方撤销公告"}}
+        external = {code: {"change": change, "source": "https://example.gov.cn/notice", "reason": "其他来源"}}
+        self.assertTrue(completeness.review_issues([change], external))
+        official = {code: {"change": change, "source": completeness.ministry_lookup_url(code), "reason": "单码查询"}}
         self.assertFalse(completeness.review_issues([change], official))
         self.assertTrue(completeness.review_issues([change], {code: dict(official[code], change={})}))
 
@@ -216,27 +222,25 @@ class SnapshotTest(unittest.TestCase):
                     snapshots.fetch_snapshot(args)
             self.assertFalse(output.exists())
 
-    def test_conflicts_require_a_source_match_to_select_a_value(self):
+    def test_conflicts_require_a_unique_source_match_to_select_a_value(self):
         first = snapshots.Division("340303002", "青年街道", "340303", 4)
         second = snapshots.Division("340303002", "兴业街道", "340303", 4)
-        current = {}
-        conflicts = {}
-        for row in (second, first):
-            snapshots.collect_tree(
-                {"code": row.code.ljust(12, "0"), "name": row.name, "level": row.level},
-                row.parent_code, current, conflicts,
-            )
-        report = snapshots.resolve_conflicts(current, conflicts, {}, {})
+        current = {first.code: first}
+        conflicts = {first.code: {first, second}}
+        report = snapshots.resolve_conflicts(current, conflicts, lambda code: None)
         self.assertIsNone(report[0]["selected"])
-        report = snapshots.resolve_conflicts(current, conflicts, {first.code: first}, {})
-        self.assertEqual(report[0]["selected"]["name"], "青年街道")
-        self.assertEqual(current[first.code], first)
-        approved = {first.code: {"name": "兴业街道", "parent_code": "340303", "level": 4}}
-        snapshots.resolve_conflicts(current, conflicts, {}, approved)
+        report = snapshots.resolve_conflicts(current, conflicts, lambda code: {"name": second.name, "level": 4})
+        self.assertEqual(report[0]["selected"]["name"], second.name)
         self.assertEqual(current[first.code], second)
-        approved[first.code]["name"] = "未出现在官方返回中的名称"
-        with self.assertRaises(ValueError):
-            snapshots.resolve_conflicts(current, conflicts, {}, approved)
+
+    def test_retirement_requires_confirmation_by_ministry_code(self):
+        code = "610628607"
+        row = snapshots.Division(code, "交道镇（撤销）", "610628", 4)
+        with self.assertRaisesRegex(ValueError, "仍返回现行区划"):
+            completeness.verified_retirements({code: row}, [code], lambda key: {"name": "交道镇"})
+        current, reviews = completeness.verified_retirements({code: row}, [code], lambda key: None)
+        self.assertEqual(current, {})
+        self.assertFalse(completeness.review_issues(completeness.describe_changes({code: row}, current), reviews))
 
     def test_reports_name_parent_and_presence_changes(self):
         before = {"1": snapshots.Division("1", "旧名称", "10", 3), "2": snapshots.Division("2", "移除", "10", 3)}
